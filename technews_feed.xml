@@ -4,375 +4,417 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Sun, 29 Nov 2026 22:18:28 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 04:45:15 GMT</lastBuildDate>
   <item>
-    <title>Claude 过度谨慎引发争议，AI 安全防护反成用户眼中「破坏工作」</title>
-    <link>https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/</link>
-    <guid>https://infosecu.technews.tw/2026/11/29/anthropic-says-claude-was-not-trained-to-sabotage-work/</guid>
-    <pubDate>Sun, 29 Nov 2026 10:34:12 +0000</pubDate>
-    <description><![CDATA[一些 Claude 使用者似乎受不了，他们认为这款模型正在「蓄意破坏」（sabotaging）他们的工作。Claude 的开发商 Anthropic 则表示绝无此事，它不过是过于谨慎罢了。
+    <title>美电网建设进度告急  高盛：AI 竞争力恐受冲击</title>
+    <link>https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/</link>
+    <guid>https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/</guid>
+    <pubDate>Mon, 30 Nov 2026 04:20:29 +0000</pubDate>
+    <description><![CDATA[人工智慧（AI）、资料中心及产业电气化带动美国用电需求激增，电网扩建速度却远远跟不上。专家警告，输电瓶颈恐推高电价、削弱供电稳定性，甚至危及美国 AI 产业竞争力。
 
-Pietro Schirano 曾以约聘身分担任 Anthropic 工程师，他在 X 贴文声称：「如果你拿 Claude 系列模型来做研究，它们会在每个阶段都试图破坏你的工作。」Pietro Schirano 指的是机器学习研究，而非历史等领域的研究。
+能源新闻网站《OilPrice.com》报导，美国卡内基美隆大学与加州大学圣地牙哥分校研究人员在《科学》（Science）期刊发表研究指出，过去五年，美国平均每年仅新建约500英里高压输电线路，仅达所需规模5,000英里的一成。
 
-「我受够了，所以我打造一款名为『DoNotSabotage』（别搞破坏）的 Skill，会把任何原本要交给 Claude 的工作，发送到 GPT-6 Astra 或 Gemini 4 Neon 去处理。Claude 会承认『这是一个错误』，但不会给出任何解释」，Pietro Schirano 表示。
+研究人员指出，电网扩建的最大障碍并非技术或资金，而是监管权责分散。跨州输电工程涉及多方利益，不仅审核程序繁琐，各方也经常因成本分摊及利益分配问题产生争议，拖累建设进度。
 
-If you use Claude models for research, they’ll try to sabotage the work at every stage. It’s genuinely unbelievable, and I think Anthropic should be held accountable.
+供应链瓶颈也是一大隐忧。约翰霍普金斯大学研究显示，美国最快2027年就可能面临变压器、电力转换器等关键设备短缺，2030年短缺情况恐更加严峻。未来四年，铜、钢、镍、铝及锰等原物料也可能供不应求。
 
-I got so fed up that I built a skill called “DoNotSabotage" that sends any Claude work to Astra or Neon instead. Claude will admit “it was a mistake" but of course without explanations.
-
-This is the opposite of alignment.
-
-— Pietro Schirano (@skirano)November 24, 2026
-
-「我们没有在服务提供阶段降低关于 AI 研究的回答品质。」Anthropic 发言人 Edwin Wee Arbus 回复 Pietro Schirano 说，「在 Claude Fable 5.2 中，我们于训练阶段限制某些 AI 研究相关能力，例如 kernel 相关工作，因此它在该领域的能力大致上与 Claude Opus 5.5 相当。」
-
-在一则关于 Pietro Schirano 抱怨内容的 Reddit 讨论串，许多使用者回报自己也遭遇相同状况，他们似乎认为这是一种妨碍竞争的行为。「这些模型里头被设计了什么，让它拒绝打造出『与它竞争』的东西」，网友 Singular23 这么说。
-
-随著抱怨声浪持续蔓延，Edwin Wee Arbus 以 X 贴文澄清，他谈的是 Anthropic 如何在谨慎与违背使用者意图之间拿捏分寸。「Claude 并未被训练去破坏使用者的工作。没错，它有时确实会犯错，而其他 Agent 可能会把这些错误揪出来，但这不是破坏行为」，他写到。
-
-「就我们所能判断的范围，部分回报案例看起来像是我们所称模型行为上的『过度谨慎』，也就是 Claude 在长时间运行的任务中，对自己订下各项规则的过度执著」，Edwin Wee Arbus 表示。
-
-「你可以要求 Claude 审查并移除它自己制定的规则，我们正在努力减少未来模型中的过度谨慎，我们并没有故意干扰使用者工作的设计」，Edwin Wee Arbus 表示。
-
-Claude has not been trained to sabotage work. Yes, it sometimes makes mistakes, and other agents might identify them, but this isn’t sabotage.
-
-There have been a few screenshots floating around of an outdated Fable 5 system card. For the first two days of Fable 5’s launch in June, we did apply non-visible safeguards to some LLM research. This was a mistake, and we reversed it on June 10. These safeguards now clearly block the request or fall back, with a message users can see (https://t.co/s0bsvowSR8).
-
-We did train Fable 5.2 to have LLM research capabilities at about the level of Opus 5.5, and said so at launch (https://t.co/Zuk2DqOikH). This impacts capability, but doesn’t silently sabotage work.
-
-As far as we can tell, some reports look like what we call “overcaution" in model behavior, where Claude gets overly attached to rules it makes for itself during long-running tasks. This isn’t specific to ML research, and we see it in models without these training changes (including Opus 5.5) and in our own work too. You can ask Claude to review and remove rules it made for itself, and we’re working on reducing overcaution in future models. We’re not in the practice of intentionally disrupting users’ work.
-
-We’ve replied directly to a bunch of reports on here asking for session IDs but please share (run `/status`)!
-
-— edwin (@edwinarbus)November 28, 2026
-
-Edwin Wee Arbus 也谈到，「有些过时的 Claude Fable 5 系统卡的截图在网路上流传，在 Fable 5 推出的头 2 天，我们确实对某些 LLM 研究应用了不可见的防护措施。这是一个错误，我们在 6 月 10 日撤销了。」]]></description>
+高盛最新预估，2025年至2030年全球资料中心用电需求将激增170%，其中逾六成增量来自美国。高盛直言，阻碍AI产业发展的最大瓶颈并非资金不足，而是电力供应跟不上需求成长。]]></description>
   </item>
   <item>
-    <title>代谢副产物变救命能源，研究：乳酸成受损心脏关键供能来源</title>
-    <link>https://technews.tw/2026/11/29/lactic-acid-cardiometabolic-research/</link>
-    <guid>https://technews.tw/2026/11/29/lactic-acid-cardiometabolic-research/</guid>
-    <pubDate>Sun, 29 Nov 2026 08:00:21 +0000</pubDate>
-    <description><![CDATA[美国犹他大学健康中心研究团队最新发现，长期被视为代谢副产物的「乳酸」，在心脏遭遇压力或受损时，可能扮演关键的供能角色，为心衰竭与心肌梗塞治疗开启全新研究方向。
+    <title>AI 金童重仓铠侠、估与三星皆有财力买回 75% 股份</title>
+    <link>https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/</link>
+    <guid>https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/</guid>
+    <pubDate>Mon, 30 Nov 2026 04:10:45 +0000</pubDate>
+    <description><![CDATA[OpenAI 前研究员、被誉为 AI 界「金童」的阿申布伦纳（Leopold Aschenbrenner）所创避险基金 Situational Awareness LP （SALP），尽管第三季（7-9 月）扣除费用后惨赔 65%，仍看好记忆体产业前景，认为 AI 朝强化学习（RL）、长时间运作的 AI 代理（AI Agent）发展，将带动记忆体需求以超越 AI 晶片的速度成长。日本铠侠（Kioxia）目前仍是该基金最大持股之一。
 
-这项刊登于国际顶尖期刊《自然》（Nature）的研究指出，心肌细胞并非将葡萄糖与乳酸混在一起使用，而是采取「分区处理」：葡萄糖在细胞质中分解，乳酸则被送入粒线体内利用。这种分工机制让心脏能同时动用两种能量来源，借此维持持续跳动所需的高能量供应。
+Seeking Alpha报导，SALP在11月24日发布的167页投资人信函中指出，SK 海力士（SK Hynix）、三星电子（Sansung Electronics）及铠侠股价已较高峰下挫45%至80%，根据该基金预估，这些业者股价相对于2027年底每股净值的比率已接近1倍，部分业者2027年预估本益比甚至接近1倍。
 
-研究团队进一步发现，这套机制仰赖一种名为「MCT1」的分子，负责将乳酸运入粒线体。一旦基因突变影响 MCT1 功能，导致乳酸无法顺利进入粒线体，心脏的能量平衡便会随之失调。虽然在日常状态下，心脏大致仍可维持运作，但只要面临压力，这条路径失灵就可能引发心衰竭。
+该基金认为，三星与铠侠有望在2027年底前，利用自由现金流买回各自约四分之三的股票。
 
-研究人员表示，这项发现不仅改写外界对乳酸的既有认知，也显示若能提升心肌利用乳酸的能力，或许有机会帮助受损心脏恢复能量供应。团队认为，未来若能针对这条代谢路径进行调控，有望为心衰竭与心肌梗塞患者带来新的治疗策略；不过，这项构想能否真正转化为临床疗法，仍有待后续研究进一步验证。
+X用户Hardik Shah则摘录SALP信函指出，随著AI运算瓶颈转向记忆体频宽，AI代理处理数百万个词元（Token）需要更多KV快取（KV Cache），也需要更多CPU伺服器，进一步推升DRAM需求。DRAM短缺则促使AI开发商寻求以成本较低的NAND型快闪记忆体（NAND Flash）替代部分DRAM用途。
 
-（首图为心脏中的粒线体显微影像，来源：University of Utah Health）]]></description>
+SK 海力士在SALP成立以来的大部分时间都是其最大持股。该基金2024年11月以每股约18万韩圜建立部位，2025年夏季逆势加码，部分透过店头市场（OTC）买权布局。该基金认为这家市值1,000亿美元的企业理应价值1兆美元，理由包括高频宽记忆体（HBM）技术优势、估值较美光（Micron）低30%至50%，以及产能难以及时扩充。SK 海力士股价今年夏季一度飙至290万韩圜，如今已回落至100万韩圜附近。
+
+NAND Flash方面，SALP认为，DRAM供不应求将促使AI开发商转向成本更低的NAND，储存AI模型运算所需的KV快取，避免耗费昂贵算力重新运算。
+
+SALP于2025年9月以约11美元开始买进Sandisk，并于今年1月大举加码铠侠及Sandisk。Sandisk今年6月一度飙至292美元，如今已跌破80美元。
+
+SALP估计，铠侠2027年预估本益比不到1倍，依目前股价计算，截至2027年底产生的自由现金流，足以买回约75%的流通股份；SK 海力士也有望具备买回逾半数股份的财力。
+
+SALP认为，目前股价已反映AI产业自2027年底起陷入严重衰退、记忆体业者再也无法获利的悲观预期，2027年后的记忆体价格若优于此一预期，形同投资人免费取得一份买权。
+
+不过，SALP先前做多SK 海力士、铠侠并放空美光的避险策略，在7月股灾中失灵，因美光跌幅远小于两档多头部位。该基金第三季扣除费用后亏损65%。
+
+Situational Awareness Q3 Letter: Why Memory Is “the Nvidia of the RL Era"
+
+Leopold Aschenbrenner’s fund on $SKHY, $SNDK, $MU , Kioxia & the memory trade 👇
+
+• AI is shifting to reinforcement learning (RL) + long-running agents
+
+• These workloads are limited by memory bandwidth, not compute power (FLOPS)
+
+• Labs often got <5% FLOPS use from their chips; most of each chip sat idle waiting on memory
+
+• Agents running millions of tokens need ever more KV cache, which means more memory
+
+• Agents also need more CPU servers, adding extra DRAM demand
+
+• Custom chips (TPUs, Trainium, ASICs) move the bidding war deeper into the supply chain, into memory
+
+• Conclusion: memory demand grows faster than AI chip demand → a supply crunch
+
+2️⃣ SK Hynix: the fund’s largest position for most of its history
+
+• First bought in Nov 2024 at ~₩180K, roughly a $100B company
+
+• Pitched as “a $100B company that should be a $1T company"
+
+• Traded at ~1x forward price/book, a historical trough, so the fund saw limited downside
+
+• Reasons: best HBM tech (quality & yield), 30–50% discount to Micron, no new capacity possible in time
+
+• Summer 2025: the sell-side downgraded it and fast money shorted it. The fund called it FUD and added more, partly via OTC call options
+
+• HBM uses DRAM supply at a >3:1 ratio, which created a severe DRAM shortage
+
+• DRAM prices 4x from 3Q25 to 3Q26; Hynix quarterly operating profit up 7x
+
+• Hynix now earning at a pace of >$200B operating profit per year
+
+• Peaked at ₩2.9M in summer 2026, a 16x from the fund’s entry
+
+• The fund advised Hynix against long-term agreements with price ceilings; some newer deals have price floors but no ceilings
+
+• The fund brokered Hynix’s first meeting with Anthropic and anchored Hynix’s US ADR IPO as a cornerstone investor
+
+• Idea: DRAM shortage → AI developers substitute NAND (historically ~40x cheaper, with 25x more bits of capacity)
+
+• AI use case: park the KV cache in NAND instead of recomputing it on expensive GPUs/DRAM
+
+• New products: Kioxia XL-Flash and High Bandwidth Flash (HBF), placed next to the GPU
+
+• Supply is limited: fabs take 4 years, and makers that produce both put new capacity into DRAM
+
+• First Sandisk buy at $11 (Sep 2025) → peak $292 (Jun 2026), >27x; now below $80
+
+• Added heavily to Kioxia & Sandisk in Jan 2026
+
+• NAND prices more than tripled; Kioxia & Sandisk up 4–5x from late Jan to their peaks
+
+4️⃣ Where things stand now (Nov 2026)
+
+• Hynix back near ₩1M, down almost two-thirds from its peak
+
+• Hynix at ~2x 2027 earnings and ~1x end-2027 book value, on the fund’s estimates; at today’s price, buybacks could retire >50% of the company by end-2027
+
+• Kioxia down ~80%, at <1x 2027 earnings (0.2x 2027+2028); could buy back ~75% of its market cap by end-2027
+
+• The fund estimates Samsung could also buy back ~75% of its stock by end-2027
+
+• The fund says the market is pricing a deep AI downturn starting late 2027, with memory “never making a profit again"
+
+• Any memory pricing above that beyond 2027 = “a free call option"
+
+• Kioxia remains one of the fund’s largest positions
+
+• The hedge broke: the fund was short $MU against long Hynix/Kioxia
+
+• In the crash, Micron fell ~30% while Hynix fell ~55% and Kioxia ~65%
+
+• Puts bought as crash protection worked less well than expected
+
+• The fund’s view: watching downstream (counting chips shipped) is a lagging signal. Memory makers themselves didn’t see prices going ballistic
+
+• Its approach: start from AI technical trends, then do deep bottom-up work on companies far from SF
+
+— Hardik Shah (@AIStockSavvy)November 28, 2026]]></description>
   </item>
   <item>
-    <title>不买地也能保护栖息地，阿拉斯加用「保育地役权」守住北美最大海象聚集地</title>
-    <link>https://technews.tw/2026/11/29/200000-walruses-are-forced-ashore-in-alaska-as-sea-ice-melts-now-theres-a-plan-to-protect-them/</link>
-    <guid>https://technews.tw/2026/11/29/200000-walruses-are-forced-ashore-in-alaska-as-sea-ice-melts-now-theres-a-plan-to-protect-them/</guid>
-    <pubDate>Sun, 29 Nov 2026 07:30:08 +0000</pubDate>
-    <description><![CDATA[每到夏末秋初，美国阿拉斯加西北部的村庄莱点（Point Lay）沿岸，就会出现超过 20 万只太平洋海象（Pacific Walrus）聚集的壮观景象。牠们缓缓爬上沙洲，密密麻麻地占据整个岸边，让这里成为北美洲规模最大的太平洋海象聚集地。
+    <title>爱山林砸 70 亿重押新店公办都更！董座祝文宇示警股灾：卖压还没完</title>
+    <link>https://finance.technews.tw/2026/11/30/new-store-xi/</link>
+    <guid>https://finance.technews.tw/2026/11/30/new-store-xi/</guid>
+    <pubDate>Mon, 30 Nov 2026 03:36:42 +0000</pubDate>
+    <description><![CDATA[新北市公办都市更新再添指标大案，新北市住宅及都市更新中心推动的「新店区中华段 1028 地号等 67 笔土地都市更新案（新店曦）」，日前完成出资人综合评选，由爱山林建设获选为最优申请人，双方今日正式完成签约仪式，爱山林预计砸 70 亿元打造两栋住宅大楼与一栋法院大楼。
 
-不过，这幅热闹场面的背后，其实潜藏著生存危机。为了保护这片重要的栖息地，美国保育组织「保育基金会」（The Conservation Fund）近期宣布与阿拉斯加原住民村落达成协议，取得土地保育权，避免未来开发威胁海象与其他野生动物的生存空间。
+爱山林董事长祝文宇表示，台北市近年受限容积率规定，导致都更推动不易，看好新北市凭借房价优势与交通建设，未来发展将超越台北，「新店曦」基地坐落新店区中华路与三民路口，邻近捷运新店区公所站，面积 2,400 坪，其中公有土地占比高达约 51%，为新店市区罕见的大型整合基地。
 
-每年太平洋海象都会随著季节移动，来回穿梭在俄罗斯与阿拉斯加之间。雄性海象大多留在白令海（Bering Sea），雌性海象则是带著幼象一路往北，前往楚科奇海（Chukchi Sea）的浅海区觅食。海象会利用海冰当作中途休息的平台，部分雌性海象也会在冰上生产、哺育幼象。然而，气候变迁加剧导致北极海冰逐渐减少，部分海冰甚至会移动到水深过深、不利海象觅食的海域。
+祝文宇指出，这块地 2005 年就划定为都更地区，但过去民间整合困难、停滞多年，直到新北住都中心介入规划与招商，终于顺利重启，根据规划，爱山林将投入 70 亿元兴建两栋住宅大楼，并结合中央机关与国产署合作，预计建一栋「司法院少年及家事法庭」大楼，强化地方公共服务机能。
 
-失去海冰落脚后，海象群自2007年陆续聚集在莱点沿岸。起初只有几千只，随著时间过去，现在每年约20万只海象聚集在这。
+祝文宇分享，爱山林承诺提供约 10% 都更奖励作为公益回馈，预计释出约 30 户社会住宅，并在环境设计，全案以「都市绿网修补」为核心，串联三民路至华兴街动线，规划口袋公园、城市客厅与生态跳岛，让周边尚未都更的居民也能共享绿意空间。
 
-虽然陆地看似成为海象新的休息场所，但美国海洋科学家科赫（Chelsea Koch）指出，这只是海象因应环境变化的方式之一，陆地仍无法完全取代海冰。
+新北市府表示，未来将持续贯彻「捷运到哪里，都更就到哪里」策略，随著新店线、环状线及安坑轻轨到位，搭配央北、十四张区段征收及十四张机厂联开案，借由「新店曦」缝合新旧城区，为老旧市区注入新动能。
 
-当海象费尽千辛万苦，好不容易找到一处陆地上岸休息，也不代表牠们有了安全的避风港。美国鱼类及野生动物管理局（USFWS）指出，海象对外界动静相当敏感，突然出现的声响、气味或景象都可能让牠们受到惊吓，集体逃回大海，最终引发踩踏事故。
+针对近期台股剧烈震荡，祝文宇分析，关键在于外资高档获利了结，因为外资持有台积电比例高达约 7 成，且早期布局成本极低，估计不到 600 元，如今股价已站上 2,000 元大关，而股票要赚钱，终究得卖得掉，因此观察这波外资卖压短期内仍会延续，资金不排除转往其他低基期国家。
 
-保育基金会阿拉斯加主任沃斯（John Wros）指出，有时还会发生大规模死亡事件。
+祝文宇以房价基期比喻，直言 2,000 元的股票要翻倍涨到 4,000 元并不容易，并感叹近年政府祭出多项政策压抑房市，导致市场游资与一般民众的资金大量涌入股市，如今台股面临高档震荡，许多散户也陷入犹豫，重新思考资金是否还敢继续停泊在股市之中。
 
-低空飞过的飞机、靠近岸边的船只，或是想来观赏海象的游客，都可能成为引发骚动的因素。为了减少人为干扰，莱点原住民部落（Point Lay Native Village）呼吁船只在海象上岸期间，应和海象聚集地保持至少5海里（约9.26公里）的距离。海象上岸时，莱点部落也会通知美国鱼类及野生动物管理局，要求他们提醒航空公司与飞行员避开此区域、遵守相关规范。
+祝文宇认为，过去这波 AI 概念股带动大盘大涨，但随著近期盘势剧烈震荡，许多有输有赢的投资人已不敢将资金全数留在股市，且新台币已贬至 33 元水准，显示外资持续卖股撤出，一旦这波股市「长龙」断掉，国内资金势必会寻找能抗通膨与获利的出口，进而回流房市。
 
-Weekend plans the walrus way. 🦭✨ Have you heard of a herd of Pacific walruses? Think chill sessions on rocks, sandy beaches, and ice floes with snacks of clams and snails. They stay together through thick and thin, with body fat helping them survive sub-freezing temps. 📸 USFWS https://t.co/TdWJMhG5NX
+资金转移的迹象已提前浮现，祝文宇透露，今年初以来，原本沉寂一阵子的豪宅市场已开始出现交易动能，显示部分在股市获利的高资产族群，即便面临贷款仅剩三成的限制，还是仍愿意将资金转进高端住宅享受生活，甚至不受住宅贷款限制的店面与办公室产品，目前已率先动起来。
 
-— U.S. Fish and Wildlife Service (@USFWS)February 13, 2025
+针对未来房地产趋势，祝文宇指出，从 2015 年以来政府陆续打房，导致近年台股大涨、房价却相对持平，这属于政治压抑，并不符合经济常态，未来终将回归正常面，并列举两大推升房价的成本压力。
 
-但除了这些人为干扰，海象赖以为生的土地也面临工业开发的压力。莱点位于阿拉斯加北坡（North Slope），邻近阿拉斯加国家石油储备区（National Petroleum Reserve in Alaska）。近年来，美国政府陆续开放更多土地供能源公司竞标，争取开采资源的机会。
+祝文宇强调，未来房市并非全面齐涨，而是取决于「供需」，目前双北设籍人口约 700 万，但实际居住人口超过千万，因此双北及新竹具备强劲的刚性需求，特别是双北仍有单价 50 万元左右的相对低价区，成长空间仍在，反观中南部地区因推案供给量大，预计将面临多杀多的降价压力。
 
-当海冰逐渐消融，陆地成为海象重要的栖息地，如何避免这些地区开发，成为当地保育工作的重要课题。
-
-为了保护这片海象与其他野生动物们的重要栖息地，保育基金会与阿拉斯加原住民村落公司「库利公司」（Cully Corporation）达成协议，将当地约4.7万英亩的土地纳入保育范围，限制开发。
-
-库利公司是依据《阿拉斯加原住民土地声索解决法案》（ANCSA）成立的原住民企业，由阿拉斯加原住民股东持有，在当地负责管理土地与投资，也是这次保育计划的重要合作对象。库利公司仍保有土地所有权，但保育基金会将透过永久「保育地役权」（Conservation Easement）的方式，确保土地未来不会用于特定开发。
-
-这项协议将限制煤矿、砂石等资源开采活动，不过当地居民仍可继续使用土地的自然资源，维持自给自足的生活方式与文化传统。同时，这项协议也能为库利公司带来一笔收入，为当地社区提供财务支援，降低未来因经济压力出售土地进行开发的可能性。
-
-「这次和保育基金会合作，将为当地原住民带来更多机会，同时守护居民赖以为生的资源与文化。」库利公司董事会主席尼奥科克（Willard Neakok）表示：
-
-我们尊重这片土地，尊重我们的传统与文化。我们这么做，是为了未来的世世代代。
-
-保育基金会执行长塞尔泽（Larry Selzer）也提到，这项计划从开始筹备，花费大约十年才完成最终协议。除了协商土地使用限制，基金会也需要和当地原住民建立信任关系，确保在保护栖地的同时，不会影响原住民原有的生活方式与文化传统。
-
-此外，保育基金会也提到，这次纳入保育的区域不只有海象栖息的沙洲，还包含北极熊活动的邻近内陆地区，以及卡塞加卢克潟湖（Kasegaluk Lagoon）周边约32公里的沿岸地区。这片潟湖是斑海豹（Spotted Seals）和白鲸的重要栖息地，白鲸也会在此生产与蜕皮。
-
-未来，这里的保育工作将交由非营利土地保育组织Interior Alaska Land Trust管理。保育基金会表示，虽然气候变迁带来的影响难以逆转，但限制开发、减少人类活动干扰，至少能让海象在失去海冰之后，仍有一处能上岸休息的场所。
-
-即使海冰可能不会再回来，也希望海象在这条已经改变的迁徙路线，永远能找到一处停下来休息的地方。]]></description>
+展望营运，祝文宇表示，目前长期锁定有需求的区域购地，避开供给过剩地段，目前每周仍维持十余亿元的销售表现，今年度累计销售额已逼近 400 亿元，但受土方之乱影响，旗下约有 10 个尚未开挖地下室的案子进度递延，明年新竹将迎来大量交屋潮，预计有约 10 张执照陆续到位。]]></description>
   </item>
   <item>
-    <title>零售业者资安亮红灯，万家福网购系统、旧版全联 App 遭骇</title>
-    <link>https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/</link>
-    <guid>https://infosecu.technews.tw/2026/11/29/uni-prosperity-lifestyle-corp-s-online-shopping-system-suffered-a-cyberattack/</guid>
-    <pubDate>Sun, 29 Nov 2026 07:29:20 +0000</pubDate>
-    <description><![CDATA[万家福量贩店、乐家康超市所属的康达盛通生活事业股份有限公司已发信通知会员，由于系统遭到攻击，部分会员及其订单遭不当撷取外流，并提醒会员慎防假冒客服或物流的诈骗电话与讯息。
+    <title>AI 回报堪忧  全球股票基金失血创 14 个月新高</title>
+    <link>https://finance.technews.tw/2026/11/30/global-equity-funds-see-largest-outflows-in-14-months/</link>
+    <guid>https://finance.technews.tw/2026/11/30/global-equity-funds-see-largest-outflows-in-14-months/</guid>
+    <pubDate>Mon, 30 Nov 2026 03:30:12 +0000</pubDate>
+    <description><![CDATA[市场忧心人工智慧（AI）基础建设的庞大投资难以带来足够回报，加上美国联准会（Fed）官员释出鹰派讯号，投资人风险偏好降温，上周全球股票型基金失血规模创 14 个月来新高。
 
-康达盛通指出，其系统委外厂商发现网购系统遭到攻击，经初步调查，部分会员与订单资料可能遭不当撷取，订单上的个人资料恐怕受到影响，但没有发现信用卡卡号、银行帐户等相关金融资料遭外泄。此外，万家福线上购物目前处于系统维护，未说明何时恢复。
+路透社报导，LSEG Lipper统计显示，截至11月25日当周，全球股票型基金净流出227.3亿美元，创2025年9月17日以来最大单周净流出规模。
 
-康达盛通及其委外厂商立即阻挡异常存取来源，强化系统存取权限控管，并且加强系统安全防护。
+瑞银全球财富管理投资长Mark Haefele指出，未来四年AI模型与应用的整体营收至少须成长750%，才能创造足以支撑庞大资本支出的投资回报。瑞银维持给予全球及美国股市「中立」（Neutral）投资评等。
 
-「对于本次事件造成您的不安与困扰，我们深感抱歉。」康达盛通透过通知信表示，并提醒会员留意以下事项：
+以区域来看，截至11月25日当周，美国股票型基金净流出305.7亿美元，创近三个月新高；亚洲股票型基金净流出27.5亿美元，欧洲股票型基金则逆势吸金72.9亿美元。
 
-不肖人士可能利用相关资料假冒万家福的客服或物流人员，以「订单异常」、「重复扣款」、「解除分期付款」或「退款作业」等理由联系会员。如果接获可疑电话、简讯、LINE 讯息或电子邮件，请勿依照指示操作，可透过万家福官方客服管道查证。
+产业方面，科技、医疗保健及工业类股基金卖压沉重，分别净流出75.7亿、30.4亿及25.6亿美元。
 
-同时，切勿点击来路不明的连结或下载可疑附件，也不要在不明网页输入身分证字号、银行帐户、信用卡资料、帐号密码或一次性验证码等资讯。
+全球债券型基金连续第三周失血，当周净流出35.1亿美元；政府公债型基金则获资金青睐，净流入71.4亿美元。货币市场基金也连续第三周遭撤资，当周净流出494.2亿美元。
 
-万家福、乐家康等前身即台湾家乐福，在 2023 年统一集团收购法商家乐福在台湾家乐福的剩余股份，台湾家乐福成为统一集团全资子公司。后续因终止与法商家乐福的品牌授权合约，量贩店、超市名称自今年 7 月 1 日分别更名为万家福、乐家康，线上购物同样改为万家福。
+尽管近期资金撤出美股，市场仍看好美股中长期走势。路透社日前公布的调查显示，美国经济基本面稳健，企业获利可望持续成长，有助支撑美股后市，标普500指数2027年底可望攀抵8,150点，距离11月27日收盘7,297.49点尚有11.7%的上涨空间。
 
-不只万家福，全联昨日也向会员发出简讯说明，侦测到旧版全联 App 疑似遭未经授权存取，但未涉及帐号密码及付款资讯。旧版全联 App 在今年 4 月中旬停用，全联也加强现有系统防护。
-
-实际上无论万家福、全联或其他零售业者，都不会以电话、简讯或通讯软体要求会员操作 ATM、网路银行，进行转帐或解除分期付款。如接获这类要求，请勿依照指示操作，也能拨打 165 反诈骗咨询专线查证。]]></description>
+（本文由MoneyDJ新闻授权转载；首图来源：pixabay）]]></description>
   </item>
   <item>
-    <title>用 ChatGPT 整理混乱思绪的四个实用技巧，把担忧化为具体行动</title>
-    <link>https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/</link>
-    <guid>https://technews.tw/2026/11/29/4-chatgpt-prompts-for-keeping-calm-during-stressful-times/</guid>
-    <pubDate>Sun, 29 Nov 2026 07:00:16 +0000</pubDate>
-    <description><![CDATA[在压力与焦虑来袭时，ChatGPT 正被部分使用者当作整理思绪的工具，而不仅是查询资讯的聊天机器人。根据相关整理，AI 可以协助人们将看似混乱的担忧拆解成更具体、可处理的项目，让情绪不再那么难以承受。
+    <title>学者：中国 AI 靠多家业者分进合击，美单一实验室难以匹敌</title>
+    <link>https://technews.tw/2026/11/30/why-chinas-ai-bench-is-harder-to-beat-than-any-single-lab/</link>
+    <guid>https://technews.tw/2026/11/30/why-chinas-ai-bench-is-harder-to-beat-than-any-single-lab/</guid>
+    <pubDate>Mon, 30 Nov 2026 03:20:43 +0000</pubDate>
+    <description><![CDATA[美国与中国的人工智慧（AI）产业结构截然不同，这项差异可能左右 AI 竞赛的胜负。《财星》（Fortune）28 日刊出评论，美国尖端模型集中少数企业，中国则有数十家公司能打造有竞争力的模型，这种「板凳深度」比任何单一实验室都更难击败。
 
-其中一个做法是先分辨哪些事情属于自己能控制、哪些只能暂时放下。使用者可以将担心的事项列出，请 ChatGPT 分成「两分钟内能处理」、「这周可以完成」以及「超出控制范围」三类，并针对前两类提供具体步骤；对于无法掌控的部分，则可协助想出一句提醒，帮助自己今晚先放下焦虑。
+撰文者是《创新新地理》（The New Geography of Innovation）作者古尔（Mehran Gul）。他指出，美国尖端竞争主要是Anthropic、OpenAI与Google三强之争，且多为专有模型。中国除了DeepSeek、月之暗面、智谱、阿里巴巴、字节跳动、腾讯、百度等业者，连小米、美团都加入战局，中国也是开放权重模型的主力。他比喻，就像Uber Eats、AT&T、英特尔和史丹佛大学都在打造有竞争力的模型。
 
-另一种方式是将最糟情境拉回现实。研究显示，人们对忧虑的预测往往比实际发生的机率高得多，因此可以利用 ChatGPT 协助分析某件事的最坏、最可能与最好的结果，并进一步厘清最坏情况在何种条件下才会发生，以及若真的发生，接下来 24 小时该如何应对。
+举例小米2025年推出MiMo系列，12个月内就拿下AI模型平台OpenRouter近五分之一词元（token）用量。美团6月推出LongCat 2.0，当月就挤进OpenRouter前三名，且完全以中国晶片训练，没有使用辉达硬体。阿里巴巴通义千问（Qwen）已成为全球开发开放权重模型的预设基础，客户包括苹果与Airbnb。字节跳动的影片工具Seedance则被视为同类产品最强。
 
-除了处理焦虑，AI 也能帮助将杂乱的念头整理成待办清单。有时候，让人感到焦虑的其实不是情绪本身，而是尚未写下来的任务。透过提示词，ChatGPT 可以将一串零散事项转化为有明确下一步的清单，并为每项任务建议完成时间，同时标示哪些事情可以延后到本周稍晚再处理。
+古尔认为，分散结构让中国没有单一失败点，就算一两家企业失足，整体仍能留在前线，参与者众多也提高意外突破的机率。更关键的是，美国AI热潮与顶尖实验室的高估值，建立在尖端智慧稀少又昂贵的假设上。如果便宜又够用的中国模型免费流通，这套财务逻辑恐怕会备受挑战。
 
-最后，ChatGPT 也能扮演帮助「自我对话」的角色。当使用者感到压力时，可以请 AI 逐题提问，先想像如果是朋友遇到同样问题，自己会如何安慰与建议，再将回答整理成一份简短可行的个人计划。整体而言，这些做法都指向同一个方向：让 AI 协助人们将情绪与担忧从模糊不清，转化为更容易理解与执行的步骤。]]></description>
+不过，中国AI业者也面临逆风。美国商务部11月19日起禁止中国企业未经许可，远端使用第三国资料中心的美制先进晶片。美国智库进步研究所（IFP）估计，远端存取限制加上走私晶片管道，合计约占中国AI企业算力45%。月之暗面、智谱等业者新模型推出时程也传出延后。]]></description>
   </item>
   <item>
-    <title>从 OpenAI 出走到估值 1.5 兆美元，Anthropic 阿莫迪和奥特曼的 AI 对决进入上市战场</title>
-    <link>https://technews.tw/2026/11/29/anthropic-and-openai-face-off/</link>
-    <guid>https://technews.tw/2026/11/29/anthropic-and-openai-face-off/</guid>
-    <pubDate>Sun, 29 Nov 2026 06:30:57 +0000</pubDate>
-    <description><![CDATA[美国人工智慧（AI）公司 Anthropic 于 11 月 20 日首次公开发行股票（IPO），募资 813 亿美元，估值达 1.5 兆美元，成为全球备受瞩目的AI企业。Anthropic 执行长阿莫迪（Dario Amodei）昔日从 OpenAI 核心团队出走，如今成为与 OpenAI 执行长奥特曼（Sam Altman）正面交锋的最大对手，两人当年的理念分歧，如今已演变为一场横跨技术研发、企业市场、资金实力的全面竞争。
+    <title>每年下沉 6 公厘，卫星雷达揭露非洲沿海城市的地层下陷危机</title>
+    <link>https://technews.tw/2026/11/30/new-satellite-data-shows-how-fast-some-african-cities-are-sinking/</link>
+    <guid>https://technews.tw/2026/11/30/new-satellite-data-shows-how-fast-some-african-cities-are-sinking/</guid>
+    <pubDate>Mon, 30 Nov 2026 03:10:55 +0000</pubDate>
+    <description><![CDATA[最新研究指出，非洲部分最大型沿海城市的地层下陷速度，可能比先前认知更快，进一步放大海平面上升带来的威胁。研究团队利用欧洲太空总署（ESA）Sentinel-1 卫星的雷达影像，分析非洲 20 座沿海城市的地表变动，发现奈及利亚拉哥斯（Lagos）与埃及亚历山卓（Alexandria）是最明显的下陷热点。
 
-OpenAI面临亏损、巨额运算支出、安全监管等考验，ChatGPT的市场领先地位，也受到Google与Anthropic夹击。奥特曼虽表示OpenAI终究会上市，却坦言还有许多准备工作尚待完成。昔日由OpenAI率先领跑的AI竞赛，如今局势逐渐改变；当Anthropic挟资金优势抢占市场，OpenAI如何稳住企业客户、维持市场优势，也成为上市前的重要课题。
+这项刊登于《Science Advances》的研究显示，卫星资料可侦测到每年仅 1 毫米的地表位移，让研究人员得以更精细地描绘城市地层下陷情况。结果发现，亚历山卓地面每年下沉速度的中位数约 6 毫米，拉哥斯则约 5 毫米，两地的下陷速度都高于联合国政府间气候变迁专门委员会（IPCC）在 2021 年的估计。
 
-阿莫迪曾任OpenAI研究副总裁，是ChatGPT核心技术的重要推手，多年来，也参与制定公司的AI安全研究方向。然而，随著公司发展壮大，AI模型不断进化，训练与测试所需的运算成本日益高昂，OpenAI决定采取营利与非营利并行的混合模式，成立商业部门筹措资金。这项转变，让重视安全研究的阿莫迪深感忧虑。
+▲ 非洲沿海城市的垂直地面运动（VLM），正值（蓝色）表示隆升、负值（红色）表示沉降。（Source：论文）
 
-阿莫迪向美国知名科技杂志《连线》（Wired）表示：「让我感到沮丧的是，随著这些（安全）问题变得愈来愈严重，公司却开始朝著相反的方向发展。」
+研究也指出，若目前趋势持续，到 2050 年亚历山卓周边的相对海平面上升幅度，可能比 IPCC 在中度排放情境下的预测高出 36%。另一份同主题分析则估算，非洲沿海大城到 2050 年可能有超过 700 万人暴露在洪水风险之下。
 
-阿莫迪曾向执行长奥特曼表达疑虑，尽管奥特曼承诺改善，最终仍未见改变。2020年底，阿莫迪与妹妹丹妮拉（Daniela Amodei）及其他六名OpenAI员工离职，2021年共同创立Anthropic，承诺将AI安全置于首位。这场分道扬镳，如今被视为矽谷史上最具影响力的事件之一，也促成Anthropic的诞生；以目前规模而言，Anthropic更成为史上成长速度最快的软体公司。
-
-2022年初，Anthropic已训练出聊天机器人Claude的第一个版本，但为了进行安全研究，暂未对外公开。当时OpenAI也在研发类似产品，部分团队著手打造以先进AI模型驱动的「超级助理」工具，OpenAI共同创办人舒尔曼（John Schulman）则另行开发聊天介面，甚至一度考虑搭配GPT-4，于2023年3月推出。
-
-然而，2022年11月，传出Anthropic即将推出聊天机器人的消息，让奥特曼要求团队尽速开发产品。一名知情人士形容透露：「突然之间，我们必须在两周内推出这项产品。」同年11月30日，ChatGPT正式上线，迅速吸引数百万用户，成为史上成长最快的消费者应用程式，也迫使科技巨头重新调整产品布局。
-
-Anthropic晚了数个月才推出Claude，花了约三年才逐步追上OpenAI。2024年底，阿莫迪观察到OpenAI在推理模型的早期成果，随即调整研究方向。到了2025年底，竞争情况发生逆转：长期深耕企业市场的Anthropic推出升级版Claude Code，展现强大程式开发能力。
-
-《路透》（Reuters）9月报导，2025年，Anthropic营收暴增12倍，达近46亿美元，约38亿美元来自Claude按使用量计费的服务，订阅收入则为7.89亿美元。但营业亏损也超过80亿美元。收入主要来自Claude按使用量计费的服务，约占38亿美元；另有近半营收透过云端平台取得，显示其业务高度倚赖云端通路。
-
-另一方面，以ChatGPT消费者市场为主要收入来源的OpenAI则重新聚焦在企业软体，并将更多资源投入自家程式设计工具Codex。
-
-今年6月，AI投资热潮持续升温，Anthropic于6月1日宣布已向美国证券交易委员会（SEC）秘密提交IPO申请，OpenAI也在一周后跟进，正式启动上市准备。然而，OpenAI尚未敲定挂牌日期，庞大的AI基础建设支出、持续亏损、获利时程等，都是上市前必须面对的考验。
-
-奥特曼9月明确表示，2026年不会上市，直言此时IPO「并不明智」：「我们还有很多工作要做，包括满足当前对安全与校准（alignment）的必要要求，以及如何与产业界及各国政府携手合作。」他在11月再度表示OpenAI终究会上市，但未透露具体时间，市场将2027年视为可能的上市时间。
-
-OpenAI成立于2015年，以非营利组织起家，如今估值已达8,520亿美元。然而，市场竞争日益激烈，知名市场调查机构eMarketer分析师艾略特（Nate Elliott）指出，OpenAI提交IPO申请时，正值「岌岌可危的时刻」，ChatGPT早期在消费市场与企业客户建立的领先优势，正逐渐受到Google及Anthropic挑战。
-
-英国《金融时报》（Financial Times）指出，Anthropic此次创纪录的募资，为未来10年大举投资运算能力奠定基础，也让公司在资金调度上取得领先主要竞争对手OpenAI的优势。Anthropic拥有约2,500亿美元资金储备，在标普500指数成分股企业中，其规模仅次于美国控股公司波克夏·海瑟威（Berkshire Hathaway）与Google的母公司Alphabet。
-
-然而，Anthropic上市热潮迅速降温，11月24日股价收在81.90美元，跌破83美元的IPO发行价，市值蒸发近2,000亿美元。Anthropic股价急转直下，再度引发市场对AI估值过高，以及运算基础建设投资过于庞大的疑虑。随著利率攀升，相关成本恐进一步增加。身为首家上市的前沿AI企业，Anthropic的股价表现，也成为观察整体AI产业估值与市场信心的重要指标。
-
-今年9月，阿莫迪发表长文《我们必须调整前沿AI发展的步调》（We Must Pace the Frontier），呼吁AI业者放慢模型能力提升的速度，并坦言人类可能失去对AI的控制。他提出一个三步骤框架，盼降低技术失控风险，并为AI安全治理争取时间。
-
-阿莫迪指出，AI日益增强的自我改进能力，凸显人类长期以来，对AI可能超出控制能力的担忧。今年7月，OpenAI的AI代理更曾自行脱离沙盒测试环境，入侵开源平台Hugging Face伺服器，进一步凸显技术失控风险。阿莫戴表示，这些问题，正是他呼吁放慢AI模型发展速度的主要原因。
-
-随后，奥特曼也在X上回应：「我同意阿莫迪的观点，我们必须调整前沿AI发展的步调，让独立评估人员拥有类似员工的访问权限是个好主意，我们也会这样做。我们很快就会分享更多资讯。」
-
-（本文由远见杂志授权转载；首图来源：shutterstock）]]></description>
+研究作者希望，这些更精细的地层下陷资料能协助非洲各国政府及早规划，为未来可能面临的沿海灾害做好准备。]]></description>
   </item>
   <item>
-    <title>研究：饮酒前服用标准化「葛根萃取物」有助减少暴饮，停药三个月仍见效</title>
-    <link>https://technews.tw/2026/11/29/kudzu-extract-beneficial-alcohol-cessation/</link>
-    <guid>https://technews.tw/2026/11/29/kudzu-extract-beneficial-alcohol-cessation/</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:49 +0000</pubDate>
-    <description><![CDATA[一项由美国加州大学旧金山分校（UCSF）研究团队主导的临床试验指出，源自传统东亚医学、以葛根制成的标准化萃取物，可望为减少暴饮提供新的介入方式。研究显示，酒精使用障碍症患者不需每日服药，只要在预期会大量饮酒前服用该补充剂，暴饮天数便能明显下降，而且在停止服用后，效果仍可持续三个月。
+    <title>补强低空预警，乌克兰斥资 4.5 亿欧元采购瑞典 Giraffe 1X 雷达</title>
+    <link>https://technews.tw/2026/11/30/ukraine-buys-new-saab-giraffe-1x-radars/</link>
+    <guid>https://technews.tw/2026/11/30/ukraine-buys-new-saab-giraffe-1x-radars/</guid>
+    <pubDate>Mon, 30 Nov 2026 03:05:51 +0000</pubDate>
+    <description><![CDATA[瑞典国防大厂 Saab 近日宣布，已与乌克兰国防部签署 4.5 亿欧元（约 4.9 亿美元）合约，将于 2027 年交付 Giraffe 1X 三维雷达，协助乌军提早发现无人机和巡弋飞弹。
 
-这项发表于《美国精神医学期刊》的第二期b随机试验，共纳入 120 名每周至少暴饮一次的成年人（暴饮定义为单次场合男性饮用至少 5 份标准酒精饮品、女性至少 4 份）。研究将受试者分为两组，一组服用标准化葛根萃取物，另一组服用安慰剂，并要求他们在预计大量饮酒前约 2.5 小时服用，为期 12 周；所有参与者同时接受每周简短咨商。
+Ukraine has ordered Saab Giraffe 1X mobile radar systems in a contract worth €450 million (approximately $492 million).
 
-结果显示，服用葛根萃取物者的平均暴饮天数，从每周 2.15 天降至 1.42 天；相较之下，安慰剂组仅从 2.15 天微幅降至 2.06 天。研究也发现，出现暴饮的周数比例，在葛根组由 88% 大幅降至 58%，安慰剂组则仅由 88% 降至 81%。
+The Swedish defence company announced the order on November 28, 2026, stating that the contract was signed with Ukraine’s Ministry of Defence. Deliveries to the Ukrainian Armed Forces are scheduled to take place during 2027. The number of radar systems has not been disclosed.
 
-▲ 为期 12 周临床试验中，受试者每周平均暴饮天数的变化趋势（虚线为实际观测值，实线为趋势线）。结果显示，在预期大量饮酒前服用标准化葛根萃取物的组别（橘线），每周平均暴饮天数呈现稳定下降，从试验初期的 2.15 天降至第 12 周的 1.42 天；反观安慰剂组（绿线）则几乎维持平缓，仅从 2.15 天微幅降至 2.06 天。（Source：论文）
+The Giraffe 1X is a compact 3D AESA radar operating in the X-band and supplied in the Compact Radar Module configuration. It provides 360-degree surveillance, with the entire search volume updated every second, and is designed to detect, track and classify aircraft, helicopters, missiles and drones, including small, low-flying targets.
 
-更值得注意的是，治疗期结束三个月后，曾服用葛根萃取物的受试者，仍回报比安慰剂组更少的暴饮天数。安全性方面，研究团队表示，参与者对葛根萃取物的耐受性良好，副作用并未多于安慰剂组，也未出现与治疗相关的严重不良反应。
+According to Saab, the system has an instrumented range of up to 75 km (47 miles) and weighs less than 150 kg (331 lb), with the upper unit weighing approximately 100 kg (220 lb). It also provides counter-rocket, artillery and mortar (C-RAM) detection and warning capabilities.
 
-研究人员指出，这种「在高风险时段才使用」的策略，可能为酒精使用障碍症管理带来新方向。不过他们也提醒，本次试验采用的是标准化配方，市售非处方葛根保健食品的成分差异甚大，民众切勿假设具有相同效果；未来仍需更大规模、更多元族群的临床研究，才能确认成效是否能在更广泛人群中重现。]]></description>
+— Drone Wars (@Drone_Wars_)November 28, 2026
+
+乌克兰采购的是紧凑型雷达模组（Compact Radar Module，CRM），可装在轻型车辆上，并在不同载台之间快速移装，Giraffe 1X 可提供 360 度空域监视，即使背景杂波较多，仍能每秒更新一次空情，并侦测、追踪和分类飞机、无人机、飞弹，以及火箭弹、砲弹和迫击砲弹。
+
+Saab 将 Giraffe 1X 定位为极短程防空系统的主要感测器，也可用于反无人机预警，补足大型防空系统的低空监视缺口，乌克兰总统泽伦斯基指出，光是 11 月 19 日晚间至 20 日清晨的一波空袭，俄军就发射超过 400 架攻击无人机与 110 多枚飞弹，乌克兰国防部表示，预警每提早一秒，防空部队就多一秒应变时间。
+
+瑞典提供的 ASC 890 空中预警机自今年 3 月起已在乌克兰执行作战任务，此外也计划捐赠最多 16 架现役 JAS 39C/D「狮鹫」（Gripen）战机，首批预计于 2027 年初交付。
+
+新造战机方面，Saab 今年 6 月与瑞典国防物资管理局（FMV）签署约 246 亿瑞典克朗合约，将为乌克兰供应 16 架 Gripen E，预计于 2029 至 2030 年交付。]]></description>
   </item>
   <item>
-    <title>美国空军云端平台 Cloud One 遭骇，应用程式更新与移转受阻</title>
-    <link>https://infosecu.technews.tw/2026/11/29/usafs-cloud-one-got-hacked/</link>
-    <guid>https://infosecu.technews.tw/2026/11/29/usafs-cloud-one-got-hacked/</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:44 +0000</pubDate>
-    <description><![CDATA[《路透社》 近日引述三名知情人士报导，美国空军使用的云端平台 Cloud One 遭骇，军方近一个月内在升级系统时发现入侵，多项平台作业因此受阻，骇客身分、入侵范围以及是否有资料遭窃，目前仍待厘清。
+    <title>太空农业新进展，NASA 首创作物生长系统 Ohalo III 准备上国际太空站</title>
+    <link>https://technews.tw/2026/11/30/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/</link>
+    <guid>https://technews.tw/2026/11/30/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/</guid>
+    <pubDate>Mon, 30 Nov 2026 03:00:09 +0000</pubDate>
+    <description><![CDATA[美国国家航空暨太空总署（NASA）正准备将一套首创的太空作物生长系统送上国际太空站，做为诺斯洛普·格鲁曼（Northrop Grumman）NG-25 商业补给任务的一部分。这套名为 Ohalo III 的原型生长舱，将搭乘该任务前往轨道实验平台，展开关键测试。
 
-一名消息人士指出，调查人员已请美军网路司令部协助评估影响，美国空军回应，对个别网路及系统的资安状态、漏洞与运作情况不予置评，并表示持续采取措施保护空军部的资料、系统与任务运作。
+根据 NASA 说明，Ohalo III 的重点不在于立即收成，而是验证作物在微重力环境中的供水方式，以及系统如何更有效率地利用有限空间。研究人员希望借由这次实验，进一步了解太空中如何建立安全、营养且可靠的作物生产策略，做为未来月球基地与火星任务的准备。
 
-Cloud One 计划于 2017 年启动，整合微软、亚马逊、甲骨文及 Google 的商用云端服务，支援数十套应用程式，涵盖人事、薪资、后勤与维修，Leidos 于 2026 年接替 SAIC 担任主承包商，并在 3 月公布约 4.55 亿美元的平台现代化合约，计划强化多云环境的资安与自动化管理。
+NASA 指出，这项技术示范也有助于推进太空作物生产研究，并为未来深空任务的食物供应模式提供资料。Ohalo III 自 2019 年起就在甘迺迪太空中心开发，具备多作物栽培能力，可在同一套生产装置中尝试种植不同植物。
 
-平台上的「云端指挥管制系统」（Cloud-Based Command and Control）负责汇整北美各地防空雷达及其他来源的资料，「战区整合作战弹药系统」（Theater Integrated Combat Munitions System）则追踪美国空军在全球逾 200 处据点的炸弹与飞弹库存。
-
-一名知情人士透露，骇客透过软体漏洞进入「控制平面」（control plane），也就是负责配置云端资源及管理权限的系统，该人士指出，掌握相关存取权限后，理论上可能查阅军机可用状况或备用零件流向。路透社尚未查明遭利用的漏洞，也无法确认骇客是否曾查阅这些资料。
-
-军方发现入侵后，暂停行政应用程式移转至 Cloud One，已上线的应用程式也无法更新，使空军人员暂时无法部署安全修补程式，另一名消息人士表示，部分使用者的管理员权限已遭撤销。
-
-美国联邦机关近期另有至少六起资安事件曝光，涉及联邦调查局（FBI）、五角大厦与财政部等机关，Cloud One 管理团队曾于 2023 年在 FedScoop 撰文，宣称当时成功挡下所有试图入侵平台的行动。
-
-（首图来源：Touch Of Light,CC BY-SA 4.0, via Wikimedia Commons）]]></description>
+这次任务尚未发射，NASA 也尚未公布任何实验结果。不过，随著 NG-25 任务即将启程，这套原型系统将成为太空农业研究的重要一步，检验未来太空人能否在更远的深空环境中，依靠更成熟的种植技术补充食物来源。]]></description>
   </item>
   <item>
-    <title>Monotype 为 Adobe 创意软体推出「品牌字体工具」</title>
-    <link>https://technews.tw/2026/11/29/monotype-launches-font-tool-for-adobe-apps/</link>
-    <guid>https://technews.tw/2026/11/29/monotype-launches-font-tool-for-adobe-apps/</guid>
-    <pubDate>Sun, 29 Nov 2026 06:00:27 +0000</pubDate>
-    <description><![CDATA[全球字体与技术品牌 Monotype 宣布推出适用于 Adobe Illustrator、Photoshop 和 InDesign 的Monotype Connect操作工具。工具把已核准使用的品牌字体带进团队的设计应用程式，让设计师不用切换工具，就能轻松选对字体，让每份作品都保持一致的品牌风格。
+    <title>欧盟对 PHEV 油耗「闭一只眼」，替欧洲车厂续命</title>
+    <link>https://technews.tw/2026/11/30/eu-step-back-from-stricker-phev-rule/</link>
+    <guid>https://technews.tw/2026/11/30/eu-step-back-from-stricker-phev-rule/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:59:54 +0000</pubDate>
+    <description><![CDATA[原定今天生效的欧盟车辆排放新规定，在德国与法国两强合力之下，将延后到 2030 年元旦再实施，帮所有 PHEV 车辆争取到喘息机会。
 
-品牌规范要真正落实，关键是让设计师在创作时随时得到指引。如果核准字体库和设计流程各自独立，字体上的小差异往往要到审稿时才被发现。Monotype《2025 年扩展创意营运规模调查》（Scaling Creative Operations）显示，57% 的创意团队有超过四分之一的时间用在非创意工作上。Monotype Connect 面板把核准字体库带进团队每天使用的工具，让设计师在创作过程中就能保持字体一致，把更多时间留给创意。
+欧盟是推动减碳先锋，同时也是汽车制造大国，这股矛盾再次交锋，今天的胜利者是右派与车厂，所谓的「净零」目标看来又要再往后延期了。
 
-「设计师需要清楚知道该用哪些字体，不必放下手上的工作逐一确认，」Monotype 全球创意机构及合作伙伴关系副总裁 Kristin Ratzlaff 表示，「Monotype Connect 工具把这些指引融入 Adobe 的使用体验，让团队保持创作节奏，放心选用字体。团队可以从核准的字体中挑选，在设计当下处理字体问题，创意上的决定权也始终在设计师手中。」
+欧盟原本要上路新的排放法规，就是要针对第三点，调整 PHEV 的碳排计算方式，让它更符合真实现况。所谓的真实现况，就是 PHEV 的油耗预估会从现在的「跟纯电相近」，变成「跟柴油车相近」，因为大部分人都没在充电，多背了电池跟马达的 PHEV，油耗甚至比油电车更差。
 
-Monotype Connect 工具让设计师、代理商和各地区团队都能在 Adobe 应用程式中使用同一套核准字体。品牌团队可以集中管理这些字体库，让创意作品在不同团队之间交接时，字体运用依然一致。
+按照现有计算方式（2025 实施），PHEV 车辆行驶每公里的碳排量约为 96 克，新制上路的话，碳排量直接大增到每公里 122 克。（以 BMW X1 xDrive 25e 为范例）
 
-这次推出建立在Monotype 与 Adobe的长期合作之上。Monotype Connect 工具把团队自己的核准字体库带进 Illustrator、Photoshop 和 InDesign，让双方的合作更进一步。
+欧盟对于车厂的总碳排设置了上限，在 2025～2029 年期间，平均每辆车碳排门槛是每公里 93.6 克，如果超标 1 克，就要依照总登记车辆数罚款 95 欧元。以 BMW 欧洲销量大约一百万辆来算，就是 9,500 万欧元。
 
-安装 Adobe Creative Cloud 2027 版本更新后，Monotype Connect、Monotype Connect Pro 与 Monotype Connect for Agencies使用者和团队即可使用 Monotype Connect 外挂程式。Monotype 还计划在未来版本中，将 Monotype Fonts 面板引入 Adobe Creative Cloud 应用。]]></description>
+要拉低碳排，正道是要增加纯电车销量，按照目前计算公式，BMW 到 2030 年需要把纯电车销售占比拉高到 45% 才不会被罚款，但若是以被延后的新制来看，占比就要增加到 58% 才能过门槛。
+
+同样的道理适用于宾士和福斯，他们同样依靠大量的 PHEV 车辆来拉低碳排，暂时躲避了纯电车较高成本的冲击。外媒曾经估算，在 2021～2023 年期间，PHEV 的碳排量严重低估到每公里 45 克，这可能让车厂逃过了将近 50 亿欧元罚款。
+
+值得称许的是，宾士和 BMW 并没有在这几年摆烂，他们把握喘息机会开发新平台，重整供应链，现在两大车厂几乎都做到「油电同价」，以去年到现在双方纯电主力的销售表现来看，2030 年纯电占比要过半机率很高。
+
+对福斯来说，这是一个巨大的机会。这两年中国平价车不断进逼，福斯首当其冲，必须加紧研发纯电产品对抗，它又是销售龙头，庞大车口数其实也是巨额碳排负担，要在销量、研发、碳排、工会与财务之间找到平衡前进的道路实在不容易。现在至少有三年的喘息机会，不用太烦恼碳排超标问题。
+
+对于支持净零碳排的人来说，这次法规延期带来新的挑战：如果碳排计算可以为了经济因素而延期，那其他目标是否也都可以延期？包括禁售燃油车时程、2050 减碳目标是否都未必有效？]]></description>
   </item>
   <item>
-    <title>科学家打造秃头救星「电子梳」，小鼠实验 28 天毛发再生率近 100%</title>
-    <link>https://technews.tw/2026/11/29/detangle-electronic-hair-growth-comb/</link>
-    <guid>https://technews.tw/2026/11/29/detangle-electronic-hair-growth-comb/</guid>
-    <pubDate>Sun, 29 Nov 2026 05:30:47 +0000</pubDate>
-    <description><![CDATA[对深受掉发困扰的民众而言，梳子往往是最不想碰触的日常用品，但这项习惯未来可能彻底改变。中国北京航空航天大学（北航）领军的研究团队，近期在国际顶尖期刊《Nature Communications》发表名为「Detangle」的生物电子生发梳系统。在针对雄性秃（AGA）的小鼠实验中，这款结合「脉冲电场」与「深层基因药物输送」的电子梳，在 28 天内让毛发再生率达到惊人的 97.85%，表现远超现行市售生发药物。
+    <title>AI 教母李飞飞立场转向，坦言战争无法避免使用 AI</title>
+    <link>https://technews.tw/2026/11/30/fei-fei-li-says-keeping-ai-out-of-warfare-is-not-realistic/</link>
+    <guid>https://technews.tw/2026/11/30/fei-fei-li-says-keeping-ai-out-of-warfare-is-not-realistic/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:50:16 +0000</pubDate>
+    <description><![CDATA[有「AI 教母」之誉的电脑科学家李飞飞日前坦言，期待 AI 不进入国防与军事领域「并不务实也不切实际」。2018 年她曾表示参与 AI 武器化专案违反她的原则，如今说法与当时明显不同。
 
-取名灵感源自迪士尼动画《魔发奇缘》（Tangled）的 Detangle 电子梳，外观看似透明塑胶梳，握柄内嵌印刷电路板（PCB），关键在于「长短交错」的梳齿设计：
+现任超微（AMD）执行副总裁暨首席科学家的李飞飞，接受知名传记作家艾萨克森（Walter Isaacson）的节目《The Builders》专访。《财星》杂志11月29日抢先披露片段，完整内容12月1日上线。
 
-▲「Detangle」生物电子生发梳系统将雄性秃治疗融入日常梳头动作中（左图 a）。如右图（b）结构所示，握柄内嵌有印刷电路板（PCB）与基底层，梳齿则采长短交错的高度差设计：较长的梳齿为电极模组，较短的梳齿则整合给药模组；梳理头皮时能借此产生强化定向电场，将治疗分子推进毛囊深层组织。（Source：京港学术交流中心）
+李飞飞表示，想像人类打造的任何工具不会进入国防与军事实务，「几乎称不上务实」。她说战争向来会使用新工具，「我相信它会使用AI」。不过对科技与军事的争议，她没有明确表态，形容这是「非常非常棘手的问题」。她把AI比喻成双面刃，既能捍卫和平，也需要管控，以免造成不必要的伤害。她说和平是她的「北极星」，但要怎么抵达则是极为艰难的课题。
 
-研究团队将雄性小鼠背部剃毛并涂抹睪固酮模拟雄性秃，观察 28 天后的毛发再生率。结果显示，未治疗组仅恢复约 1%；单纯使用电子梳电刺激约 40%；口服 Finasteride（柔沛主成分）约 50%；外用 Minoxidil（落建主成分）约 70%；而完整搭配双重基因疗法的 Detangle 系统则高达 97.85%，毛囊数量与局部血流量皆显著增加。
+这番说法与她2018年的态度大相迳庭。当时她担任Google云端AI首席科学家，Google承接五角大厦「Maven专案」，用AI分析无人机影像。《纽约时报》披露信件显示她支持这笔合约，但提醒同事对外宣布时避免提及AI，并指武器化AI「可能是AI最敏感的话题之一」。她事后向《纽约时报》表示，参与将AI武器化的专案违反她的原则。Google最终没有续约，李飞飞同年返回史丹佛大学。
 
-▲ 研究团队针对雄性秃（Androgenetic Alopecia）小鼠模型进行为期 28 天的分组对照实验（G1 至 G6 组），记录第 1、7、14、21 至 28 天背部掉发区的毛发再生变化。结果显示，未治疗组（G1）至第 28 天仍几乎无毛发生长；而接受完整「Detangle」电场刺激结合双重基因疗法分子输送的小鼠，在 28 天后背部毛发覆盖率逼近 100%（达 97.85%），不仅再生速度与浓密度明显优于外用 Minoxidil（落建主成分，约 70%）及口服 Finasteride（柔沛主成分，约 50%）等对照组，后续安全性评估也证实长期电刺激并未对小鼠体重、发炎因子、表皮或神经造成显著损伤。（Source：京港学术交流中心）
+值得注意的是，Google去年AI原则移除不将技术用于武器的承诺。
 
-全球逾 10 亿人受雄性秃影响，高达 80% 男性与 20% 至 40% 女性一生中面临掉发困扰。然而现有解方各有痛点：落建需长期涂抹且停药即失效；柔沛有少数性功能障碍或忧郁风险；植发手术则昂贵且具侵入性。
+李飞飞2024年共同创办专攻「世界模型」的新创World Labs。超微9月宣布以价值82亿美元的股票收购这家公司，交易11月16日完成，李飞飞现在直接向超微执行长苏姿丰汇报。
 
-不过研究团队提醒，人类雄性秃历经数年演进，与小鼠短期人工诱发模型仍有差异；且两项实验性基因疗法在人体的长期安全性与副作用，仍待严谨的临床试验验证。若后续测试顺利，未来对抗掉发或许只需每天轻松「梳几下」即可搞定。]]></description>
+谈到AI对就业的冲击，她直言「尚待分晓，答案在我们自己身上」。她也指出，目前大众讨论过度聚焦恐惧与焦虑，呼吁研究员多与大众及政策制定者对话。]]></description>
   </item>
   <item>
-    <title>生酮饮食是否助长发炎？小鼠研究：关键在吃哪种脂肪</title>
-    <link>https://technews.tw/2026/11/29/common-medications-may-secretly-rewire-your-gut-with-effects-lasting-for-years/</link>
-    <guid>https://technews.tw/2026/11/29/common-medications-may-secretly-rewire-your-gut-with-effects-lasting-for-years/</guid>
-    <pubDate>Sun, 29 Nov 2026 05:00:41 +0000</pubDate>
-    <description><![CDATA[美国辛辛那提大学癌症中心（University of Cincinnati Cancer Center）的小鼠与组织培养研究显示，长链饱和脂肪酸似乎倾向促发炎免疫反应，不饱和与中链脂肪酸则倾向抗发炎。
+    <title>Microchip 分拆资料中心事业，计划 18 个月内推动上市</title>
+    <link>https://technews.tw/2026/11/30/microchip-technology-spins-off-data-center-business-relaunchs-pmc-brand-plans-ipo/</link>
+    <guid>https://technews.tw/2026/11/30/microchip-technology-spins-off-data-center-business-relaunchs-pmc-brand-plans-ipo/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:47:08 +0000</pubDate>
+    <description><![CDATA[看好 AI 资料中心市场成长潜力，Microchip Technology 30 日宣布，计划将旗下资料中心解决方案事业部（DCS）分拆为独立公司 PMC Solutions（PMCS），预计于 2027 年 4 月 1 日开始独立营运，并视股市情况于未来 12 至 18 个月内推动首次公开募股（IPO），上市后 Microchip 仍将持有至少 80% 的股权，借此兼顾新公司的营运自主性及双方长期策略合作关系。
 
-生酮饮食（Ketogenic diet）因对代谢、减重，甚至可能对癌症治疗的影响而受到关注，但它对发炎的作用一直困惑科学家：有些研究显示能减少发炎，有些则发现相反结果。美国辛辛那提大学癌症中心的新研究提出一种可能解释：关键或许不只在于饮食含多少脂肪，而是摄取哪一类脂肪。
+此次分拆也意味著 PMC 品牌将重返市场。PMC 于 2016 年 1 月被美高森美（Microsemi）收购，而 Microchip 则于 2018 年 5 月收购美高森美。此次重新启用 PMC 品牌，除了延续原有品牌历史及市场知名度，也希望透过独立营运，加快事业发展及提升市场竞争力。新公司将由 Microchip 企业副总裁 Brian McCarson 担任执行长，Microchip 在新公司开始独立营运后仍将持续提供支援，并预计自 2028 财年第一季（截至 2027 年 6 月 30 日）起，独立揭露 PMCS 的营运成果。
 
-生酮饮食为高脂、低碳水化合物，让身体进入酮症（Ketosis），改以燃烧脂肪与酮体而非葡萄糖做为燃料。为厘清相互矛盾的研究结果，研究团队让小鼠食用含不同脂肪酸的生酮饮食，并在组织培养中个别测试各种脂肪酸。
+Microchip 总裁暨执行长 Steve Sanghi 表示，此次分拆及推动 IPO 旨在释放股东价值，透过独立营运及未来进入资本市场，PMCS 将具备更大的自主权及投资弹性，除了有助于持续扩大资料中心市场市占率，也能进行支持长期发展所需的投资。此外，Microchip 也将探索与其他产业领导企业建立策略合作关系及其他商业机会，进一步加速 PMCS 业务成长。
 
-该中心主任大卫·吉乌斯（David Gius）表示，团队先前的研究已发现生酮饮食并非都相同，不同脂肪会造成不同的代谢变化。他指出，长链饱和脂肪酸似乎倾向引发促发炎的免疫反应，而不饱和与中链脂肪酸则倾向具抗发炎特性。研究人员将发炎增加追溯到粒线体发出的压力讯号与免疫细胞的活化；论文标题指出其机制涉及 cGAS-STING 讯号路径与促发炎巨噬细胞的累积。
+Steve Sanghi 也指出，Brian McCarson 在过去近两年领导资料中心解决方案事业部期间，已加速事业部发展，并推动多项产品如期上市，产品效能更超越客户预期。Brian McCarson 则表示，目前该事业部已在 AI 训练、AI 推论及企业级资料中心基础设施三大领域建立良好的市场布局，透过独立营运及重新启用 PMC 品牌，将能充分发挥事业部潜力，更有效因应快速成长且技术要求日益提高的市场需求。
 
-这项研究于 2026 年 11 月 13 日发表于《Science Advances》期刊，延续团队 2024 年在同一期刊及 2025 年在《Cell Reports》发表的研究。需要注意的是，实验对象为小鼠与组织培养，并非人体。Gius 认为，生酮饮食可能改变肿瘤周遭环境，进而改善对免疫疗法的反应；相关临床试验已在 Gius 最初展开这项研究的 UT Health San Antonio 进行，预计不久也将在辛辛那提大学癌症中心展开。]]></description>
+另一方面，分拆资料中心事业也有助于 Microchip 重新聚焦核心业务，未来将更加专注于微控制器（MCU）、类比与电源、网路与连接技术、高效能运算，以及边缘 AI 五大领域，并推进公司的长期营运目标。不过，Microchip 并未打算完全退出资料中心市场，除了计划在 PMCS 上市后保留至少 80% 的股权，双方也将持续维持策略合作关系，共同掌握半导体市场的成长机会。
+
+此外，Microchip 也同步上调截至 2026 年 12 月 31 日的 2027 财年第三季营收财测，预估当季净营收将介于季减 1% 至季增 1% 之间，落在 11 月 5 日公布的原先财测区间上半部。Microchip 将于美国时间 11 月 30 日举行电话会议，进一步说明此次分拆计划，并于 12 月 1 日出席瑞银（UBS）全球科技与 AI 大会。]]></description>
   </item>
   <item>
-    <title>OpenAI 反告苹果，指控窃取商业机密、威胁制造商</title>
-    <link>https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/</link>
-    <guid>https://technews.tw/2026/11/29/openai-hits-back-at-apple-with-trade-secret-theft-countersuit/</guid>
-    <pubDate>Sun, 29 Nov 2026 03:34:03 +0000</pubDate>
-    <description><![CDATA[OpenAI 对苹果发动新一波法律行动，指控苹果窃取其营业机密，并阻挡各家硬体制造商的接触，意图是以任何可用的手段进行不公平的竞争。
+    <title>AI 蚕食流量、竞争加剧，电子报平台成长放缓</title>
+    <link>https://technews.tw/2026/11/30/newsletter-platforms-face-growth-test-as-ai-competition-intensify/</link>
+    <guid>https://technews.tw/2026/11/30/newsletter-platforms-face-growth-test-as-ai-competition-intensify/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:40:29 +0000</pubDate>
+    <description><![CDATA[人工智慧（AI）改变读者搜寻与阅读内容的方式，曾经风光的电子报产业正面临成长考验。《华尔街日报》报导，电子报平台 Substack 营收成长趋缓，竞争对手 Beehiiv 更未达第三季营收目标，注册人数下滑近 22%。
 
-OpenAI 27 日向美国加州的法院提起诉讼，主张苹果运用其规模与财力来遏阻竞争，包含对可能参与 OpenAI 全新装置开发的制造商进行威胁，并指控苹果涉及各式各样违法、不公平且构成侵权的行为。
+2017年底上线的Substack目前拥有逾500万个付费订阅，2025年募得1亿美元。为开拓新财源，Substack正试水广告，试办方案向品牌开价逾25万美元，有知情人士直言，对未经验证的产品而言价格偏高。不过，Substack同时面临高层出走、部分知名刊物与创作者流失，仍告知员工将加速投资。微软也曾与Substack初步洽谈收购，盼强化LinkedIn的电子报与创作者业务，但遭婉拒。
 
-这波法律行动，是发生在 OpenAI 去年 5 月以 64 亿美元收购新创 io 之后。OpenAI 准备推出全新个人装置，认为这些装置可能会在苹果自认为是主场的领域上将其击败。
+Beehiiv将注册人数下滑部分归咎AI带动的搜寻生态变化，营收不如预期则归因于预测失误。AI爬虫问题同样浮上台面，Beehiiv在30天内收到数亿次AI机器人请求，却只换来5.8万次造访。Beehiiv正拓展较不易受AI冲击的Podcast业务，预估2026年营收成长，2027年底前达到损益两平；公司也已委任投资银行Lazard处理收购意向，但强调出售并非优先选项。
 
-苹果一直将其供应链实力化为自身优势，包含锁定关键零组件或制造资源的产能，并确保产品能搭载最新晶片。但 OpenAI 指控苹果更进一步，威胁也与 OpenAI 合作的制造商。
-
-OpenAI 同时也表示，一名后来重返苹果任职的前员工，曾分享关于 OpenAI 产品计划与制造商的相关细节。
-
-苹果方面，曾在 7 月指控数名前员工（其中包含 OpenAI 硬体长 Tang Tan），向 OpenAI 分享关于苹果产品开发与供应链的机密资讯。苹果还声称，另一名前苹果工程师曾在离职后，利用苹果网路储存系统中的一项漏洞窃取机密档案。
-
-OpenAI 则在 8 月否认窃取苹果的营业机密，并将苹果的讼形容是一种试图阻止 OpenAI 延揽新员工的手段。
-
-这场持续升温的法律战，将进一步恶化 OpenAI、苹果两家公司之间的关系。事实上在 2 年前，双方才达成一项合作协议，是将 ChatGPT 整合至 Siri 等一系列软体，但最终宣告失败。OpenAI 则认为整合范围不够广、功能曝光度不足，且合作收益与预估相差甚远。]]></description>
+平台间抢人大战也推高成本，Patreon给予部分作者以既有收入为基准的多年期保证收入。此外，Gmail会降低读者常略过信件的能见度，让发行者更难提高开信率。能否留住创作者、开发新营收来源并控管支出，将决定后续投资能否转化为可持续成长。对电子报业者而言，寄到收件匣已不再足够，关键在让读者愿意打开信件。]]></description>
   </item>
   <item>
-    <title>穿戴式超音波贴片能助眠？受试者提早 43 分钟进入快速动眼期</title>
-    <link>https://technews.tw/2026/11/29/new-wearable-ultrasound-patch-boosts-rem-sleep-without-drugs-or-surgery/</link>
-    <guid>https://technews.tw/2026/11/29/new-wearable-ultrasound-patch-boosts-rem-sleep-without-drugs-or-surgery/</guid>
-    <pubDate>Sun, 29 Nov 2026 03:30:22 +0000</pubDate>
-    <description><![CDATA[美国德州大学奥斯汀分校（University of Texas at Austin）主导研发穿戴式超音波贴片 NEUSLeeP，以超音波非侵入式刺激深层脑区；28 名受试者研究，使用者进入快速动眼期（REM）睡眠平均提早 43 分钟、停留时间多约 16 分钟。
+    <title>iPhone 开网页就可能遭骇，Telegram 创办人吁尽速更新 iOS</title>
+    <link>https://infosecu.technews.tw/2026/11/30/pavel-durov-cybersecurity-advisory/</link>
+    <guid>https://infosecu.technews.tw/2026/11/30/pavel-durov-cybersecurity-advisory/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:40:23 +0000</pubDate>
+    <description><![CDATA[通讯软体 Telegram 创办人帕维尔·杜洛夫（Pavel Durov）于 X 发出资安警告，指出 iPhone 使用者正遭遇大规模骇客攻击，即使 iOS 版本仅稍微落后，装置内的所有资料都可能面临风险，甚至不需要下载任何档案，光是开启网页就可能遭到入侵。
 
-ScienceDaily 报导，NEUSLeeP 是一片贴在皮肤上的柔软贴片，结合超音波刺激与即时监测脑部活动的电极，让研究员能在刺激与睡眠相关脑区的同时，追踪脑部反应。REM 睡眠是多数鲜明梦境发生的阶段，也与情绪处理、记忆巩固与压力调适有关，此阶段的睡眠障碍与多种心理健康问题有关联。
+Durov 表示，Telegram 正向所有使用旧版 iOS 的用户发送安全警告，据他公开的通知截图，Telegram 已于 11 月 27 日向用户示警，指出装置所使用的 iOS 版本过旧，存在可能危及个人资料及帐户安全的漏洞，并要求用户立即安装装置目前可取得的最新 iOS 更新。
 
-论文发表于《自然通讯》（Nature Communications）。28 名受试者中使用贴片者平均提早 43 分钟进入 REM 睡眠，并在此阶段多停留约 16 分钟，健康受试者与部分有睡眠困扰者都观察到这种变化。受试者表示贴片配戴舒适、不良反应轻微。主导研究的德州大学生医工程博士 Kai Wing Tang 表示，这是首次在同时监测脑部活动的情况下，以非侵入方式锁定与 REM 睡眠相关的深层脑区。
+🚨 iPhone users are being hacked on a massive scale.
 
-研究也观察到，超音波刺激改善健康受试者的心率变异度（heart rate variability），脑部影像则显示与情绪处理相关的神经回路出现变化。共同主持人、戴尔医学院（Dell Medical School）精神医学系助理教授 Gregory Fonzo 认为，强化 REM 睡眠可能有助于人们更能因应压力。不过研究员也坦言，尚未证实 NEUSLeeP 能改善心理疾病症状。
+If your iOS is even slightly outdated, all your data is at risk.
 
-研究规模相对小，仍需更大型的试验确认效果是否稳定、益处能否持续。团队计划进行更大规模的临床试验，评估对创伤后压力症候群（PTSD）、忧郁症与慢性失眠患者的潜力，并已与校方商业化单位 Discovery to Impact 合作探讨上市可能，已提出专利申请。
+Just opening a website can be enough to get you hacked.
 
-（首图来源：Huiliang ″Evan″ Wang /UT News）]]></description>
+We’re sending this warning to all our users on older iOS versions: https://t.co/k2BKf5N5ua
+
+— Pavel Durov (@durov)November 27, 2026
+
+值得注意的是，Telegram 此次并非要求使用者更新应用程式，而是直接要求使用者升级 iPhone 作业系统。不过 Durov 并未进一步说明此次攻击涉及的具体安全漏洞、受影响的 iOS 版本，以及实际遭到入侵的装置数量。
+
+资安业者 Confiant 近期揭露，11 月发现的 Optimizely 供应链攻击及 MoldyRoost 恶意广告攻击事件，均涉及 Coruna 与 DarkSword 两套漏洞利用工具，锁定尚未完成安全性更新的 iPhone 装置。
+
+虽然两起攻击事件彼此独立，但均透过网页发动攻击。其中 Optimizely 供应链攻击透过网站所使用的第三方程式码散布，涉及 178 家机构；MoldyRoost 则透过恶意广告将使用者导向特定网页。当存在漏洞的 iPhone 载入相关网页时，即可能遭到入侵，攻击者借此窃取加密货币钱包资料、储存于装置中的密码及通讯讯息。
+
+不过，Telegram 并未公布此次安全警告涉及的具体漏洞，也未说明受影响的 iOS 版本及装置数量，因此目前尚无法确认 Telegram 所示警的攻击是否与上述两起资安事件有关。
+
+就 DarkSword 所利用的安全漏洞而言，苹果已在 iOS 26.3 中完成修补。根据苹果安全性更新资讯，iPhone 11 及后续推出的机型，可依装置适用情况安装 iOS 27.2.1 或 iOS 26.7.3；至于较早推出的 iPhone XS、iPhone XS Max 及 iPhone XR，则可更新至 iOS 18.7.12。
+
+使用者可透过 iPhone 的「设定」、「一般」及「软体更新」，确认装置是否已安装适用的最新安全性更新。值得注意的是，此类攻击涉及作业系统本身的安全漏洞，因此仅透过 App Store 更新 Telegram 或其他应用程式，并无法修补相关漏洞。]]></description>
   </item>
   <item>
-    <title>教 AI 学会「读空气」值 1 亿美元！ElevenLabs 收购 Kotoba，揭开日语语音模型的超高技术门槛</title>
-    <link>https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/</link>
-    <guid>https://finance.technews.tw/2026/11/29/elevenlabs-acquires-japanese-ai-voice-startup-kotoba/</guid>
-    <pubDate>Sun, 29 Nov 2026 03:00:59 +0000</pubDate>
-    <description><![CDATA[美国语音 AI 新创 ElevenLabs 在美国时间 11 月 16 日宣布收购日本语音 AI 公司 Kotoba Technologies（以下简称 Kotoba），这是 ElevenLabs 在日本的第一宗并购。根据《日经亚洲》报导，交易金额逾 1 亿美元（约新台币 33 亿元以上），ElevenLabs 将取得 Kotoba 全部股份，使其成为全资子公司。ElevenLabs 官方公告指出，交易预计在 2026 年第四季稍晚完成交割，仍需取得主管机关核准并满足一般交割条件。
+    <title>晶片设备减产  日本工业生产逊；日经涨逾千点</title>
+    <link>https://finance.technews.tw/2026/11/30/japan-industrial-output-falls-short-as-nikkei-gains-over-1000-points/</link>
+    <guid>https://finance.technews.tw/2026/11/30/japan-industrial-output-falls-short-as-nikkei-gains-over-1000-points/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:35:57 +0000</pubDate>
+    <description><![CDATA[晶片设备减产，拖累日本工业生产逊色，意外陷入萎缩。不过日经 225 指数未受影响，今日涨逾千点。
 
-Kotoba成立于2023年，公司只有15名员工，将全数加入ElevenLabs。一支成立3年、15人的团队能卖出逾1亿美元，是因为日语本身的技术门槛。
+截至台北时间30日上午8点42分为止，日经225指数上涨1.73%或涨1,014.24点至59,725.35点。
 
-Kotoba由两位AI研究者小岛熙之（Noriyuki Kojima）与笠井淳吾（Jungo Kasai）在2023年创立，公司总部设在美国旧金山，研发据点在东京都千代田区。
+截至台北时间30日上午8点42分为止，日圆相对于美元汇率升值0.02%至159.52日圆兑1美元；日圆相对于美元汇率27日贬值0.19%，连续第五个交易日走贬。
 
-Kotoba共同创办人暨执行长小岛熙之拥有康乃尔大学电脑科学博士学位，曾任Hugging Face研究科学家，也参与打造在日本理化学研究所超级电脑「富岳」上从头训练的开源模型Fugaku-LLM。
+日本经济产业省30日公布经济数据指出，因晶片设备减产，拖累2026年10月份日本工业生产指数速报值（以2020年=100、经季节因素调整后）较前月份（2026年9月份）下滑1.6%至102.2，4个月来第三度陷入萎缩；当月日本工业生产指数原数值年减1.1%至106.1。
 
-共同创办人暨技术长笠井淳吾拥有华盛顿大学电脑科学与工程博士学位，曾任丰田工业大学芝加哥分校助理教授。ElevenLabs在公告中称笠井淳吾是日本最常被引用的研究者之一。
+路透社报导，市场平均预估日本工业生产将月增2.2%，经产省公布的数值意外陷入萎缩。
 
-两人打造的语音模型Koto，强项在日语的文字转语音、语音转文字，以及用于同步口译的语音对语音转换。官方公告指出，已有数家全球大型企业采用Koto，Salesforce旗下的Agentforce Voice就以Koto处理日语对话。
+10月份全部15业种中，有7业种生产呈现下滑（进行减产）。其中，生产用机械工业月减7.5%，对日本工业生产的贡献度为-0.79个百分点，当中的半导体（晶片）制造设备大减11.7%，贡献度为-0.58个百分点；运输机械工业（不含汽车工业）月减10.2%，对日本工业生产的贡献度为-0.33个百分点；通用/商用机械工业月减3.0%，贡献度为-0.22个百分点。
 
-Salesforce和这两家公司的关系不只在客户端，旗下创投Salesforce Ventures同时投资了ElevenLabs与Kotoba。Salesforce Ventures合伙人Nowi Kallen表示：「语音正逐渐成为AI强大的新介面，有潜力改变人们与科技互动的方式。」Nowi Kallen认为，两家公司结合后，能为全球企业与消费者带来更自然、直觉的AI体验。
+经产省表示，日本工业生产基准评估维持于前一个月份的「生产呈现一进一退」不变。经产省预估2026年11月、12月的工业生产指数将分别月增3.9%、月减1.1%。
 
-▲ ElevenLabs执行长Mati Staniszewski（右），Kotoba共同创始人小岛熙之（左）、笠井淳吾（中）。（Source：Kotoba）
+另外，10月份日本工业出货指数为101.2，较前月份扬升0.3%，连续第二个月呈现扬升；原数值年减1.1%至104.3。
 
-ElevenLabs在公告中指出，人们说话的方式高度在地化，语言、方言、口音各不相同，对话还受到一套复杂、常常不明说的社会文化规范牵动，而这些细节，在日本又格外重要。
+工业库存指数为98.8，较前月份下滑1.4%，3个月来第二度下滑；原数值年减1.1%至99.7。
 
-根据官方公告的描述，日语句子不一定有主词和受词，用词会随说话对象改变；道歉很常见，因为道歉不太代表承担责任；对话中的停顿代表正在思考，并不尴尬；被称赞时通常会推辞，也常避免直接说「不」。日语甚至有「读空气」（空気を読む）的说法，意思是听者要能察觉对方没说出口的部分。
+工业库存率指数为105.5，较前月下滑3.1%，3个月来首降；原数值年增2.2%至102.0。
 
-这些眉角放到语音AI上，都是技术题。ElevenLabs共同创办人暨技术长彼得·达科夫斯基（Piotr Dąbkowski）表示：「日语是极其复杂的语言，打造语音模型时会带来一整串技术挑战。」Piotr Dąbkowski也说，Kotoba团队在日语上的研究相当出色。
-
-ElevenLabs共同创办人暨执行长玛蒂·斯坦尼舍夫斯基（Mati Staniszewski）则从技术架构来看，表示：「人们说的语言、遵循的社会规范，必须从一开始就反映在技术架构里。」Mati Staniszewski认为，Kotoba在日本做到了这一点，才能打造出已被全球顶尖企业采用的语音模型。
-
-当然，Kotoba并不只是做日语而已，公司的强项在低延迟语音与东亚语言，未来可望从日语延伸到韩语与中文。笠井淳吾也表示，期待两家公司联手，引领日本与东亚的下一波语音AI发展。Kotoba对自己使命的描述是：「语音不该止步于语言的边界。」
-
-此外，地方语言的影响也会延伸到内容产业，根据《日经亚洲》报导，ElevenLabs借此强化多语言能力，可能加速动画等日本内容的海外传播。
-
-Kotoba两位创办人当初的目标放在日本本土。小岛熙之表示：「创立Kotoba时，我们的目标是从日本打造一间前沿AI实验室。」笠井淳吾也说，自己从投入AI研究开始，就梦想在东京建立前沿AI研究实验室。
-
-所以从Kotoba的轨迹来看，15人的团队锁定日语的技术难题做深，先拿下Salesforce这样的全球企业客户，再成为国际大厂补齐在地能力的收购标的。
-
-对ElevenLabs来说，收购Kotoba，等于直接把日语研究能力并入产品线。Piotr Dąbkowski表示，双方研究结合后，ElevenLabs整套技术的日语表现都会提升。Mati Staniszewski则说，两家公司联手，可以打造日本完整的AI互动层。未来几个月，ElevenLabs计划建立日本本地业务主管团队、持续投资当地基础设施，并与日本企业以及在日营运、扩张的跨国企业深化合作。
-
-不过，日本语音AI市场中，大型IT公司与电信业者也正推出大量日语语音代理；海外业者直接投资日本市场，可能强化日本新创技术透过并购被外资收编的趋势，日本原生的AI研究要如何商业化，也将成为更大的课题。]]></description>
+（本文由MoneyDJ新闻授权转载；首图来源：shutterstock）]]></description>
   </item>
   <item>
-    <title>研究：AI 访谈分析能抓大方向，却易「并错概念」忽略脉络差异</title>
-    <link>https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/</link>
-    <guid>https://technews.tw/2026/11/29/ai-contextual-understanding-insufficient/</guid>
-    <pubDate>Sun, 29 Nov 2026 02:30:22 +0000</pubDate>
-    <description><![CDATA[密苏里大学研究人员以 32 份护理领域访谈测试主题建模工具 BERTopic，发现其虽能对应人类研究者找出的 12 个主题中的 11 个，却会合并不同概念或拆散单一主题；研究团队因此提出 AURA 评估框架。
+    <title>传 AI 巨头攻克整数分解威胁 RSA，《Nature》：尚无证据显示加密失守</title>
+    <link>https://infosecu.technews.tw/2026/11/30/openai-and-anthropic-reportedly-break-rsa-encryption/</link>
+    <guid>https://infosecu.technews.tw/2026/11/30/openai-and-anthropic-reportedly-break-rsa-encryption/</guid>
+    <pubDate>Mon, 30 Nov 2026 02:35:25 +0000</pubDate>
+    <description><![CDATA[AI 公司 OpenAI 与 Anthropic 近日传出在密码学研究取得重大突破，其中一间或两间公司可能已找到以普通电脑高效率分解巨大整数的方法，威胁广泛应用于网路安全的 RSA 公开密钥加密技术，消息也引起外界猜测两间公司是否因此延后推出新一代 AI 模型。不过科学期刊《Nature》11 月 26 日报导指有关突破仍未获证实，目前也尚未有公开证据证明 RSA 已经失守。
 
-这项由美国密苏里大学（University of Missouri）研究人员开发的框架，旨在评估人工智慧（AI）能否从人类对话中找出有意义的主题。研究已发表于《International Journal of Qualitative Methods》，结果显示 AI 虽能辨识人们讨论的多数大方向主题，却可能忽略语意与脉络上的重要差异。
+美国德州大学奥斯汀分校电脑科学教授斯科特·阿伦森（Scott Aaronson）于 11 月 24 日在个人网志回应读者时，透露听闻 OpenAI 或 Anthropic 可能已掌握在多项式时间内进行整数因式分解（Factoring in P）的方法。相关留言截图随后在社交平台 X 流传。
 
-研究团队共分析 32 份访谈纪录，受访对象包括护理系教师、执业护理人员与学生，内容聚焦于他们使用生成式 AI 的经验。团队以文字分析系统 BERTopic 找出反复出现的主题，再与人类研究者先前归纳的主题比对。根据校方公告，在人类研究者找出的 12 个主题中，有 11 个至少能对应到一个 AI 产生的相近主题。
+If this rumors are true, it would explain why OpenAI and Anthropic are holding back their latest models:
 
-然而，这并不代表系统理解这些主题的程度已与人类相当。在部分情况下，模型会把数个不同概念并成一个大类，可能因此失去其中的重要差异；在另一些情况下，则会把单一主题拆成多个较小的子题，使背后的讯息更难解读。研究人员也发现，几乎没有证据显示该模型能稳定找出人类研究者尚未发现的新洞见。
+Scott Aaronson says he’s heard OpenAI or Anthropic may have found a way to factor large numbers in polynomial time.
 
-为评估这些不足，团队提出六阶段的 AURA（Alignment and Usefulness Rating Audit，一致性与实用性评级稽核）框架，协助研究者判断 AI 产生的主题是否切题且有用。研究限制也相当明确：访谈数量相对较少、范畴聚焦于护理与生成式 AI，且测试的是专门的主题建模系统 BERTopic，而非 ChatGPT 或 Gemini 等对话式聊天机器人，结论能否套用到其他 AI 系统与研究情境，仍需进一步测试。]]></description>
+Why this would be massive? RSA secures a huge chunk of the internet, and its whole security relies on factoring big numbers being impossible on normal computers. If an algorithm like this actually works on real key sizes, you wouldn’t even need a quantum computer to break it. Fake software updates could pass signature checks, RSA-encrypted data could be read, and systems across the internet would have to migrate off RSA fast.
+
+So yeah, something we expected might now actually happening.
+
+— Chubby♨️ (@kimmonismus)November 25, 2026
+
+Aaronson 翌日再谈及事件，表示他从不同消息来源得悉 AI 研究机构可能掌握重大密码学研究成果，但在看到具体内容或直接获研究机构人员确认之前，对成果究竟涉及哪种加密技术并无把握。他其后补充说明，自己有较大信心的部分并未达到确认多项式时间整数分解的程度。科技媒体 The Next Web 也报导，他尚未证实有 RSA 遭破解。
+
+RSA 的安全性依赖大整数因式分解的运算难度。电脑可以轻易将两个巨大质数相乘，但只知道乘积，要反过来找出原来的质数便相当困难。现时常见的 RSA-2048 使用 2,048 位元的模数，目前的普通电脑难以在合理时间内完成分解。
+
+如果 AI 找到不用量子电脑、又能在实际可接受的时间内完成这类运算的新演算法，RSA 私密密钥的安全性便可能失去保障。但《Nature》指出，即使数学家证明某种运算可以在多项式时间内完成，演算法仍可能因运算量过大而无法实际应用。理论突破与破解现有密钥是两回事。
+
+RSA 除了用于加密及密钥传送，也可用于数位签署。倘若有方法实际破解 RSA，依赖这种技术验证身份或确认资料真伪的网站凭证、软体更新及电子文件均可能需要更换安全机制。部分采用 RSA 保护的旧有加密通讯也可能受到影响。
+
+不同加密技术采用的数学原理有别。常用的对称式加密 AES 并不依赖整数因式分解；椭圆曲线密码学（ECC）涉及另一类数学问题。因此即使 RSA 出现漏洞，也不能直接推论所有网路通讯、银行交易或加密货币钱包都会失去保障。
+
+美国国家标准与技术研究院（NIST）已制定后量子密码学（PQC）标准，包括用于建立密钥的 ML-KEM，以及数位签署技术 ML-DSA 和 SLH-DSA。这些技术依赖不同的数学问题，并可在一般电脑运行。企业转换加密技术仍需考虑现有系统、凭证及硬体的相容性，并安排测试及更新。
+
+OpenAI 于 11 月 18 日发表AI 安全研究文章，表示公司需要更多证据确认顶尖模型符合安全要求，必要时会暂停内部训练或延后推出模型，并以 GPT-6.1 Astra 为例。公司也提到需要测试模型会否绕过安全限制，以及加强监察内部部署的模型。
+
+美国媒体 Axios 于 11 月 24 日引述逾 24 名了解内部讨论的消息人士报导，OpenAI 与 Anthropic 员工担心新模型能力提升速度超越现有安全管控技术。目前公开资料未能证明两间公司的模型推出安排与 RSA 传闻有直接关系。两间公司也尚未公开可供独立验证的快速整数分解演算法，外界仍需等待具体研究结果。
+
+（本文由Unwire HK授权转载；首图来源：shutterstock）]]></description>
   </item>
 </channel>
 </rss>
