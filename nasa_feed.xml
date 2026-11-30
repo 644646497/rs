@@ -4,7 +4,60 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Mon, 30 Nov 2026 05:29:44 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 30 Nov 2026 17:57:06 GMT</lastBuildDate>
+  <item>
+    <title>Hubble Studies Galaxy Similar to Milky Way</title>
+    <link>https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/</link>
+    <guid>https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/</guid>
+    <pubDate>Mon, 30 Nov 2026 16:16:57 +0000</pubDate>
+    <description><![CDATA[A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able to view it from a similar face-on vantage point.
+
+Read more about what we can learn from this galaxy.
+
+Image credit: ESA/Hubble & NASA, E. Peng, D. Thilker and the MAUVE-HST Team]]></description>
+  </item>
+  <item>
+    <title>APOD: 2026 November 30 – Supermoon Before Star Cluster</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/</guid>
+    <pubDate>Mon, 30 Nov 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:Sometimes, the Moon visits the Pleiades. Technically, this means that the orbit ofour Moontakes it nearly in front of the famousPleiades star cluster, which is far in the distance. The technical term for the event is aconjunction, and the Moon is famous for its passingsnearallplanetsand several well-knownbright stars. The Moon's tilted andprecessing orbitmakes occultations -- when it passes directly in front of part of theSeven Sisters star cluster-- bunchy, with the current epochstarting in 2023and continuing monthly until 2029. After that, though, the next occultationwon't occuruntil 2042. Taken fromDhaka,Bangladesh, last week, thefeatured imageis a composite where previous exposures of the Pleiades taken nearby were digitally added to bring up the star cluster'siconic blue glow. The full Moon captured, known in some cultures as aBeaver Moon, was slightly closer than usual, causing its larger-than-usual appearance known as asupermoon.Tomorrow's picture:open space]]></description>
+  </item>
+  <item>
+    <title>Alpenglow Bathes Himalayas in Gold</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/</guid>
+    <pubDate>Mon, 30 Nov 2026 05:01:00 +0000</pubDate>
+    <description><![CDATA[Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.
+
+When an astronaut aboard theInternational Space Stationsnapped this photograph of the Nepal-China border region, the station was rapidly approaching Earth’sterminator—the boundary between day and night.
+
+Taken on November 13, 2026, at 5:03 p.m. Nepal Standard Time (11:18 Universal Time), the image shows part of theTibetan Plateauabout 10 minutes before sunset. With the Sun only two degrees above the horizon, the astronaut captured the first stage ofalpenglow, an optical phenomenon that caused the upper peaks of the central Himalaya to take on a golden glow even as the surrounding valleys darkened. In this rugged stretch of the range, some peaks rise 3,000 to 6,000 meters (10,000 to 20,000 feet) above nearby valley floors.
+
+As the Sun approaches and dips below the horizon, light travels through longer stretches of the atmosphere, allowing gas molecules to preferentiallyscattermore of the shorter blue wavelengths, leaving longer yellow, orange, and red wavelengths to dominate. Though alpenglow also occurs on snow-free mountains, the snow accentuates the effect by reflecting more visible light than bare rock or vegetation would. As the Sun drops below the horizon, the yellows and golds typically give way to reds, pinks, and purples.
+
+Astronauts have captured alpenglow from orbit before. After photographing it over the Hindu Kush range in 2024, NASA astronaut Loral O’Haranotedthat it is “just as magical from space as it is on Earth.”
+
+According to theAmerican Meteorological Society, alpenglow is less common at sunrise than sunset, with evening displays favoring oranges and reds and morning displays featuring more pinks and purples. Astronauts on the space station have more opportunities to view twilight’s changing colors than people on Earth. Because the station completes an orbit around Earth approximately every 90 minutes and travels at about28,000 kilometers (17,500 miles)per hour, astronauts typically witness16 sunrises and 16 sunsetsevery 24 hours.
+
+Astronaut photographISS075-E-267074was acquired on November 13, 2026, with an iPhone 17 Pro Max back triple camera using a focal length of 7 millimeters. It is provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit at NASA Johnson Space Center. The image was taken by a member of theExpedition 75 crew. The image has been cropped and enhanced to improve contrast, and lens artifacts have been removed. TheInternational Space Station Programsupports the laboratory as part of theISS National Labto help astronauts take pictures of Earth that will be of the greatest value to scientists and the public, and to make those images freely available on the Internet. Additional images taken by astronauts and cosmonauts can be viewed at the NASA/JSCGateway to Astronaut Photography of Earth.Story by Adam Voiland.
+
+Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
+
+For many astronauts, the spectacular sight of lightning stands out when looking back at Earth from the International Space Station.
+
+A bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the…
+
+The tilt in Earth's axis of rotation makes the apparent position of continents shift with the seasons in imagery from…
+
+Subscribe to the Earth Observatory and get the Earth in your inbox.
+
+NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
+
+Open access to NASA’s archive of Earth science data]]></description>
+  </item>
   <item>
     <title>NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25</title>
     <link>https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/</link>
@@ -125,73 +178,6 @@ Subscribe to the Earth Observatory and get the Earth in your inbox.
 NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
 
 Open access to NASA’s archive of Earth science data]]></description>
-  </item>
-  <item>
-    <title>APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/</guid>
-    <pubDate>Thu, 26 Nov 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-
-Explanation:Beauty is in the eye of the beholder.And there is much to behold in today'sfeatured image. The Milky Way shines bright in the sky ofBrazil, over thewhite sand dunes and dark lagoonsofLençóis Maranhenses National Park. We can see different parts of  theMilky Wayas it  apparently rotates in the sky every night and throughout the year. This composite image was taken later in the night in July from alatitudeof approximately 2º south. It shows some prominent Milky Way features, such as darkdust lanesand colorfulnebulas. But does the Galaxy really appeararched like a rainbowin the sky? No, this is anartifactof a picture taken with a wide-angle lens. As the Galaxy was artfully framed by the photographer, it matches the contour of the dark lagoon creating the illusion of acosmic eye, half in space and half on the ground. Is thiseye in the skylooking back at you?Tomorrow's picture:what's next?]]></description>
-  </item>
-  <item>
-    <title>Seeking Refuge on Resolution Island</title>
-    <link>https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/</link>
-    <guid>https://science.nasa.gov/earth/earth-observatory/seeking-refuge-on-resolution-island/</guid>
-    <pubDate>Thu, 26 Nov 2026 05:01:00 +0000</pubDate>
-    <description><![CDATA[New Zealanders have long envisioned the island as a predator-free zone for native birds, but swimming stoats have shown a resolve of their own.
-
-In the late 1800s, wildlife conservationists in New Zealand were recognizing how predators such asstoats, brought to the country to control other nonnative animal populations, were becoming a threat to native birds. Naturalists at the time surmised that some of the nation’s islands could serve as sanctuaries where endemic species could persist, free from the voracious newcomers.
-
-Resolution Island, located in the Fiordland region along the rugged southwest edge of New Zealand’s South Island, was one of the first eyed for this purpose. Conservationist Thomas Henry Pottsproposed in 1872that the island could be a place where “wingless species, and birds of feeble powers of flight, might there find a refuge for some of their representatives.”
-
-So began an early systematic effort to protect kiwi,kākāpō, and other native birds on Resolution Island, the largest of the approximately 90 islands inFiordland National Park. This image, acquired with theOLI(Operational Land Imager) onLandsat 9on December 12, 2025, shows the island’s setting amid a landscape of steep-sided valleys carved by glaciers and now inundated by the ocean.
-
-The uninhabited island rises from sea level to the summit of Mount Clerke at 1,069 meters (3,507 feet). Its diverse habitats andvegetation communitiesrange from bogs and wetlands near the coast to widespreadpodocarp forestsat middle elevations totussock grasslandsin the subalpine and alpine areas. Offshore, theTaumoana (Five Fingers Peninsula) Marine Reserveprotects estuarine and wave-exposed rocky reef habitats at the entrance to Dusky Sound, east of Five Fingers Peninsula.
-
-Farther into the sound, Pigeon Island was the onetime home of Richard Henry, who was named caretaker of Resolution Island after it was designated a reserve in 1891. In what some have called a “landmark effort,” Henry spent years transporting more than 700 birds, mostly kiwi and kākāpō, by rowboat to Resolution and other would-be island sanctuaries nearby.
-
-In 1900, however, people began spottingmustelidson Resolution. It turns out the island is within swimming distance for animals such as stoats. Henry was intent on trapping the interlopers but eventually abandoned the project and moved on to caretaking work on another island. The spirit of his efforts lives on, though. A Department of Conservation programstarted in 2008aims to control stoat populations and bolster native species on Resolution.
-
-NASA Earth Observatory image by Michala Garrison, using Landsat data from theU.S. Geological Survey. Story by Lindsey Doermann.
-
-Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
-
-Stewart Island/Rakiura, New Zealand’s third-largest island, is known for its vibrant birdlife, unique forests, wilderness beaches, and views of the…
-
-The third-largest island in the Mediterranean Sea exposes an ancient piece of the ocean floor and hosts a clowder of…
-
-The sight of an icy skull-like visage on the Antarctic island could make one’s blood run cold.
-
-Subscribe to the Earth Observatory and get the Earth in your inbox.
-
-NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
-
-Open access to NASA’s archive of Earth science data]]></description>
-  </item>
-  <item>
-    <title>NASA Enhances Supplier Program, Announces Mentor-Protégé Agreement</title>
-    <link>https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/</link>
-    <guid>https://www.nasa.gov/organizations/osbp/nasa-enhances-supplier-program-announces-mentor-protege-agreement/</guid>
-    <pubDate>Wed, 25 Nov 2026 19:06:56 +0000</pubDate>
-    <description><![CDATA[How NASA works with small businesses is evolving, and as a result, the agency is strengthening the domestic aerospace industrial base to support future exploration missions through its recently renamed Small Business Supplier Development Program. As part of the program, NASA announced its latest Mentor-Protégé Agreement, this one signed between The Boeing Company and GRACE Aerospace.
-
-NASA is streamlining the application process for the Small Business Supplier Development Program, as well as reducing administrative requirements, accelerating review and approval timelines, and enhancing incentives for prime contractor participation. These improvements are aimed at making supplier development more accessible, efficient, and closely aligned with NASA’s mission needs.
-
-“We have intentionally redesigned the program as a mission-focused tool for strengthening industrial base readiness and mission success,” said Dwight Deneal, assistant administrator, Office of Small Business Programs, NASA Headquarters in Washington. “By simplifying participation and focusing developmental assistance on the capabilities NASA needs most, we are helping build a stronger, more resilient supplier base that can support the agency’s highest-priority missions.”
-
-Under the new Mentor-Protégé Agreement, Boeing will provide structured assistance to help GRACE expand its capabilities as a supplier of mission-critical aerospace hardware. Boeing will fund the agreement, valued at nearly $500,000.
-
-“Boeing is proud to continue its longstanding relationship with NASA in support of its mission and the opportunities this agreement creates for Boeing, GRACE, and the broader aerospace industrial base,” said Christian Diamond, Mentor-Protégé Program manager and small business liaison officer for Boeing. “Through this partnership, Boeing looks forward to sharing our expertise to support the continued growth and long-term success of a small business while strengthening our supplier base.”
-
-Building on two decades of experience supporting defense and aerospace customers, GRACE will use the partnership to prepare for increasingly complex aerospace and spaceflight programs.
-
-“GRACE Aerospace is thankful and honored to participate in the program,” said Pauline Sevigny, president and owner of GRACE Aerospace. “We look forward to growing and learning from industry experts and supporting the mission of resilience and space superiority.”
-
-NASA’s enhanced supplier program is part of the agency’s broader Office of Small Business Programs.
-
-https://www.nasa.gov/osbp/supplier-development-program/]]></description>
   </item>
 </channel>
 </rss>
