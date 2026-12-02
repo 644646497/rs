@@ -4,7 +4,132 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Tue, 01 Dec 2026 08:18:28 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 09:53:08 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 2 – The Curious Case of Abell 35</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/</guid>
+    <pubDate>Wed, 02 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:Is it aplanetary nebula? Abow shock? Or aStrömgren sphere? Today’s image features entry #35 inGeorge Abell’s catalog of planetary nebulas. Typically, a small- to medium-sized star will puff up as it runs out of fuel and will shed layers of gas anddust. The star’s remaining hot core energizes the surrounding gas, making it glow as aplanetary nebula. Abell 35, however, does not fit in neatly with the otherplanetary nebulas.Ultraviolet lightfrom the centralbinary’swhite dwarfexcites surrounding oxygen and hydrogen, causing the gas to glow blue and red, respectively. The system’s motion through interstellar gas and dust may be shaping the oxygen into abow-shock-like structure. The hydrogen emission does not appear similarly shaped, suggesting some of the glowing hydrogen could be interstellar in origin — like aStrömgren sphere— rather than ejected by the star system. Abell 35's exact nature and classification is still an open case.Tomorrow's picture:open space]]></description>
+  </item>
+  <item>
+    <title>Shades of Autumn and Winter in Japan</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/</guid>
+    <pubDate>Wed, 02 Dec 2026 05:01:00 +0000</pubDate>
+    <description><![CDATA[Early-season snowfall topped mountains whose slopes were still tinged with fall color.
+
+The reds and yellows of autumn met a touch of winter white in the Japanese Alps in late November 2026. A wintry blast brought a round of early-season snowfall to mountainous regions, while lower-elevation forests still displayed colorful fall foliage. Nearby, Mount Fuji sported a bright white cap after what had been an unusually late start for snow on the country’s tallest peak.
+
+TheOLI(Operational Land Imager) onLandsat 9captured this image on November 23, 2026, during a period of calm between storms. On November 19, a cold air mass laden with moisture from the Sea of Japan began pushing over the Japanese archipelago from the northwest, according tonews reports. Over the following days, mountainous terrain forced air upward, causing water vapor to condense and fall as snow.
+
+Snow from the storm blanketed Japan’sSouthern Alps, or Minami Alps, shown here, about 150 kilometers (90 miles) west of Tokyo. This range contains some of the country’s tallest peaks, with severalexceeding 3,000 meters(9,800 feet). Snowfall was even more widespread in northern and central regions of the country, where accumulations ofup to 44 centimeters(17 inches) were reported.
+
+Signs of autumn remained in the hills, however, and the Minami Alps featured brilliant fall foliage sought out during the season ofmomijigari, or “red leaf hunting.” In Japan, fall color appears first in northern regions and higher elevations and then advances southward and downslope. Colors typically reach their peak in mid- to late November in the area shown here. In 2026, the Japan Meteorological Corporation forecast that some regions would peaklater than normal.
+
+Meanwhile, snow covered the cone-shaped peak of Mount Fuji, but its arrival on the iconic volcano was also behind schedule in 2026. The first snowcap of the season appeared on October 30, about four weeks later than usual, according tonews reports. (The latest appearance of a snowcap on recordoccurred in 2024.)
+
+Wintry weather returned to the mountains after this image was captured. More snow fell across northern Japanon November 25, prompting several ski resorts to prepare for opening.
+
+NASA Earth Observatory image by Lauren Dauphin, using Landsat data from theU.S. Geological Survey. Story by Lindsey Doermann.
+
+Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
+
+A widespread, early-season snowstorm blanketed California’s mountains in white in mid-November 2026.
+
+A modern satellite makes it possible to pursue the ancient tradition of leaf-peeping in a whole new way.
+
+Back-to-back winter storms in August 2026 brought snowfall to northern Chile, from the Andes to near the Pacific coast.
+
+Subscribe to the Earth Observatory and get the Earth in your inbox.
+
+NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
+
+Open access to NASA’s archive of Earth science data]]></description>
+  </item>
+  <item>
+    <title>NASA Launches Foundation Model to Support Medical Research</title>
+    <link>https://science.nasa.gov/science-research/biological-foundation-model-open-source/</link>
+    <guid>https://science.nasa.gov/science-research/biological-foundation-model-open-source/</guid>
+    <pubDate>Tue, 01 Dec 2026 20:00:48 +0000</pubDate>
+    <description><![CDATA[Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.
+
+BridgeRNA is a foundation model that can help researchers investigate how spaceflight conditions may affect astronauts, study patient survival outcomes, identify genes associated with different conditions, and predict drug sensitivity across different cancer types.
+
+The model is nowpublicly available on the platform Hugging Facefor anyone to download and use, with thecomplete codebase published on GitHub. Users can visit theBridgeRNA visualization portalto interact with the model at the sample level.
+
+“The purpose of NASA’s foundation models is to release them to the community to spur further innovation, development, and exploration,” said Matt McClure, data science innovation lead at theOffice of the Chief Science Data Officer, NASA Headquarters, Washington. “We’re hoping, based on what we’ve seen in our testing, that BridgeRNA can potentially be useful for identifying new therapies or treatments to other types of disorders, diseases, or cancers.”
+
+The NASA team tested BridgeRNA by making it classify genes while comparing its accuracy to other machine learning models. In one test, BridgeRNA was asked to evaluate tumor profiles with some data purposely masked to see if it could still fill in the rest of the dataset. The model maintained a correlation of nearly 0.90 between predicted and measured gene expression (with 1.0 being a perfect correlation), even when the team removed 70% of the data. This represents stronger performance compared to other models tested, including one that was over three times as large as BridgeRNA.
+
+Another test involved seeing how well BridgeRNA could predict patient survival risk for different types of cancers. Compared to two other prediction methods, BridgeRNA scored higher than at least one of the methods for 21 out of 32 cancer types tested, including eight cancer types where it scored higher than both. This shows that the model preserved biological information useful for predicting patient survival risk.
+
+A foundation model is a machine learning model trained on an enormous amount of unlabeled data, which allows the platform to begin detecting patterns in the data that humans might not notice on their own. The model can then be fine-tuned for specific applications using much smaller amounts of labeled data.
+
+“BridgeRNA helps find patterns across datasets, even though these experiments have been independently done, to tease out better insights,” said BridgeRNA creator Walter Alvarado, a scientist at NASA’s Ames Research Center in California’s Silicon Valley. “It gives the data a new life.”
+
+NASA trained the BridgeRNA model on data from the agency's Open Science Data Repository, the National Institutes of Health’s Gene Expression Omnibus processed by ARCHS4, and other open, public data sources. The training data included both human and mouse samples, meaning that BridgeRNA may be particularly useful for insights about conserved genes that occur between humans and model organisms like mice. The NASA Advanced Supercomputing facility at NASA Ames provided the computational power to train the model.
+
+The Open Science Data Repository contains data from biological spaceflight and ground analog experiments. By including data from the extreme environment of space in BridgeRNA's training dataset, the team ensured that the model could be used to help answer some of NASA’s most urgent questions.
+
+As NASA prepares to send humans to live and work on the Moon and Mars, scientists continue to investigate new measures to further protect astronauts from spaceflight hazards such as muscle atrophy, bone loss, and radiation exposure. BridgeRNA can help researchers translate findings from mice to humans and improve how NASA protects astronauts. This advances the NASABiological and Physical Science Division’s Precision Health goals, while the open-source nature of the model means that anyone can apply it to biological research on Earth, too.
+
+BridgeRNA is the latest in a series of open-source foundation models trained on NASA data to accelerate scientific innovation. The project, led by the Office of the Chief Science Data Officer, has previously released the Prithvi Earth science foundation models, the Surya heliophysics foundation model, and the Lunar Foundation Model, all of which were created in collaboration with IBM.
+
+For more information about NASA’s strategy of developing foundation models for science, visit:
+
+science.nasa.gov/super-intelligence-science
+
+By Lauren LeeseWeb Content Strategist for theOffice of the Chief Science Data Officer
+
+New Zealanders have long envisioned the island as a predator-free zone for native birds, but…]]></description>
+  </item>
+  <item>
+    <title>What’s Up: December 2026 Skywatching Tips from NASA</title>
+    <link>https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/</link>
+    <guid>https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/</guid>
+    <pubDate>Tue, 01 Dec 2026 17:00:05 +0000</pubDate>
+    <description><![CDATA[Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year.
+
+A spacecraft bound for Jupiter swings by Earth, one of the year's best meteor showers lights up the night, and a supermoon closes out the year.
+
+On December 3rd, NASA's Europa Clipper makes a return visit to Earth on its journey to Jupiter's icy moon, Europa. It's using Earth's gravity to change its course and gain the speed it needs for the long trip to Jupiter.
+
+Europa Clipper is scheduled to arrive at Jupiter in 2030. Check out NASA's Eyes on the Solar System to preview this event or follow along in real time.
+
+Next up, one of the best meteor showers of the year. The Geminids peak overnight between December 13th and 14th, with bright meteors possible across the sky. The meteors appear to radiate from the constellation Gemini, but you don't have to look straight at Gemini to see them. Just find a wide view of the sky.
+
+Most meteor showers come from comet debris. The Geminids are different. Their tiny bits of debris come from an asteroid-like object. This year, the crescent Moon sets early in the evening, leaving darker skies and ideal conditions for spotting Geminids meteors. For the best view, get away from city lights, give your eyes around a half an hour to adjust to the dark, and look up.
+
+On December 21st, the winter solstice arrives. For the Northern Hemisphere, it's the shortest day and longest night of the year. In the Southern Hemisphere, it's the opposite. December's longer nights are a great time to spot the Winter Triangle, made up of three bright stars: Sirius, Betelgeuse, and Procyon.
+
+Start by finding Orion's Belt. Follow the three stars down toward the horizon to find Sirius, the brightest star in the night sky. Then look for reddish Betelgeuse in Orion's shoulder and nearby Procyon to complete the triangle.
+
+December has one more skywatching treat, a supermoon. The Moon reaches full phase on December 23rd. A supermoon happens when a full Moon occurs near the closest part of its orbit around Earth. It can look a little bigger and brighter than the average full Moon, though the difference is subtle.
+
+Here are the phases of the Moon for December:
+
+You can stay up to date on all of NASA's missions exploring the solar system and beyond atNASA Science.
+
+I'm Raquel Villanueva from NASA'sJet Propulsion Laboratory, and that's What's Up this month.
+
+The Night Sky Network is a nationwide coalition of amateur astronomy clubs bringing the science, technology, and inspiration of NASA's missions to the general public.
+
+Expert skywatching tips and more from our experts.
+
+The Moon makes Earth more livable, sets the rhythm of ocean tides, and keeps a record of our solar system's…]]></description>
+  </item>
+  <item>
+    <title>Hubble Spots Sea of Stars</title>
+    <link>https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/</link>
+    <guid>https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/</guid>
+    <pubDate>Tue, 01 Dec 2026 16:13:32 +0000</pubDate>
+    <description><![CDATA[An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image,along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations are part of a survey that will help researchers better interpret upcomingNancy Grace Roman Space Telescopeobservations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.
+
+Image credit: NASA, ESA, and S. Terry (University of Maryland); Image Processing: G. Kober (NASA/Catholic University of America)]]></description>
+  </item>
   <item>
     <title>APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact</title>
     <link>https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/</link>
@@ -99,87 +224,6 @@ Subscribe to the Earth Observatory and get the Earth in your inbox.
 NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
 
 Open access to NASA’s archive of Earth science data]]></description>
-  </item>
-  <item>
-    <title>NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25</title>
-    <link>https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/</link>
-    <guid>https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/</guid>
-    <pubDate>Sun, 29 Nov 2026 20:17:39 +0000</pubDate>
-    <description><![CDATA[NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25.
-
-The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sunday aboard a SpaceX Falcon 9 rocket from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida.
-
-The spacecraft is scheduled to be captured at approximately 2:35 a.m. Tuesday, Dec. 1, using the station’s Canadarm2 robotic arm. NASA astronauts Jessica Watkins and Luke Delaney will operate the arm from aboard the station. After capture, robotics flight controllers in NASA’s Mission Control Center at the agency’s Johnson Space Center in Houston will install Cygnus on the Earth-facing port of the Unity module, where astronauts will begin unloading cargo.
-
-NASA’s arrival and capture coverage is as follows (all times Eastern and subject to change based on real-time operations):
-
-2:35 a.m.: Capture of Cygnus XL with the space station’s robotic arm
-
-The resupply mission is carrying dozens of experiments, including research to improve drug delivery for cancer and osteoarthritis treatment, predict cancer spread, advance treatments for muscle loss, enhance radiation sensing, and support food production for future long-duration missions to the Moon and Mars. These investigations are among hundreds of scientific studies conducted aboard the space station each year to benefit humanity and support future exploration.
-
-Cygnus XL is scheduled to remain at the orbital outpost until May 2027, then depart with several thousand pounds of disposal items and other unneeded cargo, harmlessly burning up during re-entry.
-
-Northrop Grumman named the spacecraft the S.S. James “Jim” A. Lovell in honor of the late NASA astronaut. Lovell flew four missions, including Gemini VII, Gemini XII, Apollo 8, and the Apollo 13 mission around the Moon.
-
-Learn more about this NASA commercial resupply mission at:
-
-https://www.nasa.gov/mission/nasa-northrop-grumman-crs-25/
-
-Josh Finch / Jimi RussellHeadquarters, Washington202-358-1100joshua.a.finch@nasa.gov/james.j.russell@nasa.gov
-
-Steven SiceloffKennedy Space Center, Fla.321-876-2468steven.p.siceloff@nasa.gov
-
-Sandra JonesJohnson Space Center, Houston281-483-5111sandra.p.jones@nasa.gov]]></description>
-  </item>
-  <item>
-    <title>APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/</guid>
-    <pubDate>Sun, 29 Nov 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-
-Explanation:Where did all the stars go? What used to be considered a hole in the sky is now known to astronomers as a darkmolecularcloud. Here, a high concentration ofdustandmolecular gasabsorbs practically all thevisible lightemitted from background stars. The eerily dark surroundings help make the interiors ofmolecular cloudssome of the coldest and mostisolated places in the universe. One of the most notable of thesedark absorption nebulaeis a cloud toward the constellation of the Snake Carrier (Ophiuchus) known asBarnard 68,pictured here. That no stars are visible in the center indicates thatBarnard68 is relatively nearby, with measurements placing it about 500 light-years away and half alight-yearacross. It isnot knownexactly howmolecular clouds likeBarnard 68form, but it is known that these clouds are themselveslikely placesfornew stars to form. In fact,Barnard 68itself hasbeen foundlikely to collapse and form a new star system. It is possible tolook right throughthe cloud ininfraredlight.Tomorrow's Picture:open space]]></description>
-  </item>
-  <item>
-    <title>APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/</guid>
-    <pubDate>Sat, 28 Nov 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-
-Explanation:Get out your red/blue glasses and check out this stereo scene fromTaurus-Littrowvalley on the Moon! The color anaglyph features a detailed 3D view of Apollo 17'sLunar Roverin the foreground. Behind it lies the Lunar Module and distant lunar hills. Because the world was going to be ableto watchtheLunar Module'sascent stage liftoff via the rover's TV camera, thisparking placewas also known as the VIP Site.In December of 1972, Apollo 17 astronauts Eugene Cernan and Harrison Schmitt spent about 75 hours on the Moon, while colleague Ronald Evansorbited overhead. The crew returned with 110 kilograms of rock and soil samples, more than from any of the other lunar landing sites. Cernan and Schmittare stillthe lastto walk(or drive)on the Moon.Tomorrow's picture:dark cloud]]></description>
-  </item>
-  <item>
-    <title>Artemis III Astronaut Andre Douglas Visits VAB</title>
-    <link>https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/</link>
-    <guid>https://www.nasa.gov/image-article/artemis-iii-astronaut-andre-douglas-visits-vab/</guid>
-    <pubDate>Fri, 27 Nov 2026 15:01:00 +0000</pubDate>
-    <description><![CDATA[NASA astronaut Andre Douglas,Artemis IIImission specialist, stands inside an RS-25 engine test article during a visit to the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Tuesday, Nov. 17, 2026.
-
-During Artemis III, four RS-25 engines will power the SLS (Space Launch System) rocket core stage to send the Orion spacecraft to conduct critical rendezvous and docking tests with lunar lander systems in low Earth orbit, advancing the capabilities needed before astronauts return to the lunar surface on Artemis IV.]]></description>
-  </item>
-  <item>
-    <title>NASA’s NG-25 Mission to Launch Pioneering Space Crops Research</title>
-    <link>https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/</link>
-    <guid>https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/</guid>
-    <pubDate>Fri, 27 Nov 2026 14:22:00 +0000</pubDate>
-    <description><![CDATA[NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency.
-
-Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human health.
-
-Astronauts will need sustainable sources of food to travel farther and stay longer in space. To help understand how crop production works in microgravity, NASA is launching a novelspace crops growth chamber called Ohalo III.
-
-The new prototype growth chamber will provide critical insights for developing safe, nutritious, and reliable crop production strategies for future Moon Base habitats and Mars missions. Knowledge gained from the space crop production system also could help inform agricultural practices such as vertical farming and indoor growing systems.
-
-Researchers will validate the system’s water delivery and volume optimization technology aboard the space station.
-
-Aprecision health investigationis the next step toward enabling long-duration studies of human brain tissues in space.
-
-The research builds on aprevious investigationthat sent small, lab-grown models of the human brain, called miBrains, to the space station. This experiment will validate a miniature fluid-handling system designed to mix, deliver, and maintain the nutrient-rich liquid needed to keep the tissues alive.
-
-Researchers could use the findings to help identify potential neurological risks associated with spaceflight and develop strategies to protect astronaut health. It also may advance human tissue research and neurological disease modeling on Earth.
-
-NASA’s Biological and Physical Sciences Divisionpioneers scientific discovery and enables exploration by using space environments to conduct investigations not possible on Earth. Studying biological and physical phenomena under extreme conditions allows researchers to advance the fundamental scientific knowledge required to go farther and stay longer in space, while also benefitting life on Earth.]]></description>
   </item>
 </channel>
 </rss>
