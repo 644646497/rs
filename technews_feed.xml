@@ -4,7 +4,145 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Fri, 04 Dec 2026 10:01:25 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 19:58:10 GMT</lastBuildDate>
+  <item>
+    <title>AI 看世界的方式和大脑不同，「反向测试」揭露关键落差</title>
+    <link>https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/</link>
+    <guid>https://technews.tw/2026/12/05/ai-may-not-work-like-the-human-brain-after-all/</guid>
+    <pubDate>Fri, 04 Dec 2026 16:00:52 +0000</pubDate>
+    <description><![CDATA[约克大学（York University）研究团队指出，人工智慧在处理视觉资讯时，虽然能相当准确地预测脑神经活动，但这并不代表它真的像人脑运作。研究团队发现，当分析方向反过来，让大脑活动去预测 AI 模型内部特征时，结果明显失准，显示两者之间存在关键差异。
+
+这项研究由约克大学助理教授 Kohitij Kar 与博士后研究员 Sabine Muzellec 等人主导，并发表于《Nature Machine Intelligence》。团队采用名为「反向可预测性测试」的新方法，跳脱过去只检验 AI 能否预测神经元反应的单向评估，改为检视脑部讯号是否也能反推模型内部运算。研究人员认为，如果 AI 真的与大脑相似，这种关系理应是双向的。
+
+为了进行测试，研究团队分析了多种视觉刺激，包括 1,320 张自然照片与逼真的合成影像，内容涵盖熊、大象、人脸、苹果、汽车、狗、椅子、飞机、鸟与斑马等 10 种常见物体，并搭配不同自然场景与室内外背景。研究还加入 300 张相同主题但以轮廓、素描、简化图像与艺术化风格呈现的图片，以检验模型与脑部反应在不同视觉条件下的对应程度。
+
+结果显示，AI 模型通常能有效预测研究中记录到的神经元反应；但当研究人员反过来用这些神经讯号去推测模型内部特征时，效果却差得多。更值得注意的是，这种不对称现象并未出现在不同大脑之间的神经活动比较中，代表问题不在于测试方法本身，而在于 AI 与生物视觉系统的内部机制确实不同。
+
+Kar 指出，这代表现代 AI 在完成视觉任务时，可能部分依赖人脑不会使用的内部策略。研究也发现，与脑部活动更一致的 AI 模型部分，往往更能预测真实的人类行为。团队认为，这项发现有助于未来研究更精准地辨识哪些 AI 特征真正对应到神经活动，进而推动更贴近生物机制的新一代模型。
+
+为了让其他研究者与开发者也能使用这套方法，团队已公开相关测试工具，供外界检验自家模型是否真的具备类脑特性。研究人员强调，评估 AI 不应只看它能把任务做得多好，更重要的是它是否透过与大脑相似的方式完成任务。]]></description>
+  </item>
+  <item>
+    <title>华邦电 11 月营收突破 300 亿元大关创新高，前 11 个月年增超过 200%</title>
+    <link>https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/</link>
+    <guid>https://finance.technews.tw/2026/12/04/winbonds-november-revenue-surpasses-nt30-billion-mark-hitting-a-new-high/</guid>
+    <pubDate>Fri, 04 Dec 2026 13:40:29 +0000</pubDate>
+    <description><![CDATA[DRAM大厂华邦电公布11月（含新唐科技等子公司）合并营收，受惠于记忆体市况升温及客制化记忆体、快闪记忆体出货强劲，营收金额达新台币305.20亿元，月增3.95%、年增253.67%，首度跨越300亿元大关，并续创单月历史新高。华邦电今年累计1至11月合并营收达2,403.08亿元，年增201.76%。
+
+日前，华邦电董事长焦佑钧曾发表对记忆体景气的看法，表示当前经济环境是AI一枝独秀，消费性电子承压。尤其，AI需求强劲，但手机、PC买气疲软，原因是记忆体的价格已经太蒿。因此，他认为记忆体涨价力道应已达顶峰、毛利率难再无止境攀升，若再过度涨价将伤害一般消费者，价格适可而止反而是好事。
+
+焦佑钧还强调，记忆体　2027～2028年需求明确，但2029年恐成转折点。他表示2027与2028年AI资料中心所需的土地、电力与厂房多已完成前期准备，短期需求无虞。但到了2029年，云端服务供应商（CSP）是否仍有足够资金支撑庞大资本支出将成关键，「没有钱」可能引发下一波景气下行循环。
+
+不过(焦佑钧坦言，担心不景气太晚来，若景气好得太久恐让业者不断扩厂，等到反转时才发现产能过剩、导致下修更剧烈。而，华邦电总经理陈沛铭也曾经在法说会上表示，尽管第四季传统消费性电子出现季节性修正，但AI需求极为强劲，随合约价陆续调涨，业界预估2027年至2028年记忆体供需吃紧状况将较2026年更为剧烈。
+
+至于，面对三大国际原厂淡出DDR3与DDR4市场，陈沛铭强调，华邦电已成为车用与工控记忆体核心供应商，将持续锁定高获利策略客户以延续获利动能。]]></description>
+  </item>
+  <item>
+    <title>神盾以换股加现金收购创星电路设计 95% 股权，抢攻 AI 与智慧记忆体版图</title>
+    <link>https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/</link>
+    <guid>https://finance.technews.tw/2026/12/04/egis-acquires-95-stake-in-chuangxing-circuit-design-via-stock-and-cash-deal/</guid>
+    <pubDate>Fri, 04 Dec 2026 13:20:20 +0000</pubDate>
+    <description><![CDATA[IC设计厂神盾与创星电路设计公司于12月4日分别召开董事会，决议通过以股份交换及现金收购方式，由神盾取得创星电路设计约95%股权。本案预计于民国116年2月1日办理换股与交割，借此强化集团自主研发及系统整合实力，进一步拓展AI、HPC及智慧记忆体等应用领域。
+
+神盾表示，本次收购采股份交换与现金两种方式办理。股份交换部分，神盾将以创星电路设计每1股普通股换发神盾新发行普通股4.40股，预计发行新股2,112,000股，受让创星480,000股（约占创星已发行股份总数38%），换股基准日暂订为116年2月1日[1]。现金收购部分预计于116年2月1日交割，取得创星约57%股权，并于116年2月1日及116年12月31日分批支付现金。交易完成后，神盾将取得创星约95%股权。
+
+神盾主要从事电容式指纹辨识晶片设计、开发与生产，提供多种规格之指纹辨识IC与模组，过去主攻笔记型电脑、智慧型手机及平板电脑应用。近年来，神盾积极推动集团转型与并购布局以建构完整生态系，透过入主安国及并购干瞻科技等策略，已将业务版图从单纯的生物辨识感测IC，延伸至矽智财（IP）授权、委托设计（NRE）及客制化晶片（ASIC）领域。
+
+此外，创星电路设计具备记忆体控制器、高速介面及硬体安全设计能力，其研发团队拥有NAND快闪记忆体控制器、UFS储存介面及系统晶片整合经验，可从规格设计、电路开发到整合验证，支援记忆体存取、高速资料传输及资料安全等应用需求。
+
+因应集团自主开发CPU及AI运算相关技术之发展需求，神盾规划整合创星的记忆体控制器、硬体安全设计能力与专业研发人才，并以创星作为 Memory Logic Die技术及产品开发平台，逐步投入智慧记忆体相关技术与IC产品开发，拓展AI / HPC、Chiplet及智慧记忆体等领域。未来亦将整合集团既有之矽智财及ASIC设计资源，透过跨公司技术合作与研发分工，提升产品开发与系统整合能力，发挥研发资源效益及技术综效。]]></description>
+  </item>
+  <item>
+    <title>马斯克再挺哥们！嘲讽黄仁勋国会听证会根本是作秀，若自己上场会格外精彩</title>
+    <link>https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/</link>
+    <guid>https://finance.technews.tw/2026/12/04/mocking-jensen-huangs-congressional-hearing-as-nothing-more-than-a-stunt/</guid>
+    <pubDate>Fri, 04 Dec 2026 11:15:03 +0000</pubDate>
+    <description><![CDATA[辉达（NVIDIA）执行长黄仁勋周四出席美国联邦参议院公开听证会，遭到民主、共和两党议员轮番质询，议题涵盖个人关系、涉嫌向中国走私晶片，以及企业应承担的国家安全责任等，引发外界高度关注。
+
+对此，SpaceX 执行长伊隆・马斯克（Elon Musk）公开嘲讽这类国会听证会「根本是假的」，认为整场过程不过是政客为了博取媒体关注、制造新闻金句（soundbites）而安排的政治表演。
+
+马斯克是在回应 SpaceX 设计主管班吉・泰勒（Benji Taylor）于社群平台 X 发布的一段影片时，发表上述评论。泰勒在贴文中批评，参议院听证会显得格外空洞且流于形式，因为证人几乎没有充分表达意见的机会，每当开始回答问题，便经常遭到议员打断。
+
+马斯克随即留言附和，没错，这些都是假的『听证会』，只是政客在寻找新闻金句罢了。他更进一步表示，若未来自己遭到国会传唤出席作证，将让整场听证会变得格外精彩。甚至直言，当他们对我这么做时，我会让场面变得极具娱乐性。 泰勒也随即加入讨论，回复表示，请务必这么做，反正这一切本来就是一场娱乐节目。
+
+马斯克发表这番言论之际，黄仁勋正因这场参议院听证会面临跨党派议员的强烈质疑。会后，共和党参议员提姆・史考特（Tim Scott）接受福斯新闻（Fox News）采访时，批评黄仁勋并未完整交代相关事实。针对黄仁勋声称不知情、未察觉疑似中国间谍黄乐（Alice Huang）利用双方关系接近辉达一事，史考特直言这种说法「不只是天真，简直荒谬」，并质疑黄仁勋先前表示没有发生大规模晶片走私的说法，与事实明显不符。
+
+民主党参议员伊莉莎白・华伦（Elizabeth Warren）也向哥伦比亚广播公司（CBS News）表示，她认为黄仁勋正在说谎，试图借此摆脱责任，并质疑其声称对相关情况毫不知情的说法，缺乏可信度。
+
+面对两党议员的指控，黄仁勋否认涉及任何不当行为，强调没有理由怀疑 Megaspeed 将晶片转运至中国，并宣布将辉达资讯安全长（Chief Security Officer）提升为直接向执行长汇报，以强化企业内部监督机制。此外，他也承诺展开内部调查，并全力配合联邦政府的相关调查。
+
+至于，与黄乐的往来，黄仁勋则表示，当时并不认为对方是间谍，相关互动也没有引起任何警讯。
+
+整体而言，这场听证会除了让辉达面临的晶片出口管制与企业治理问题再次成为焦点，也引发科技产业对美国国会听证制度及政治攻防方式的讨论。马斯克的公开嘲讽，则进一步将事件延伸至美国科技巨头与华府政治人物之间的紧张关系。]]></description>
+  </item>
+  <item>
+    <title>日电贸11月营收25.22 亿元</title>
+    <link>https://finance.technews.tw/2026/12/04/ndb-3090-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/ndb-3090-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:30:06 +0000</pubDate>
+    <description><![CDATA[日电贸（3090）今（4）日公布 11 月营收，达 25.22 亿元，较 10 月成长 25.1%，较去年同期 [&#8230;]]]></description>
+  </item>
+  <item>
+    <title>吴东亮领台新新光金 8 地标圣诞点灯！银行整并前林淑真吁防诈「认明官网」</title>
+    <link>https://finance.technews.tw/2026/12/04/verify-the-official-website/</link>
+    <guid>https://finance.technews.tw/2026/12/04/verify-the-official-website/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:21:36 +0000</pubDate>
+    <description><![CDATA[台新新光金合并后首办圣诞点灯仪式，董事长吴东亮首度透过即时连线同步点亮仁爱圆环与站前新光摩天大楼，台新银行总经理林淑真也趁势向广大客户喊话，强调银行合并在即、资安风险升温，所有整并资讯务必「认明官网」，严防诈骗集团趁虚而入。
+
+迈入第 15 年的台新圣诞祭，面对 2027 年元旦即将迎来的「台新银、新光银」正式整并，吴东亮率领旗下银行、人寿、证券、投信等子公司齐聚，今年以「认真同行」为主题，为台新金与新光金合并后首度携手举办点灯仪式。
+
+为展现合并后的集团综效，圣诞布置规模创历年之最，横跨台北市与新北市八大核心地标，涵盖仁爱圆环总部、站前摩天大楼、新光曼哈顿世贸大楼、台新内湖大楼、南港转运站、台北车站展演区、新光三越 A8 香堤广场，以及新光人寿新板金融大楼。
+
+吴东亮表示，今年首度结合新光人寿站前摩天大楼进行「双塔连线」，并串联信义区新光三越百货商圈与双北共八大据点，象征集团成员携手合作，以更庞大的服务能量陪伴客户迎向充满希望的 2027 年。
+
+台新银行总经理林淑真指出，今年金控总部特别打造「圣诞窗台」与「立体开窗」造景，营造温馨氛围，并寓意台新新光金完成合并后，正式「开启多元视野、拓展崭新金融格局」，并串联超过 60 家百货、餐饮、旅游及外送品牌推出信用卡优惠，期望将人流转化为实质金融动能。
+
+针对金融业高度关注的资安与防诈议题，林淑真特别借此公开场合向客户提醒，强调台新银行与新光银行即将在 2027 年 1 月 1 日正式合并，由于近期金融诈骗与资安事件频传，诈骗集团极可能利用「银行整并、帐户转换」等名义发送钓鱼简讯。
+
+林淑真说明，未来所有关于台新银行与新光银行两家银行合并的相关公告与作业，一律以「官方网站」发布的资讯为准，呼吁民众务必提高警觉，切勿点击任何来路不明的网路连结，更不要随意提供个人资料，共同守护自身资产安全。]]></description>
+  </item>
+  <item>
+    <title>新巨科11月营收月增7.4%</title>
+    <link>https://finance.technews.tw/2026/12/04/newmax-3630-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/newmax-3630-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:20:06 +0000</pubDate>
+    <description><![CDATA[新巨科（3630）公布 11 月合并营收 1.48 亿元，较上（10）月成长 7.4%，与去年同期相比为年增 -19.1%；累计其今年前 11 月营收为 20.45 亿元，较去年同期增加 -0.9%。]]></description>
+  </item>
+  <item>
+    <title>双鸿11月营收41.86 亿元</title>
+    <link>https://finance.technews.tw/2026/12/04/auras-3324-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/auras-3324-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:20:05 +0000</pubDate>
+    <description><![CDATA[双鸿（3324）今（4）日公布 11 月营收，达 41.86 亿元，较 10 月成长 24.1%，较去年同期成 [&#8230;]]]></description>
+  </item>
+  <item>
+    <title>义隆11月营收4.29 亿元</title>
+    <link>https://finance.technews.tw/2026/12/04/elan-2458-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/elan-2458-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:20:02 +0000</pubDate>
+    <description><![CDATA[义隆（2458）今（4）日公布 11 月营收，达 4.29 亿元，较 10 月成长 -7.0%，较去年同期成长 [&#8230;]]]></description>
+  </item>
+  <item>
+    <title>景硕11月营收月增2.0%</title>
+    <link>https://finance.technews.tw/2026/12/04/kinsus-3189-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/kinsus-3189-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:10:08 +0000</pubDate>
+    <description><![CDATA[景硕（3189）公布 11 月合并营收 54.72 亿元，较上（10）月成长 2.0%，与去年同期相比为年增 55.4%；累计其今年前 11 月营收为 489.81 亿元，较去年同期增加 37.3%。]]></description>
+  </item>
+  <item>
+    <title>联强11月营收527.82 亿元</title>
+    <link>https://finance.technews.tw/2026/12/04/synnex-2347-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/synnex-2347-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:10:07 +0000</pubDate>
+    <description><![CDATA[联强（2347）今（4）日公布 11 月营收，达 527.82 亿元，较 10 月成长 -10.8%，较去年同 [&#8230;]]]></description>
+  </item>
+  <item>
+    <title>华邦电11月营收305.20 亿元</title>
+    <link>https://finance.technews.tw/2026/12/04/wec-2344-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/04/wec-2344-202611-financial-report/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:10:04 +0000</pubDate>
+    <description><![CDATA[华邦电（2344）今（4）日公布 11 月营收，达 305.20 亿元，较 10 月成长 4.0%，较去年同期 [&#8230;]]]></description>
+  </item>
   <item>
     <title>Anthropic 论文并未破解 RSA 加密！掀网路风波后反加速后量子密码迁移</title>
     <link>https://infosecu.technews.tw/2026/12/04/anthropic-paper-leaves-rsa-encryption-intact-as-global-cybersecurity-panic-intensifies/</link>
@@ -57,140 +195,6 @@ Tom′s Hardware 撰稿人 Bruno Ferreira 认为，尖端 AI 企业经常放任�
 阻力训练对心理健康的影响不只「动一动」这么简单，肌肉量增加、发炎指标下降、睪固酮与生长激素调节，加上训练建立掌控感比有氧运动更直接。
 
 分析结果并不代表阻力训练能替代药物治疗、专业辅导介入，而是支持将阻力运动「纳入」持续医疗照护作为额外助力，适合针对药物副作用敏感、难持续接受心理治疗的人。阻力训练也几乎没有门槛，简单一条弹力带、深蹲或伏地挺身动作，在家即可开始。]]></description>
-  </item>
-  <item>
-    <title>宇瞻11月营收30.69 亿元</title>
-    <link>https://finance.technews.tw/2026/12/04/apacer-8271-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/apacer-8271-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 09:00:06 +0000</pubDate>
-    <description><![CDATA[宇瞻（8271）今（4）日公布 11 月营收，达 30.69 亿元，较 10 月成长 -0.2%，较去年同期成 [&#8230;]]]></description>
-  </item>
-  <item>
-    <title>荣群11月营收1,818.30 万元</title>
-    <link>https://finance.technews.tw/2026/12/04/opnet-8034-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/opnet-8034-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:50:06 +0000</pubDate>
-    <description><![CDATA[荣群（8034）今（4）日公布 11 月营收，达 1,818.30 万元，较 10 月成长 88.7%，较去年 [&#8230;]]]></description>
-  </item>
-  <item>
-    <title>雍智科技11月营收2.73 亿元</title>
-    <link>https://finance.technews.tw/2026/12/04/ksmt-6683-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/ksmt-6683-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:50:04 +0000</pubDate>
-    <description><![CDATA[雍智科技（6683）今（4）日公布 11 月营收，达 2.73 亿元，较 10 月成长 6.2%，较去年同期成 [&#8230;]]]></description>
-  </item>
-  <item>
-    <title>免开刀救老花！东生华引进美 FDA 核准新药 BCSA25 推向马来西亚</title>
-    <link>https://finance.technews.tw/2026/12/04/optima-international/</link>
-    <guid>https://finance.technews.tw/2026/12/04/optima-international/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:48:25 +0000</pubDate>
-    <description><![CDATA[东生华今日宣布将已获美国 FDA 核准的老花眼新药 BCSA25 引进马来西亚，进一步扩大与眼科制药企业兆科眼科旗下子公司 Optima International Co., Ltd. 的策略合作，这是东生华首度将眼科产品布局延伸至东南亚，为双方合作关系的重要里程碑。
-
-随著全球人口老化、数位生活普及与近距离用眼时间增加，老花眼已成为中高龄族群日益普遍的视觉困扰，东南亚地区对新型、非手术治疗方式的需求亦持续扩大，马来西亚拥有多元族群与成熟的私人医疗体系，民众对高品质眼科照护的关注逐年提升，为创新老花眼疗法提供良好的发展机会。
-
-老花眼新药 BCSA25 已在 2026 年 1 月通过美国 FDA 核准，针对虹膜两组拮抗肌肉提供互补作用诱导瞳孔收缩，借此增加景深、改善近距离视觉品质，根据三期临床研究结果显示，相较于对照组，BCSA25 在 8 小时内均具有统计意义的近距离视力改善。
-
-东生华制药总经理杨思源表示，这次与兆科眼科子公司 Optima 将 BCSA25 的合作扩大至马来西亚，代表双方互信的深化，为东生华迈向东南亚，导入国际创新疗法的重要一步，期待让更多亚洲民众能够接触到非手术、具实证基础的老花眼治疗新选择。
-
-兆科眼科董事会主席、执行董事兼行政总裁李小羿表示，兆科眼科 2026 年 9 月将 BCSA25 在台湾及东南亚的权利转移至其泰国子公司 Optima，双方合作由 Optima 承接，BCSA25 是兆科的重要产品，这次很高兴将合作延伸至马来西亚。
-
-东生华旗下心血管等产品已陆续进入东南亚市场，这次 BCSA25 进军马来西亚，将进一步扩大到当地的产品线，未来东生华将持续拓展专科治疗领域、深化产品组合，并以稳健治理与可靠的开发策略，推动更多创新医疗产品在台湾及亚洲市场落地。]]></description>
-  </item>
-  <item>
-    <title>NAND 景气复苏却未受惠！SK 海力士市占、获利与产能布局全面落后</title>
-    <link>https://finance.technews.tw/2026/12/04/fails-to-benefit-despite-nand-market-recovery/</link>
-    <guid>https://finance.technews.tw/2026/12/04/fails-to-benefit-despite-nand-market-recovery/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:45:57 +0000</pubDate>
-    <description><![CDATA[尽管 2026 年 NAND Flash 价格大幅攀升，韩国记忆体大厂 SK 海力士却未能充分受惠于这波景气复苏。根据统计，从包括平均销售单价 （ASP）、获利能力到设备投资及先进制程转换等各方面，SK海力士均落后主要竞争对手，甚至必须面临中国长江存储（YMTC）追赶的压力。
-
-根据韩国朝鲜日报的报导指出，包含子公司Solidigm在内，SK海力士2026年上半年末NAND平均销售价格为每GB 来到0.2466美元，较业界平均0.2705美元低8.8%。相较2025年第四季曾领先业界平均8.9%，短短两季便由领先转为落后。而且，第三季差距仍未改善。SK海力士公布的ASP季增幅约为20%中段，换算每GB约0.31美元，仍低于市场预估的业界平均0.3419美元，差距约10%。
-
-自2025年第四季以来，业界ASP累计上涨3.2倍，SK海力士仅上涨2.7倍，NAND营收市占率也由21.4%降至17.9%。主要原因在于Solidigm价格竞争力不足，其ASP仅0.2044美元，较SK海力士本体的0.2722美元低25%。此外，Solidigm企业级SSD价格涨幅仅91%，远低于三星电子的236%及美光的252%。
-
-另外，价格落后也反映在获利表现，SK海力士第二季NAND营业利益率推估为70.5%，低于业界平均72.4%，失去第一季的领先地位。
-
-产能布局方面，SK海力士NAND晶圆投入量由2024年第一季的52.5万片，降至2026年第一季的45万片，减幅约14%，且预计维持至2027年第四季。反观长江存储同期晶圆投入量将由34.5万片增加至66.6万片，扩张速度明显较快。
-
-2026 年SK海力士集团NAND设备投资金额约42亿美元，年增16%，低于业界平均31%的增幅，也不及中国业者合计55亿美元的投资规模。依照目前趋势，长江存储 NAND产量预计将于2027年第四季超越SK海力士集团。
-
-技术升级方面，SK海力士集团230层以上NAND产品占比仅27.3%，远低于业界平均50.5%，也落后三星电子的62%及美光的87%。后续复苏关键在于清州M15厂的321层制程转换。不过，由于新增产量约九成仰赖M15厂承担，产能集中度偏高，一旦设备导入或良率提升不如预期，将影响整体竞争力。
-
-整体来说，SK海力士目前面临的问题，已不只是NAND价格涨幅落后，而是产品组合、企业级SSD竞争力、设备投资及先进制程升级等多重结构性挑战。
-
-市场观察，就短期而言，NAND价格上涨仍可支撑产业获利，但SK海力士能否缩小ASP差距，关键在于Solidigm产品组合改善及企业级SSD市占提升。中长期则须观察321层制程量产进度、M15厂良率，以及长江存储扩产带来的供给压力。]]></description>
-  </item>
-  <item>
-    <title>无人机与极音速飞弹推动舰载雷达加速升级，Sea Fire 每秒处理 4 TB 资料</title>
-    <link>https://technews.tw/2026/12/04/drones-and-hypersonic-weapons-pushed-the-upgrading-pace-of-naval-radars/</link>
-    <guid>https://technews.tw/2026/12/04/drones-and-hypersonic-weapons-pushed-the-upgrading-pace-of-naval-radars/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:41:43 +0000</pubDate>
-    <description><![CDATA[从回波微弱的小型无人机，到能在飞行中变向的极音速飞弹，海军需要在同一片空域追踪的目标愈来愈多样，法国泰利斯（Thales）雷达策略副总裁马索（Éric Marceau）近日接受《Defense News》采访时表示，这两类威胁正推动舰载雷达采用固定阵列，并提高即时讯号处理能力。
-
-泰雷兹最早于 2014 年欧洲海事防务展（Euronaval）中公布 Sea Fire 开发计划，这套安装在法国新一代 FDI 通用巡防舰上的 S 波段全数位主动电子扫描阵列（AESA）雷达，以四面固定天线涵盖舰艇四周 360 度方位。
-
-法国海军参谋长克吕泽尔（Christophe Cluzel）10 月在国会听证会上指出，FDI 的雷达侦测表现与前一代的防空专职巡防舰相当。
-
-旧型旋转式雷达的天线转得愈快，愈能及时更新周遭空情，每次扫过单一目标的时间也愈短，而 Sea Fire 可用多道波束同时搜索不同空域及追踪已发现的目标，降低飞弹突然变向后失去航迹的风险。
-
-波束增加也带来更多资料，马索指出，Sea Fire 每秒接收并即时处理约 4 TB 雷达资料，为了从鸟群与海浪造成的杂波中辨识小型无人机，泰利斯改善了接收系统的动态范围及讯号纯度，也利用人工智慧演算法辅助辨识。
-
-泰利斯下一步希望在每面阵列负责的约 90 度区域内，以数百道波束连续监看整片空域，该公司约每三至四年更新一代数位硬体，马索估计还需一至两个开发周期才能达成。
-
-四面固定阵列的设备成本高於单具旋转式雷达，但也让舰艇设计人员更有弹性配置天线，将桅顶留给通讯与电子战设备，法国海军集团（Naval Group）11 月公开的 8,000 吨级 SCX 26 概念舰，就采用将固定阵列分置于两座桅杆的设计。
-
-至于长程预警，法国与义大利的地平线级（Horizon class）防空巡防舰将在中期升级时换装旋转式 SMART-L MM/N，马索表示，SMART-L 在一般监视模式下的侦测距离超过 600 公里，特定模式可超过 1,000 公里。他预估固定阵列雷达有望在 2030 年代末具备相近的远程预警能力。
-
-观察 FDI 与地平线级的雷达构型选择，固定式多功能雷达与旋转式长程预警雷达短期内仍会并存，军舰服役往往长达数十年，雷达选型还得考虑未来的升级空间，若能沿用既有天线，透过更新处理器与辨识软体加快航迹更新并提升小型目标辨识能力，各国海军就有机会降低日后因应新威胁的改装成本。
-
-（首图来源：Oleg Yunakov,CC BY-SA 4.0, via Wikimedia Commons）]]></description>
-  </item>
-  <item>
-    <title>瑞耘11月营收月增8.3%</title>
-    <link>https://finance.technews.tw/2026/12/04/ct-6532-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/ct-6532-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:40:07 +0000</pubDate>
-    <description><![CDATA[瑞耘（6532）公布 11 月合并营收 8,559.50 万元，较上（10）月成长 8.3%，与去年同期相比为年增 35.1%；累计其今年前 11 月营收为 7.72 亿元，较去年同期增加 26.1%。]]></description>
-  </item>
-  <item>
-    <title>台表科11月营收月增0.6%</title>
-    <link>https://finance.technews.tw/2026/12/04/tsmt-6278-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/tsmt-6278-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:40:07 +0000</pubDate>
-    <description><![CDATA[台表科（6278）公布 11 月合并营收 49.83 亿元，较上（10）月成长 0.6%，与去年同期相比为年增 24.6%；累计其今年前 11 月营收为 501.83 亿元，较去年同期增加 9.7%。]]></description>
-  </item>
-  <item>
-    <title>台燿11月营收月减1.0%</title>
-    <link>https://finance.technews.tw/2026/12/04/tuc-6274-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/tuc-6274-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:40:04 +0000</pubDate>
-    <description><![CDATA[台燿（6274）公布 11 月合并营收 64.11 亿元，较上（10）月成长 -1.0%，与去年同期相比为年增 111.9%；累计其今年前 11 月营收为 551.93 亿元，较去年同期增加 103.7%。]]></description>
-  </item>
-  <item>
-    <title>马斯克松口 Optimus 最快 2027 年见，挪出 Model S / X 产能拚年产百万台</title>
-    <link>https://finance.technews.tw/2026/12/04/tesla-optimus-mass-production-2027/</link>
-    <guid>https://finance.technews.tw/2026/12/04/tesla-optimus-mass-production-2027/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:30:46 +0000</pubDate>
-    <description><![CDATA[特斯拉执行长马斯克（Elon Musk）在最新股东会上，透露旗下人型机器人 Optimus 的开发时程，表示外界最快「大约一年后」就有机会接触到这款产品，并预期在明年（2027 年）第四季进入可大规模量产的阶段。
-
-马斯克在会中提到，身边不少朋友都在询问何时能拥有一台 Optimus，他的回答都是「大约一年」。他进一步补充，特斯拉的目标是在明年第四季打造出一款「非常实用」、且能以规模化方式制造的机器人，显示公司正加速将这项长期布局推向大众市场。
-
-在产能规画方面，特斯拉已开始调整加州费利蒙（Fremont）工厂的产线，将原本生产 Model S 与 Model X 的产能转向 Optimus。马斯克重申，这条产线的最终目标是达到「年产 100 万台」，并预期 Optimus 未来将成为公司最核心的营收来源。不过，特斯拉目前尚未公布 Optimus 的正式售价，也还没有对外开放订购页面。
-
-至于供应链与制造瓶颈，马斯克指出，特斯拉专为 Optimus 保留的下一代 AI5 晶片，预计将在明年第二季进入量产；同时，公司也正积极改良齿轮等关键零组件的制造工法，并透过收购相关设备商来提升量产效率。整体而言，特斯拉虽然尚未给出确切的开卖日期，但已明确将 Optimus 的外部交付与大规模生产时程，推进至 2027 年前后。]]></description>
-  </item>
-  <item>
-    <title>尼得科超众11月营收月增4.7%</title>
-    <link>https://finance.technews.tw/2026/12/04/cci-6230-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/cci-6230-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:30:09 +0000</pubDate>
-    <description><![CDATA[尼得科超众（6230）公布 11 月合并营收 7.36 亿元，较上（10）月成长 4.7%，与去年同期相比为年增 -4.4%；累计其今年前 11 月营收为 84.51 亿元，较去年同期增加 3.5%。]]></description>
-  </item>
-  <item>
-    <title>新普11月营收月增1.3%</title>
-    <link>https://finance.technews.tw/2026/12/04/smp-6121-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/04/smp-6121-202611-financial-report/</guid>
-    <pubDate>Fri, 04 Dec 2026 08:30:06 +0000</pubDate>
-    <description><![CDATA[新普（6121）公布 11 月合并营收 56.81 亿元，较上（10）月成长 1.3%，与去年同期相比为年增 -29.0%；累计其今年前 11 月营收为 705.79 亿元，较去年同期增加 -5.0%。]]></description>
   </item>
 </channel>
 </rss>
