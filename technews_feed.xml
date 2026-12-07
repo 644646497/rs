@@ -4,313 +4,119 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Mon, 07 Dec 2026 01:31:58 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 07 Dec 2026 14:20:48 GMT</lastBuildDate>
   <item>
-    <title>野村：中国半导体国产化加速！2027 年 AI 晶片、HBM 与晶圆设备迎关键转折</title>
-    <link>https://technews.tw/2026/12/07/chinas-semiconductor-localization-accelerates/</link>
-    <guid>https://technews.tw/2026/12/07/chinas-semiconductor-localization-accelerates/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:30:32 +0000</pubDate>
-    <description><![CDATA[随著美国于 11 月 19 日生效的新出口限制进一步收紧中国企业取得海外算力及先进 AI 晶片海外代工的管道，中国半导体供应链正加速朝自主化发展。外资野村证券（Nomura）分析指出，2027 年将是中国 AI 晶片与晶圆制造设备产业的重要转折年，国产晶圆产能及高频宽记忆体（HBM）的供应能力，将成为决定产业发展速度的两大关键因素。
+    <title>寻找第二个地球的眼睛，NASA 揭露宜居世界天文台高解析成像仪设计概念</title>
+    <link>https://technews.tw/2026/12/07/nasa-habitable-worlds-observatory/</link>
+    <guid>https://technews.tw/2026/12/07/nasa-habitable-worlds-observatory/</guid>
+    <pubDate>Mon, 07 Dec 2026 13:26:39 +0000</pubDate>
+    <description><![CDATA[NASA 规划中的下一代旗舰天文物理任务「宜居世界天文台」（Habitable Worlds Observatory，HWO），主要目标是搜寻邻近恒星周围类地行星的生命迹象，并拓展从早期星系到太阳系冰质卫星等多领域的天文研究。为执行这些任务，望远镜将搭载多种科学仪器，其中「高解析成像仪」（High Resolution Imager, HRI）不仅是主要成像设备，也肩负精密导星、波前感测及瞳孔成像等功能。研究团队近期提出 HRI 的设计概念，说明如何整合多项观测需求。
 
-受新出口限制冲击最大的族群为中国网路企业。2025年，该族群约占中国智慧算力需求的60%，并占伺服器采购量的69%。根据2023至2026年海外支出推估，野村证券估计，每年约有200亿美元的晶片采购及代工支出可能转向中国国内供应商。
+HRI的设计视场约为3角分×2角分，代表仪器一次可涵盖的天区范围。光线先经两面反射镜准直，再由二向色镜分成两条光路，使紫外至可见光与近红外波段能同步观测。设计团队借由减少二向色镜前的反射面数量，提高光线通过效率与系统稳定性，同时降低波前误差。除了拍摄影像，HRI也规划提供光栅光谱及次微角秒等级的天体测量能力，可用于精密测量天体位置变化。
 
-从个别晶片厂来看，已将主要产品转移至中芯国际（SMIC）或华虹宏力（HLMC）生产的业者，直接受到的冲击相对较小。华为升腾（Ascend）、壁仞科技（Biren）、寒武纪（Cambricon）及摩尔线程（Moore Threads）对海外代工依赖程度较低。
+除了科学观测，HRI也将协助维持望远镜的指向与光学系统性能。仪器可追踪背景中的导星，并以每秒约10次的频率更新位置资讯，供姿态控制系统修正指向；也能透过轻微离焦影像监测主镜各镜面区段是否偏离预定位置。
 
-相较之下，燧原科技（Enflame）、沐曦（MetaX）及昆仑芯（Kunlunxin）对海外代工的依赖度较高，2027年出货计划可能面临重新争取国内晶圆产能，甚至重新设计晶片的压力。后续海外制造许可进展及国内产能分配，将是观察中国AI晶片供应链的重要指标。
+HRI的工程挑战之一是热控制。HWO主镜预计在接近室温的环境下运作，但仪器本身的热辐射可能干扰近红外侦测，因此设计团队规划分区温控，并以辐射冷却将近红外侦测器降至约75 K，避免使用可能引发机械振动的主动式低温冷却系统。这些设计仍属仪器概念阶段，后续须进一步验证技术可行性。研究团队希望借由整合成像、导星与精密量测功能，让HRI成为HWO探索系外行星及其他天文现象的重要核心设备。
 
-目前中国具备规模化生产先进AI加速器能力的晶圆厂，主要为中芯国际（SMIC）与华虹宏力（HLMC），其大型晶片制程良率分别约为25%至30%及20%至25%。
-
-若以25%良率估算，中国国内晶圆产能与AI加速器出货需求之间的缺口，2026年约达53%，预计2028年可缩小至16%。不过，实际供需仍将受到晶片尺寸、单颗产品的Chiplet数量及良率改善速度影响。
-
-值得注意的是，野村证券认为，HBM才是中国AI晶片短期内更难突破的供应瓶颈。长鑫存储（CXMT）位于上海的HBM封装与测试厂预计于2026年底就绪，国产HBM产量可望自2027年起逐步提升。
-
-目前CXMT的8层堆叠HBM3良率约25%，经最终测试后的可交付比例接近20%。因此，2027年除了扩充产能，更重要的是改善良率及提升有效出货量，才能真正支撑国产AI加速器的量产需求。
-
-随著长鑫存储、长江存储及先进逻辑晶圆厂持续扩产，野村证券预测，2027年中国晶圆厂设备市场规模将年增32%，达731亿美元。
-
-在设备供应链方面，两大记忆体厂已成为中微公司（AMEC）及拓荆科技（Piotech）最重要的两大客户之一，同时也是北方华创（NAURA）与ACM Research前五大客户。中国国产设备在2025年约占设备销售额的26%至27%，而新建产线通常设定将国产设备采购比重提高至40%至60%，显示国产替代仍有相当大的成长空间。
-
-不过，微影设备（Lithography）仍是中国半导体设备自主化最难突破的环节，目前国产设备占比仅约1%至2%。在先进制程持续发展的情况下，微影技术能否突破，将直接影响中国晶圆厂的扩产速度及先进晶片制造能力。
-
-整体来说，也村整卷认为中国半导体产业正从政策驱动的国产替代，逐步进入实际产能与技术竞争阶段。2027年值得关注的三大方向，包括AI晶片代工转单、国产HBM量产，以及晶圆制造设备国产化。
-
-其中，晶圆设备市场扩张将直接带动中国本土设备商订单成长；但AI晶片能否真正扩大出货，仍取决于晶圆良率、HBM供应及先进制程设备突破。换言之，中国半导体国产化的下一阶段，竞争焦点将不再只是有没有设备与产能，而是能否稳定量产、提高良率，并建立完整的AI晶片自主供应链。]]></description>
+（本文由台北天文馆授权转载；首图为宜居世界天文台设计概念图，来源：NASA）]]></description>
   </item>
   <item>
-    <title>通宝半导体年底前申请创新板上市！深化 PQC 资安与 ASIC 双轨布局</title>
-    <link>https://finance.technews.tw/2026/12/07/pqc-asic/</link>
-    <guid>https://finance.technews.tw/2026/12/07/pqc-asic/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:26:32 +0000</pubDate>
-    <description><![CDATA[通宝半导体（QBit Semiconductor）近日召开董事会，正式决议通过拟向台湾证交所申请股票创新板上市案，预计年底前送件，后续上市时程将依主管机关审查进度推进，受惠营运动能与上市规划激励，通宝半导体今年前 10 月营收达 5.87 亿元，年增 164.09％，获得资本市场高度关注。
-
-随著全球加速迈向后量子时代，美国政府积极推动后量子密码学（PQC）迁移计划，亚马逊、Google、微软、苹果、Anthropic、OpenAI、Cloudflare 与甲骨文联合表态支持升级方向，而通宝的 PQC 相关演算法已率先通过美国国家标准暨技术研究院（NIST）密码演算法验证（CAVP）。
-
-通宝半导体董事长沈轼荣表示，通宝长期深耕影像处理 SoC 与精密动件控制技术，近年布局的后量子密码学（PQC）资安晶片，目前已获得多家知名品牌客户导入评估，并持续投入边缘 AI 的创新研发。
-
-沈轼荣指出，子公司 SinChip 在先进制程 ASIC 设计服务方面，同样具备很大的成长空间，随著通宝迈向上市，将让投资人看见通宝的创新技术与成长潜力，并能深化与国际客户及策略伙伴的合作，加快全球布局脚步。
-
-当前云端服务供应商与各类终端设备大厂加速推进自研晶片，客制化晶片（ASIC）市场需求蓬勃发展；与此同时，各国政府推动 PQC 迁移政策，呼吁公私部门加速防护升级，并同步推升终端硬体对高规格资安防护的急迫需求。
-
-通宝半导体透过并购新加坡子公司 SinChip，具备涵盖 3 奈米至 7 奈米等先进制程的成熟开发经验，已完整建构从 IC 逻辑验证、实体设计、PQC 资安模组整合至量产交付的完整技术服务链，有效协助多功能事务机（MFP）、医疗影像、POS、KIOSK、无人载具与机器人等跨领域客户大幅缩短产品开发周期，并降低制造成本。]]></description>
+    <title>至上11月营收368.60 亿元</title>
+    <link>https://finance.technews.tw/2026/12/07/supreme-8112-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/supreme-8112-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 12:00:04 +0000</pubDate>
+    <description><![CDATA[至上（8112）今（7）日公布 11 月营收，达 368.60 亿元，较 10 月成长 -31.4%，较去年同 [&#8230;]]]></description>
   </item>
   <item>
-    <title>铠侠祭出最高 2.2 兆日圆库藏股回购，同步启动赴美上市计划</title>
-    <link>https://technews.tw/2026/12/07/kioxia-shares-surge-and-buyback/</link>
-    <guid>https://technews.tw/2026/12/07/kioxia-shares-surge-and-buyback/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:22:21 +0000</pubDate>
-    <description><![CDATA[日本记忆体晶片制造商铠侠（Kioxia）宣布，计划买回最高达2.2兆日圆的库藏股，以抵销未来发行美国存托股票（ADS）可能造成的股权稀释，消息公布后，铠侠7日股价一度大涨超过7%。
-
-根据铠侠提交的文件，公司将于12月21日至明年3月31日期间，买回最多4亿股；公司也表示，已机密提交F-1表格的初步注册声明，计划在美国证券交易所挂牌发行美国存托股票。
-
-据彭博先前报导，知情人士透露，铠侠曾考虑透过发行美国存托凭证（ADR）赴美上市，募资至少100亿美元。
-
-近期亚洲企业赴美上市的趋势逐渐升温，如韩国记忆体晶片制造商SK海力士今年7月便成功完成外国企业在美国交易所规模最大的上市案。
-
-SMBC日兴证券（SMBC Nikko Securities）分析师Takeru Hanaya认为，铠侠库藏股买回计划，基本上与其预定的上市及ADS发行计划直接相关。大规模库藏股买回将在短期内对股价带来正面影响。
-
-铠侠自今年6月创下历史新高后，股价已下跌逾70%，主因投资人开始质疑人工智慧（AI）支出的投资报酬，拖累相关投资题材的市场气氛。不过铠侠今年股价仍上涨逾180%，依旧是日经225指数成分股中表现最好的个股之一。]]></description>
+    <title>升阳半导体11月营收月减1.1%</title>
+    <link>https://finance.technews.tw/2026/12/07/psi-8028-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/psi-8028-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:50:03 +0000</pubDate>
+    <description><![CDATA[升阳半导体（8028）公布 11 月合并营收 5.44 亿元，较上（10）月成长 -1.1%，与去年同期相比为年增 32.4%；累计其今年前 11 月营收为 53.56 亿元，较去年同期增加 30.4%。]]></description>
   </item>
   <item>
-    <title>辉达先进晶片流入中国疑云，美议员质疑商务部监管</title>
-    <link>https://technews.tw/2026/12/07/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal/</link>
-    <guid>https://technews.tw/2026/12/07/us-lawmakers-question-lutnicks-oversight-amid-nvidia-scandal/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:20:13 +0000</pubDate>
-    <description><![CDATA[美国共和、民主两党联邦参议员 6 日表示，国会需要更仔细检视半导体巨擘辉达（Nvidia）与中国相关的业务，以及商务部长卢特尼克（Howard Lutnick）对出口的监管作为。
-
-路透社报导，共和党籍参议员甘迺迪（John Kennedy）在美国有线电视新闻网（CNN）政论节目「美国国情」（State of the Union）中说：「商务部为何允许这些晶片流入中国？卢特尼克先生必须给个交代。」
-
-自从辉达执行长黄仁勋与新加坡云端公司Megaspeed前高层黄乐（Alice Huang）发生婚外情的消息曝光后，由于美国官员怀疑这名女子与中国情报机构有关联，国会议员便一直质疑，辉达是否不顾美国法规禁令，让旗下最先进晶片流入中国。
-
-6日接受新闻节目访问的国会议员表示，卢特尼克将于12月17日出席联邦参议院银行委员会（Senate Banking Committee）听证会，届时将面临严厉质询。
-
-甘迺迪指出，如果卢特尼克未能针对中国如何取得辉达晶片一事给出令议员满意的答复，国会可能会将商务部的出口管制监管权转交给财政部或国务院。甘迺迪说：「如果他无法做出充分解释，国会可能必须剥夺卢特尼克先生对出口管制的职权」，并将这项权力交给财政部长贝森特（Scott Bessent）或国务卿卢比欧（Marco Rubio）。
-
-民主党籍参议员范霍伦（Chris Van Hollen）在美国国家广播公司（NBC）节目「会晤新闻界」（Meet the Press）表示，商务部上个月将Megaspeed列入贸易黑名单之前，忽略了这家公司涉嫌转移美国技术的警讯。
-
-同时身兼参院拨款委员会（Senate Appropriations Committee）与银行委员会成员的范霍伦说，针对商务部处理出口管制的方式，他已准备好支持冻结对商务部的拨款。
-
-（首图来源：U.S. Department of Commerce）]]></description>
+    <title>矽创11月营收月增19.7%</title>
+    <link>https://finance.technews.tw/2026/12/07/sitronix-8016-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/sitronix-8016-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:50:02 +0000</pubDate>
+    <description><![CDATA[矽创（8016）公布 11 月合并营收 22.50 亿元，较上（10）月成长 19.7%，与去年同期相比为年增 25.0%；累计其今年前 11 月营收为 216.33 亿元，较去年同期增加 26.4%。]]></description>
   </item>
   <item>
-    <title>挑战辉达主导地位，AI 新创 Majestic Labs 斩获逾 6 亿美元伺服器订单</title>
-    <link>https://finance.technews.tw/2026/12/07/majestic-labs-ai-server-orders-nvidia-rival/</link>
-    <guid>https://finance.technews.tw/2026/12/07/majestic-labs-ai-server-orders-nvidia-rival/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:15:44 +0000</pubDate>
-    <description><![CDATA[具矽谷与以色列背景的 AI 新创公司 Majestic Labs 于 3 日宣布，旗下主打记忆体导向设计的 Prometheus AI 伺服器，已累积超过 6 亿美元的客户订单，显示市场对新一代 AI 基础设施的需求持续升温。这家成立仅三年的新创公司，正试图以完整系统搭配自研晶片与软体的整合方案，正面挑战辉达（Nvidia）在 AI 运算领域的主导地位。
-
-Majestic Labs 共同创办人兼执行长欧费尔·沙查姆（Ofer Shacham）表示，订单来自多家 AI 实验室、云端运算供应商、金融机构及其他大型企业用户。虽然公司目前尚未公开具体客户名单，但强调这些需求主要来自正在规划下一代部署的 AI 基础设施营运商，目标是以更具成本效益的方式，支撑规模日益庞大的模型与工作负载。
-
-根据公司说法，Prometheus 的设计核心在于大幅提升记忆体容量与存取效率，特别是为了因应 AI 代理人（AI agent）带动的新一波运算需求。不同于辉达 GPU 采用的高频宽记忆体（HBM），Prometheus 改采供货相对充裕的低功耗双倍资料速率记忆体（LPDDR）；Majestic 公布的效能分析显示，该系统在特定工作负载下，单位成本能支援更多 AI 代理人，被视为相较现有主流方案更具经济性的替代选项。
-
-Majestic Labs 表示，Prometheus 目前仍按计划推进，预计将于 2027 年下半年开始向首批客户交付。不过公司也坦言，相关订单的营收必须等到实际出货、并验证产品效能符合承诺后，才能正式认列。]]></description>
+    <title>是方11月营收月增5.2%</title>
+    <link>https://finance.technews.tw/2026/12/07/chief-6561-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/chief-6561-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:40:06 +0000</pubDate>
+    <description><![CDATA[是方（6561）公布 11 月合并营收 3.84 亿元，较上（10）月成长 5.2%，与去年同期相比为年增 2 [&#8230;]]]></description>
   </item>
   <item>
-    <title>晶片业者寻求降低对辉达依赖，SK 海力士、台积电面临营收集中风险</title>
-    <link>https://technews.tw/2026/12/07/chipmakers-seek-to-reduce-dependence-on-nvidia/</link>
-    <guid>https://technews.tw/2026/12/07/chipmakers-seek-to-reduce-dependence-on-nvidia/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:10:11 +0000</pubDate>
-    <description><![CDATA[辉达丑闻引发的后续风波，包括企业治理问题，以及美国针对涉嫌向中国销售晶片展开调查，凸显晶片供应商 SK 海力士与台积电过度依赖单一客户、营收高度集中所面临的风险。
-
-英国《金融时报》（Financial Times）报导，辉达（Nvidia）是SK海力士（SK Hynix）与台积电的最大客户，占两家公司各自营收的近五分之一。这两家企业借由制造辉达处理器所需的晶片，在人工智慧（AI）热潮中受惠匪浅。
-
-但辉达执行长黄仁勋上个月因婚外情传闻而短暂离职，其中一名传出与他有染的女性遭控走私晶片至中国，使SK海力士与台积电对辉达的依赖程度，以及分散客户的重要性受到关注。
-
-尽管黄仁勋在11天后复职，辉达仍面临诸多挑战，包括美国针对涉嫌向中国销售晶片展开的调查。黄仁勋短暂缺席的这段期间，也引发外界对该公司治理以及未来接班人选的质疑。
-
-SK海力士特别容易受到辉达盛衰起伏的影响。它是这家美国企业高频宽记忆体（HBM）晶片的最大供应商，这类晶片正是训练与运行AI模型处理器的关键零组件。
-
-根据申报文件与市场预估数据，辉达第3季占SK海力士营收约15%，低于前一季的27%。
-
-里昂证券（CLSA）北亚半导体研究主管拉纳（Sanjeev Rana）表示，若仅就高频宽记忆体晶片而言，辉达所占的比重可能高达70%。
-
-这使辉达在定价方面占有优势，因为辉达不仅能制定产品规格要求，也能转向三星电子（Samsung Electronics）及美光科技（Micron Technology）等其他供应商采购。
-
-辉达已开始跨足过去一向由记忆体晶片制造商负责的领域，包括自行开发客制化高频宽记忆体，这可能进一步提升辉达对晶片制造的掌控力。]]></description>
+    <title>GIS-KY11月营收月增34.6%</title>
+    <link>https://finance.technews.tw/2026/12/07/gis-6456-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/gis-6456-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:40:04 +0000</pubDate>
+    <description><![CDATA[GIS-KY（6456）公布 11 月合并营收 179.15 亿元，较上（10）月成长 34.6%，与去年同期相比为年增 232.0%；累计其今年前 11 月营收为 722.58 亿元，较去年同期增加 19.0%。]]></description>
   </item>
   <item>
-    <title>防 AI 找出加密漏洞，传美国安局拟限制 AI 业者密码学研究</title>
-    <link>https://infosecu.technews.tw/2026/12/07/the-nsas-secret-scramble-to-slow-down-ai/</link>
-    <guid>https://infosecu.technews.tw/2026/12/07/the-nsas-secret-scramble-to-slow-down-ai/</guid>
-    <pubDate>Mon, 07 Dec 2026 01:00:35 +0000</pubDate>
-    <description><![CDATA[鉴于外界日益担忧 AI 有能力找出支撑数位经济的加密演算法漏洞，知情人士指出，美国国家安全局（NSA）正研议对 AI 业者运用 AI 进行密码学研究祭出全面限制。
-
-路透社报导，匿名消息人士指出，可能采取的规范包括要求人工智慧（AI）产业界人员在从事敏感的密码学工作时，须取得美国政府核发的安全许可，同时也包含限制商用AI使用者找出加密演算法漏洞的相关措施。
-
-消息人士表示，做为这项计划的一环，美国国安局正考虑制定一项规定，要求在AI辅助破解密码的研究中，一旦有任何重大发现，必须先由该情报机构优先审阅。
-
-消息人士指出，Alphabet旗下的Google、OpenAI与Anthropic已应美国国安局要求，皆已暂停运用AI进行密码学研究。
-
-根据消息人士，Google的密码学研究11月几乎完全停摆。其中一名消息人士指出，Anthropic自10月以来，相关研究工作也一直处于暂停状态。
-
-消息人士指出，美国国安局已将拟议规范告知AI业者。路透社无法确认，美国政府是否打算将这些提案订为正式规定；若是，将如何实施，以及最终由哪个政府机关负责监督执行。路透社也无法确认，美国国安局计划将这些规范适用于多大范围。
-
-科技新闻媒体The Information 11月30日报导，OpenAI最近也暂缓可能在密码学领域取得重大突破的研究。《纽约时报》（The New York Times）12月3日则报导，OpenAI与Anthropic暂停相关研究，是应美国国安局的要求。Google暂停相关研究，以及美国国安局计划针对密码学研究祭出更严格限制的消息，之前并未曝光。
-
-美国国安局、OpenAI、Anthropic及Google均未立即回应置评请求。]]></description>
+    <title>广锭11月营收1,637.30 万元</title>
+    <link>https://finance.technews.tw/2026/12/07/ibg-6441-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/ibg-6441-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:30:05 +0000</pubDate>
+    <description><![CDATA[广锭（6441）今（7）日公布 11 月营收，达 1,637.30 万元，较 10 月成长 -45.9%，较去 [&#8230;]]]></description>
   </item>
   <item>
-    <title>美股延长交易 12/7 上路，台湾投资人如何参与一次看</title>
-    <link>https://finance.technews.tw/2026/12/07/us-stock-extended-trading-taiwanese-investors-guide/</link>
-    <guid>https://finance.technews.tw/2026/12/07/us-stock-extended-trading-taiwanese-investors-guide/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:50:36 +0000</pubDate>
-    <description><![CDATA[美股交易时间将迎来近百年最大变革，包括那斯达克（NASDAQ），以及纽约证交所旗下全电子证券交易所 NYSE Arca 将延长交易时间，进入每日 23 小时、每周交易 5 天的近全天候交易模式，新制将于美东时间 12 月 6 日晚间 9 时（台北时间 12 月 7 日上午 10 时）正式上路。
-
-美股延长交易时间到底如何运作，对台湾投资人又会带来哪些影响，中央社特别为读者整理重点如下。
-
-现行美股常规交易时段为美东时间9时30分至16时；盘前交易时段4时至9时30分；盘后交易时段为16时至20时，其余时段未交易。
-
-美股即将推出的「夜盘交易」时段，从21时至4时，串连原本的盘前、盘中及盘后交易，达到共23小时的交易时间，只留下20时至21时的1个小时为交易时段划分与每日系统维护暂停。
-
-此次美股新增夜盘交易（Night Trading Session）时段，以冬令时间为例，为台北时间10时至17时，刚好是台湾的白天时间，台湾投资人想要参与美股，不用再熬夜下单。
-
-近年因AI、半导体及数位科技产业快速发展，带动台湾投资人对于美股市场的关注及参与度提升。多数美国上市公司财报、法人说明会及重要经济数据，经常于一般交易时段以外公布；未来随著美股全时段交易推出，投资人可随时进出买卖，即时因应市场的最新变化。
-
-不过有法人提醒，接下来随著美股交易更方便，且交易时间与台股开盘时间重叠，要留意台股与美股会不会产生资金排挤效应。
-
-美国金融业监管局（FINRA）表示，延长交易时段的委托量及成交量远低于常规交易时段，交易对手较少，委托成交机会较低。当愿意持续提供双向报价的参与者减少，最佳买价与最佳卖价之间的差距便可能扩大；同样1张委托，在夜盘承受的交易成本可能高于常规交易时段。
-
-国内券商也特别提醒，盘前及盘后交易时段可能因市场参与者较少，出现流动性较低、买卖价差较大及价格波动较明显等情况，委托单也可能无法立即或全数成交。依现行规范，美股盘前盘后时段仅接受当日限价委托，投资人应于交易前充分了解相关规则及风险，并审慎评估自身财务状况与风险承受能力。
-
-台湾民众想要投资美股，主要有2个管道，一是直接透过海外券商，由于这些海外券商是直接串接交易所，可支援那斯达克与NYSE Arca的全时段报价与下单功能。
-
-第2种方法是透过台湾证券商的美股复委托交易。根据金管会统计，全台26家复委托券商中，已有18家规划提供美股夜盘服务，其中4家同步上路、14家陆续跟进。
-
-据了解，随美股延长交易时间7日上路，4家同步上线夜盘复委托服务的本土券商，包括兆丰证券、群益金鼎证券、中信证券及康和证券。
-
-另外，富邦证券预计12月14日推出美股21小时交易时段；其他如国泰证券、元大证券等已经提前展开相关评估与准备工作，包括交易系统、风险控管、后台作业及人力安排等，待系统稳定度测试与相关配套完成，预计稍后加入服务行列。
-
-台股近年交易热络，一度跻身全球市值第4大股市；考量与国际接轨，台湾证券交易所内部持续评估延长台股交易时间的可能性。证交所董事长林修铭曾公开表示，将延长交易时段列入研议方向，初步考虑方案包括延长1小时或1.5小时，收盘时间可能延至下午3时。
-
-不过台股延长交易时间，对于证券业、投资人及相关金融从业人员影响甚大。金管会主委彭金隆表示，延长交易时间兹事体大、影响广泛，在未取得社会共识前暂不实施。]]></description>
+    <title>瑞祺电通11月营收月减11.4%</title>
+    <link>https://finance.technews.tw/2026/12/07/caswell-6416-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/caswell-6416-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:30:02 +0000</pubDate>
+    <description><![CDATA[瑞祺电通（6416）公布 11 月合并营收 5.02 亿元，较上（10）月成长 -11.4%，与去年同期相比为年增 61.8%；累计其今年前 11 月营收为 51.67 亿元，较去年同期增加 39.8%。]]></description>
   </item>
   <item>
-    <title>人看是文字、AI 看是乱码，澳洲大学推出防爬虫字型 Sans AI</title>
-    <link>https://technews.tw/2026/12/07/ai-proof-font-launched-by-australian-university/</link>
-    <guid>https://technews.tw/2026/12/07/ai-proof-font-launched-by-australian-university/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:45:48 +0000</pubDate>
-    <description><![CDATA[澳洲墨尔本的皇家墨尔本理工大学（RMIT）近日推出一款名为 Sans AI 的免费字型与Chrome 扩充功能，主打让文字对人类维持正常可读，却在被 AI 爬虫撷取时变成无法辨识的乱码。这项工具由 RMIT 与广告公司 TBWA、澳洲作家协会合作开发，目标是回应生成式 AI 与搜寻服务大量抓取网路内容、却未经创作者同意的争议。
-
-RMIT 表示，Sans AI 的运作方式是将每个字元替换成一组隐藏代码，只有文件中对应的字型版本才能还原成正确字形。使用者在 Chrome 中选取文字后，可透过右键功能套用 Sans AI，让内容在网页或 PDF 中看起来依旧正常，但若被复制、撷取或由自动化工具抓取，便会出现无意义字串。官方也强调，这套扩充功能在本机运作，不会把文字上传到云端或远端伺服器，且不需帐号登入。
-
-不过，外界测试也显示这项工具仍有局限。相关报导指出，在 Google Docs 中测试时，并未找到右键套用选项；即使成功转换，结果也可能夹杂大量杂讯字元，最后才附上可读的拒绝 AI 使用声明。RMIT 也坦言，Sans AI 的设计重点是阻挡大规模被动式爬取，而不是防止有人刻意以截图等方式将内容喂给 AI。
-
-这项发明反映澳洲创意产业对 AI 取用内容的强烈反弹。报导指出，澳洲政府正考虑为 AI 产业订定例外条款，但作家、音乐人等创作者普遍反对；同时，政府又希望确保本土能接触前沿 AI 技术，让政策陷入两难。Sans AI 的推出，也被视为创作者试图在技术与版权之间，为自己的作品争取更多控制权。]]></description>
+    <title>桦汉11月营收160.91 亿元</title>
+    <link>https://finance.technews.tw/2026/12/07/ennoconn-6414-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/ennoconn-6414-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:20:08 +0000</pubDate>
+    <description><![CDATA[桦汉（6414）今（7）日公布 11 月营收，达 160.91 亿元，较 10 月成长 -0.8%，较去年同期 [&#8230;]]]></description>
   </item>
   <item>
-    <title>美股「5 天 23 小时」交易开跑  抢攻全球投资商机</title>
-    <link>https://finance.technews.tw/2026/12/07/us-stocks-5-days-23-hours-trading-global-investment/</link>
-    <guid>https://finance.technews.tw/2026/12/07/us-stocks-5-days-23-hours-trading-global-investment/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:40:03 +0000</pubDate>
-    <description><![CDATA[美股交易制度迎来重大变革，那斯达克与纽约证交所旗下电子交易所 NYSE Arca 自美东时间周日晚间 9 时起（台湾时间周一上午 10 时），正式启动每周五天、每天 23 小时的「23/5」交易机制，以满足全球投资人的交易需求。
-
-路透社等外媒报导，美股原有正常交易时段为美东时间周一至周五上午9时30分至下午4时，另有盘前交易（凌晨4时至上午9时30分）及盘后交易（下午4时至晚间8时），合计每日交易时间为16小时。
-
-新制增设晚间9时至隔日凌晨4时的夜间交易时段，使每日交易时间延长至23小时，仅于晚间8时至9时暂停交易，进行例行性系统维护。
-
-摩根士丹利分析师指出，加密货币市场全年无休，加上期货、代币化证券等金融商品朝全天候交易发展，促使美股加快交易制度改革。延长交易时间将让全球投资人更即时因应企业财报、突发消息及地缘政治事件。
-
-不过，华尔街对新制仍抱持观望态度。理由包括夜间交易流动性偏低，恐导致买卖价差扩大、股价波动加剧，也将增加券商、造市商及清算机构的人力与营运负担。
-
-在新制上路前，美股夜间交易主要透过另类交易系统（ATS）等场外交易平台进行。美国证券交易委员会（SEC）统计，目前夜间交易成交股数仅占美股日均成交股数约0.9%，但较去年同期大增359%，其中海外投资人占夜间成交股数约37%。
-
-花旗（Citi）指出，延长交易时间的需求主要来自亚洲散户，机构投资人参与意愿仍相对有限。新制能否顺利推行，将取决于交易所能否吸引更多投资人参与，并建立充足的市场流动性。
-
-（本文由MoneyDJ新闻授权转载；首图来源：shutterstock）]]></description>
+    <title>台郡11月营收18.34 亿元</title>
+    <link>https://finance.technews.tw/2026/12/07/flexium-6269-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/flexium-6269-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:20:05 +0000</pubDate>
+    <description><![CDATA[台郡（6269）今（7）日公布 11 月营收，达 18.34 亿元，较 10 月成长 -4.9%，较去年同期成 [&#8230;]]]></description>
   </item>
   <item>
-    <title>被美半导体出口管制卡死  SK 海力士放弃纽约设厂</title>
-    <link>https://technews.tw/2026/12/07/sk-hynix-drops-plans-for-45-billion-chip-factory-in-new-york/</link>
-    <guid>https://technews.tw/2026/12/07/sk-hynix-drops-plans-for-45-billion-chip-factory-in-new-york/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:35:27 +0000</pubDate>
-    <description><![CDATA[美国对中国实施半导体出口管制，意外成为韩国晶片大厂赴美投资的阻力。据外媒报导，SK 海力士（SK Hynix）旗下美国子公司 Solidigm 已放弃在纽约州兴建 NAND Flash 晶圆厂的计划，主因美国政府迟未核准 SK 海力士向中国大连厂输出美制半导体设备。
-
-路透社报导，Solidigm原计划斥资450亿美元，在纽约州马西（Marcy）兴建两座NAND Flash厂，长期投资金额上看1,000亿美元，借此降低Solidigm对中国大连唯一NAND Flash生产基地的依赖。
-
-SK海力士希望取得美国政府的出口许可，在大连厂导入美制半导体设备，提升NAND Flash产能及制程技术，进而增加营收，为赴美设厂筹措资金。然而，截至12月4日，相关许可申请仍未获准。
-
-纽约州州长侯可（Kathy Hochul）发言人对此表达深切失望，为这项投资排除障碍，错失创造数千个高薪工作机会的契机。Solidigm则表示，目前仍在全球物色NAND Flash晶圆厂的潜在设厂地点，尚无具体计划。
-
-除了出口管制卡关，NAND Flash市场景气降温也是Solidigm放弃纽约设厂计划的原因之一。
-
-研调机构TrendForce指出，受消费性电子产品需求疲弱影响，11月各类NAND Flash产品价格全面走跌，终结2025年底以来的涨势。随著中国云端服务业者大砍订单，预估2027年全球NAND Flash市场将面临供过于求的局面。
-
-（本文由MoneyDJ新闻授权转载；首图来源：shutterstock）]]></description>
+    <title>矽格11月营收月增2.9%</title>
+    <link>https://finance.technews.tw/2026/12/07/sigurd-6257-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/sigurd-6257-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:10:05 +0000</pubDate>
+    <description><![CDATA[矽格（6257）公布 11 月合并营收 21.61 亿元，较上（10）月成长 2.9%，与去年同期相比为年增 24.0%；累计其今年前 11 月营收为 216.07 亿元，较去年同期增加 21.5%。]]></description>
   </item>
   <item>
-    <title>气候变迁不是唯一凶手，研究：接触湖泊成融冰加速器，20 年增逾 3,500 座冰川湖</title>
-    <link>https://technews.tw/2026/12/07/glacier-melt-climate-change/</link>
-    <guid>https://technews.tw/2026/12/07/glacier-melt-climate-change/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:30:28 +0000</pubDate>
-    <description><![CDATA[一项发表于国际期刊《自然气候变迁》（Nature Climate Change）的最新研究显示，冰川消融的速度并不只由气候决定，冰川末端是否直接接触湖泊，也会明显影响其失冰快慢。研究指出，2000 年至 2020 年间，全球与冰川直接相连的湖泊数量增加约 35%（超过 3,500 座），而这些湖泊的扩张，正进一步加速周边冰体流失。
-
-研究团队运用人工智慧（AI）分析 2000 年与 2020 年的卫星影像，并比对全球冰川与湖泊分布后发现，「湖端冰川」在这 20 年间平均每年流失 66 公分的水当量，明显高于「陆端冰川」的 40 公分，以及「海端冰川」的 36 公分。换言之，与湖泊接触的冰川，失冰速度普遍更快。
-
-研究人员指出，湖水会从冰川底部持续侵蚀冰体，大块冰体也可能因崩解直接落入湖中，进一步加速冰川退缩。研究作者之一、奥地利格拉茨科技大学（TU Graz）学者托比亚斯·鲍尔克（Tobias Bolch）表示，根据模型分析，虽然冰川自身地形（占 46%）与气候因素（约占 43%）仍是影响冰量损失的最主要原因，但冰川湖（约占 11%）的存在会显著放大消融效应。
-
-这项发现也意味著，冰川湖的增加不仅是冰川退缩的结果，更可能反过来推动更多冰体流失。对于高度依赖山区融水维生的社区，以及面临冰川湖溃决洪水风险的下游地区，这项成果将有助于更精准地评估未来的灾害与水资源变化。
-
-（首图为位于喜马拉雅山脉中部的 Jialong Co 冰川湖，近几十年来面积显著扩张，来源：Graz University of Technology）]]></description>
+    <title>力成11月营收91.98 亿元</title>
+    <link>https://finance.technews.tw/2026/12/07/pti-6239-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/pti-6239-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:10:04 +0000</pubDate>
+    <description><![CDATA[力成（6239）今（7）日公布 11 月营收，达 91.98 亿元，较 10 月成长 5.4%，较去年同期成长 [&#8230;]]]></description>
   </item>
   <item>
-    <title>AI 旺、全球晶片设备销售额破纪录；台湾续超韩国</title>
-    <link>https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/</link>
-    <guid>https://technews.tw/2026/12/07/seaj-reports-third-quarter-2026-worldwide-semiconductor-equipment-figures/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:25:49 +0000</pubDate>
-    <description><![CDATA[AI 相关需求加持，上季（Q3）全球半导体（晶片）制造设备销售额续增、持续刷新历史新高纪录。其中，中国连 14 季成全球最大晶片设备市场，而台湾持续超越韩国、成全球第 2 大。
-
-国际半导体产业协会（SEMI）、日本半导体制造装置协会（SEAJ）上周五（4日）公布统计数据指出，AI用先进逻辑晶片及HBM/DRAM持续带动市场成长，加上中国设备投资持续维持在高水准，2026年Q3（7-9月）全球晶片设备（新品）销售额较去年同期暴增45%至488.4亿美元，连续第10季呈现增长，季度别销售额连续第2季高于400亿美元，超越2026年4-6月的405.3亿美元，连续第3季创有资料可供比较的2005年以来历史新高纪录。
-
-SEMI CEO Ajit Manocha指出，「晶片设备销售额连续3季创下历史新高，显示整体产业持续投资于AI及先进运算所需的先进制造产能。多数地区呈现成长，除了凸显当前投资周期的强劲力道外，也显示支撑技术创新的半导体产业全球事业基础正持续扩大。」
-
-就区域别销售情况来看，Q3中国市场销售额较去年同期成长16%至169.5亿美元，连续第14季成为全球最大晶片设备市场，季度别销售额连13季高于100亿美元；台湾市场销售额大增39%至114.3亿美元，连续第2季超越韩国、成全球第2大晶片设备市场，季度别销售额连2季高于100亿美元；韩国市场销售额飙增96%至99.2亿美元。
-
-Q3北美市场销售额飙增122%至46.8亿美元、日本市场销售额大增21%至22.2亿美元、欧洲市场销售额飙增153%至13.2亿美元、其他市场销售额暴增71%至23.2亿美元。
-
-和前一季（4-6月）相比，中国市场销售额季增42%、台湾季增5%、韩国季增9%、北美季增34%、日本季减9%、欧洲季增8%、其他市场季增58%。
-
-上述数据为SEAJ协同SEMI、汇整全球80家以上半导体设备商每个月提供的数据而成。
-
-（本文由MoneyDJ新闻授权转载；首图来源：shutterstock）]]></description>
+    <title>帆宣11月营收78.07 亿元</title>
+    <link>https://finance.technews.tw/2026/12/07/mic-6196-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/mic-6196-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:00:04 +0000</pubDate>
+    <description><![CDATA[帆宣（6196）今（7）日公布 11 月营收，达 78.07 亿元，较 10 月成长 6.4%，较去年同期成长 [&#8230;]]]></description>
   </item>
   <item>
-    <title>年纪愈大，大脑夜间清除废物的能力可能愈差</title>
-    <link>https://technews.tw/2026/12/07/aging-brains-may-become-less-efficient-at-clearing-waste-during-sleep/</link>
-    <guid>https://technews.tw/2026/12/07/aging-brains-may-become-less-efficient-at-clearing-waste-during-sleep/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:20:56 +0000</pubDate>
-    <description><![CDATA[睡眠不只能让身体休息，也是大脑进行日常保养的重要时间。大脑在白天活动会产生代谢废物，过去研究发现，睡眠期间大脑会出现规律的脑脊髓液流动（cerebrospinal fluid，CSF），协助带走这些废物。然而，这套机制可能随著年龄增长而逐渐退化。最近，美国麻省理工学院（MIT）的研究团队发现，年长者睡眠期间的脑脊髓液流动明显减弱，可能与深层睡眠的脑电活动及脑部血流调节能力下降有关。这项发现已刊登于老化研究期刊《Nature Aging》，也为研究老化与阿兹海默症、失智症之间的关系，提供新的线索。
-
-大脑的清除机制与脑脊髓液密切相关。这种液体包围著大脑与脊髓，不仅具有缓冲及保护作用，也参与脑内物质的运输与代谢废物清除。过去研究发现，在深层睡眠阶段，大脑会出现缓慢而有规律的脑电波动，伴随脑脊髓液产生规律的流动，协助带走累积的代谢产物。研究团队 2019 年时曾发现，深层睡眠的脑电活动与脑脊髓液的流动有所关连。这次，他们进一步探讨，这套机制是否会随著年龄增长而衰退？
-
-研究团队针对 18 至 39 岁的年轻人，以及 60 至 84 岁的年长者，利用功能性磁振造影观察脑部血流变化，并搭配脑电图记录脑部电活动，同时测量脑脊髓液的流动情形。部分受试者在检查过程中自然入睡，研究人员得以观察睡眠期间的变化。结果显示，年轻人进入深层睡眠后，大脑的脑电活动与脑脊髓液流动呈现明显的规律变化，两者具有密切关联。相较之下，年长者睡眠期间的脑脊髓液流动明显较弱，而且与脑电活动之间的连动也较不明显。
-
-研究人员进一步检查脑部神经活动与血流之间的连动。他们让受试者观看快速闪烁的棋盘格图案，刺激视觉神经，再观察脑部血流是否随之增加。结果发现，年轻人与年长者的神经活动都会因视觉刺激而增加，但年长者的脑血流反应较弱。这表示年长者的脑部神经活动与血流调节之间的连动可能变差，使睡眠期间由血流变化带动的脑脊髓液流动也受到影响。
-
-但并非所有年长者的脑脊髓液流动都减弱了。部分 60 岁以上的受试者，其脑脊髓液流动仍与健康年轻人相近。这表示大脑清除废物的能力，可能不完全取决于年龄，还受到其他生理条件或生活因素影响。研究团队希望持续追踪这些受试者，了解哪些因素有助于维持脑部健康，以及脑脊髓液流动的变化能否成为预测认知功能退化的指标。
-
-此外，研究人员也正在寻找改善脑脊髓液流动的方法。该团队先前一项研究发现，在睡眠期间播放短促的粉红噪音（pink noise），可能增加年轻受试者的脑脊髓液流动。粉红噪音是一种涵盖不同频率、但低频能量相对较高的声音，部分雨声也具有类似的频率特征。不过，目前还没有证据证明这种方法对年长者同样有效。未来若能找出维持脑脊髓液流动的关键因素，或许将有机会发展出延缓脑部老化的新方法。]]></description>
+    <title>广明11月营收月增18.5%</title>
+    <link>https://finance.technews.tw/2026/12/07/qsi-6188-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/qsi-6188-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 11:00:03 +0000</pubDate>
+    <description><![CDATA[广明（6188）公布 11 月合并营收 9.40 亿元，较上（10）月成长 18.5%，与去年同期相比为年增  [&#8230;]]]></description>
   </item>
   <item>
-    <title>美司法部称无黄仁勋罪证  辉达、台积永续合约嗨</title>
-    <link>https://technews.tw/2026/12/07/attorney-general-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-pardon/</link>
-    <guid>https://technews.tw/2026/12/07/attorney-general-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-pardon/</guid>
-    <pubDate>Mon, 07 Dec 2026 00:15:13 +0000</pubDate>
-    <description><![CDATA[美国司法部长布兰奇（Todd Blanche）透露，截至目前为止，司法部完全没有证据显示辉达（Nvidia）或执行长黄仁勋（Jensen Huang）涉及犯罪。他也坦言，并不知道与黄仁勋有婚外情的黄乐（Alice Huang）是否为中国间谍，外界不应预设她具有间谍身分。不过，布兰奇强调，相关调查仍在进行，若发现辉达任何人涉及犯罪，无论是执行长或职位较低的员工，都将遭到起诉。
-
-布兰奇周日（12月6日）分别接受ABC News、CBS News专访，他指出，司法部正在针对多家可能违反美国出口管制法规的企业展开多项调查，而辉达一直协助司法部进行这些调查。
-
-美国总统川普（Donald Trump）日前宣称，司法部已进行相当彻底的调查，认为黄仁勋并无罪责。布兰奇表示，他非常认同川普的说法，若问司法部是否掌握黄仁勋或辉达犯罪的证据，答案是「完全没有」。
-
-布兰奇指出，黄乐曾任高层的新加坡云端运算服务商Megaspeed正接受司法部调查，辉达确实牵涉该案，但并非调查对象。迄今辉达一直是良好的企业公民，无论是提供资讯、进行通报，或建立法规遵循机制以防止其他企业违反美国法律，辉达均有做到。
-
-针对黄仁勋是否为中国情报行动的受害者，布兰奇表示无法判定。他指出，包括中国在内的许多国家政府，都会试图安排人员接近政府官员或辉达执行长这类人士，但他并不知道黄乐是否为间谍，许多相关质疑都预设黄乐是间谍，而外界不应做出这样的假设。
-
-美国中央情报局（CIA）局长雷克里夫（John Ratcliffe）5日透露，已就相关事件向国会两党高层及情报委员会领袖组成的「八人帮」（Gang of Eight）进行简报。布兰奇强调，雷克里夫并未指称黄乐是间谍，而是指出存在国家安全疑虑，司法部当然也已针对美国国安是否受到危害的可能性展开调查。
-
-布兰奇强调，目前没有犯罪证据，并不代表明天或下周不会取得新的资讯，若有新发现，司法部将重新评估。在缺乏证据的情况下，对黄仁勋或任何人预做判断，都是极为不恰当的。
-
-美国参议院情报委员会副主席、民主党参议员华纳（Mark Warner）则透露，联邦调查局（FBI）仍有涉及黄乐的调查正在进行。他批评川普迳自认定黄仁勋没有问题的做法令人难以接受，因为调查显然尚未得出这样的结论，黄仁勋与黄乐之间仍有诸多疑问有待厘清。
-
-辉达、台积电ADR的永续合约在周一亚洲盘应声走高。衍生品数据平台Coinglass即时报价显示，截至台北时间7日上午7时8分左右，辉达永续合约报139.63美元，较4日盘后收盘价（133.62美元）高出4.51%；台积电ADR永续合约报360.04美元，较4日盘后收盘价（352.08美元）上涨1.42%。]]></description>
+    <title>信昌电11月营收月减1.9%</title>
+    <link>https://finance.technews.tw/2026/12/07/p-d-c-6173-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/07/p-d-c-6173-202611-financial-report/</guid>
+    <pubDate>Mon, 07 Dec 2026 10:50:07 +0000</pubDate>
+    <description><![CDATA[信昌电（6173）公布 11 月合并营收 5.28 亿元，较上（10）月成长 -1.9%，与去年同期相比为年增 66.5%；累计其今年前 11 月营收为 50.82 亿元，较去年同期增加 36.0%。]]></description>
   </item>
 </channel>
 </rss>
