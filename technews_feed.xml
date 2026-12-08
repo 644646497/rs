@@ -4,119 +4,249 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Mon, 07 Dec 2026 14:20:48 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 08 Dec 2026 04:41:30 GMT</lastBuildDate>
   <item>
-    <title>寻找第二个地球的眼睛，NASA 揭露宜居世界天文台高解析成像仪设计概念</title>
-    <link>https://technews.tw/2026/12/07/nasa-habitable-worlds-observatory/</link>
-    <guid>https://technews.tw/2026/12/07/nasa-habitable-worlds-observatory/</guid>
-    <pubDate>Mon, 07 Dec 2026 13:26:39 +0000</pubDate>
-    <description><![CDATA[NASA 规划中的下一代旗舰天文物理任务「宜居世界天文台」（Habitable Worlds Observatory，HWO），主要目标是搜寻邻近恒星周围类地行星的生命迹象，并拓展从早期星系到太阳系冰质卫星等多领域的天文研究。为执行这些任务，望远镜将搭载多种科学仪器，其中「高解析成像仪」（High Resolution Imager, HRI）不仅是主要成像设备，也肩负精密导星、波前感测及瞳孔成像等功能。研究团队近期提出 HRI 的设计概念，说明如何整合多项观测需求。
+    <title>AI 代理协助骇客连续入侵三家企业单一登入系统，手法一次比一次精进</title>
+    <link>https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/</link>
+    <guid>https://infosecu.technews.tw/2026/12/08/now-were-starting-to-see-ai-bots-fake-sign-in-credentials-after-learning-from-past-attacks/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:40:39 +0000</pubDate>
+    <description><![CDATA[资安业者 CrowdStrike揭露，一名身分不明的攻击者 10 月初利用 AI 工具，五天内接连攻破三家企业的 Apereo CAS 单一登入（SSO）系统，窃取大量金钥与帐号密码。三次攻击一次比一次精练，显示 AI 让高难度入侵的门槛大幅降低。
 
-HRI的设计视场约为3角分×2角分，代表仪器一次可涵盖的天区范围。光线先经两面反射镜准直，再由二向色镜分成两条光路，使紫外至可见光与近红外波段能同步观测。设计团队借由减少二向色镜前的反射面数量，提高光线通过效率与系统稳定性，同时降低波前误差。除了拍摄影像，HRI也规划提供光栅光谱及次微角秒等级的天体测量能力，可用于精密测量天体位置变化。
+CrowdStrike反制对手行动（Counter Adversary Operations）团队在10月4~9日发现这些入侵，受害者分别是美国一家物流公司、一家跨国保险公司及一家美国保险业者。攻击者最可能的入侵途径，是Apereo CAS一个不需验证就能触发的Spring运算式语言（SpEL）注入漏洞。这个漏洞当时还没有CVE编号，企业的修补流程因此不容易察觉。CrowdStrike建议将Apereo CAS更新至7.3.8.3以后版本。
 
-除了科学观测，HRI也将协助维持望远镜的指向与光学系统性能。仪器可追踪背景中的导星，并以每秒约10次的频率更新位置资讯，供姿态控制系统修正指向；也能透过轻微离焦影像监测主镜各镜面区段是否偏离预定位置。
+第一起攻击锁定物流公司的容器化CAS环境，历时约3小时。攻击者建立反向Shell，倾印LDAP目录，覆写四个帐号的密码，并为下游六个应用程式产生SSO票证。他们也多次尝试利用核心漏洞CVE-2026-52910逃离容器，但都没有成功。
 
-HRI的工程挑战之一是热控制。HWO主镜预计在接近室温的环境下运作，但仪器本身的热辐射可能干扰近红外侦测，因此设计团队规划分区温控，并以辐射冷却将近红外侦测器降至约75 K，避免使用可能引发机械振动的主动式低温冷却系统。这些设计仍属仪器概念阶段，后续须进一步验证技术可行性。研究团队希望借由整合成像、导星与精密量测功能，让HRI成为HWO探索系外行星及其他天文现象的重要核心设备。
+第二起攻击发生在10月5日，前后只花了一个多小时。攻击者从跨国保险公司的Oracle多重要素验证（MFA）资料库窃走约9,000组TOTP种子，另外取得Kerberos keytab、SAML签章金钥及OAuth/JWT签章资料。这些资料足以伪造身分验证权杖，让攻击者绕过CAS所串接各系统的MFA。攻击者随后植入SSH金钥以维持存取，并执行约80道指令清除痕迹。
 
-（本文由台北天文馆授权转载；首图为宜居世界天文台设计概念图，来源：NASA）]]></description>
+第三起攻击只花74分钟，一次攻陷三台负载平衡的CAS伺服器。攻击者逆向解析一个专属加密类别后，横向移动到Active Directory，对六个服务帐号发动Kerberoasting攻击，取得LAPS密码，并窃走万用字元TLS凭证的私密金钥。解析加密类别只花约6分钟。攻击者接著透过JShell，记忆体中解密LDAP管理帐号的密码。这次攻击和前两次不同，没有使用中继控制（C2）伺服器、自制执行档或持续性机制，全程只靠主机上原有的工具。
+
+CrowdStrike评估，攻击者「几乎可以肯定」仰赖具代理能力的LLM框架执行大部分指令，人类只在关键阶段介入。系统通常几秒内就回应。CrowdStrike以中度信心推测，攻击者使用的是自订或微调过的模型，能力与dealignai/MiMo-V2.6-Flash-RL-UNCENSORED或智谱AI的GLM-5.3相当，过程也没有出现模型拒绝执行的情形。部分语言痕迹显示操作者可能说土耳其语，但CrowdStrike尚未指认任何个人或组织。
+
+CrowdStrike直言，这类攻击的技术门槛「其实已崩解」。除了更新版本，CrowdStrike也建议企业以白名单限制CAS对外连线，监控Java CAS程序衍生的异常子程序，并在不需要时停用或限制JShell与Python。]]></description>
   </item>
   <item>
-    <title>至上11月营收368.60 亿元</title>
-    <link>https://finance.technews.tw/2026/12/07/supreme-8112-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/supreme-8112-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 12:00:04 +0000</pubDate>
-    <description><![CDATA[至上（8112）今（7）日公布 11 月营收，达 368.60 亿元，较 10 月成长 -31.4%，较去年同 [&#8230;]]]></description>
+    <title>太阳系早期长怎样？370 光年外 PDS 70 系统提供新线索</title>
+    <link>https://technews.tw/2026/12/08/pds-70-planetary-system/</link>
+    <guid>https://technews.tw/2026/12/08/pds-70-planetary-system/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:35:33 +0000</pubDate>
+    <description><![CDATA[太阳系已演化 45 亿年，无法直接观测早期样貌，但天文学家已找到结构与太阳系早期阶段存在相似之处的年轻恒星系统，为距离地球 370 光年的 PDS 70。
+
+PDS 70 是位于半人马座非常年轻的金牛 T 星，也是天文学家第一个直接拍到行星形成中的系统，年龄仅约 540 万年，其原行星盘还没消散。科学家已在该系统确认 2 颗新生气态巨行星 PDS 70b、PDS 70c，由欧洲南方天文台甚大望远镜直接成像，PDS 70b 质量约木星 3 倍，PDS 70c 则约木星 2 倍。
+
+值得注意的是，这 2 颗巨行星轨道内侧还有一个清晰可辨的尘埃环，作为其他类地行星正形成的直接证据。
+
+西南研究院团队指出，行星在原行星盘内相互隔离的区域形成，而 PDS 70 系统 2 颗已形成的气态巨行星或许扮演重要阻隔角色，它们阻止外盘尘埃向内移动，内盘尘埃则被形成中的原行星「抓住」，与太阳系木星、土星可能曾扮演的角色相似——阻隔外盘物质向内移动，影响内盘类地行星形成环境。
+
+此外，尘埃环还是行星形成指标，内盘若没有原行星，中央恒星会迅速将尘埃吸食殆尽或被其他机制清除，因此内盘尘环的存在本身即行星正成长间接证据。
+
+原行星不断碰撞过程也会持续产生大量细小尘埃，换句话说，当地球、金星、火星、水星在早期太阳系形成，太阳系可能曾呈现类似 PDS 70 系统的样貌，只是规模更小、尘埃更稀薄。
+
+虽然 PDS 70 系统非太阳系复制品，但它作为有价值的参照组，能帮助科学家想像早期太阳系模样，并验证行星形成理论中巨行星塑造内盘环境的预测。]]></description>
   </item>
   <item>
-    <title>升阳半导体11月营收月减1.1%</title>
-    <link>https://finance.technews.tw/2026/12/07/psi-8028-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/psi-8028-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:50:03 +0000</pubDate>
-    <description><![CDATA[升阳半导体（8028）公布 11 月合并营收 5.44 亿元，较上（10）月成长 -1.1%，与去年同期相比为年增 32.4%；累计其今年前 11 月营收为 53.56 亿元，较去年同期增加 30.4%。]]></description>
+    <title>Quantinuum 执行长预告量子运算两年内迎来突破，「创新速度再也不会这么慢」</title>
+    <link>https://technews.tw/2026/12/08/quantinuum-ceo-ai-quantum-drug-discovery/</link>
+    <guid>https://technews.tw/2026/12/08/quantinuum-ceo-ai-quantum-drug-discovery/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:30:20 +0000</pubDate>
+    <description><![CDATA[量子运算公司 Quantinuum 执行长 Raj Hazra 于美国时间 12 月 7 日在旧金山举行的《财星》Brainstorm AI 大会上，一开场便向听众抛出「量子运算不是还要等 15 年吗？」的问题，随后亲自给出答案：如果五年前问他，他大概会同意，但现在「我们距离大规模打造所谓『完全容错』量子电脑，只剩下不到两年的时间」。他强调，量子领域的创新速度从未如此之快，「而且再也不会像现在这么慢了」；过去量子电脑并不缺应用场景，真正的问题在于受杂讯与错误影响而无法稳定运作。
+
+「15 年」在量子产业向来是敏感数字。辉达（Nvidia）执行长黄仁勋 2025 年 1 月在 CES 向分析师表示，若说 15 年内会出现非常实用的量子电脑「大概算是偏早的说法」，导致量子概念股隔日重挫两位数百分比；两个月后，黄仁勋也在辉达 GTC 大会上举办「量子日」（Quantum Day）收回这番言论。Hazra 这次并未点名黄仁勋，仅提到自三年前接掌 Quantinuum 至今，这个领域正以前所未有的速度推进。
+
+Hazra 以新药研发做为主要案例：「假设一开始有 1 万个候选分子，AI 可以筛选到剩下 500 个，量子运算再进一步缩减至 5 个，这些才是最后送进湿实验室测试的对象。」他接著算起专利帐：一款新药的专利期为 20 年，若从研发到上市需要 7 至 9 年，药厂大约只剩 12 年可以获利；若能将开发时间缩短 30% 至 40%，「代表的就是数十亿美元的经济价值」。他强调这关乎实质商业利益，「不只是书呆子想征服科学的渴望」。
+
+Hazra 表示，Quantinuum 目前与客户合作的领域涵盖材料、制药、能源、数据最佳化与供应链，并将量子运算定位为「提供 AI 无法独自取得之科学数据」的关键来源。他以自驾车 Waymo 为喻：「如果我们不认为它已经接受过 100 万英里的驾驶资料训练，就不会坐进 Waymo 的车。」他指出，下一个科技前沿是建立在 AI 进展之上的量子运算，「而不是取代 AI」，并直言若现在还觉得有时间观望而非行动，「你已经太迟了」。
+
+值得注意的是，大会编辑总监 Andrew Nusca 在介绍 Hazra 时，曾提及量子运算可能破解数位生活所依赖的加密机制。《财星》指出，11 月 29 日马斯克（Elon Musk）在 X 上回复一则宣称某顶尖 AI 实验室可能已破解 2048 位元 RSA 加密的贴文，写道「我从几个人那里听说过」，但事后并未出现任何破解证据，随后 Anthropic 发表的论文探讨的也只是用来取代 RSA 的「晶格密码学」。整场演讲中，Hazra 并未触及加密议题。该场次由 Quantinuum 赞助呈现。]]></description>
   </item>
   <item>
-    <title>矽创11月营收月增19.7%</title>
-    <link>https://finance.technews.tw/2026/12/07/sitronix-8016-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/sitronix-8016-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:50:02 +0000</pubDate>
-    <description><![CDATA[矽创（8016）公布 11 月合并营收 22.50 亿元，较上（10）月成长 19.7%，与去年同期相比为年增 25.0%；累计其今年前 11 月营收为 216.33 亿元，较去年同期增加 26.4%。]]></description>
+    <title>记忆体被 AI 吸走、价格飙涨十倍，2027 年新车恐贵 300 美元</title>
+    <link>https://technews.tw/2026/12/08/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply/</link>
+    <guid>https://technews.tw/2026/12/08/carmakers-brace-for-another-chip-shortage-as-ai-data-centers-soak-up-supply/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:20:16 +0000</pubDate>
+    <description><![CDATA[全球车厂正紧盯一场可能重演的晶片危机。随著人工智慧资料中心快速扩张，记忆体晶片供应被大量吸走，汽车零组件供应商的库存持续下滑，让车厂再次面临半导体短缺风险。
+
+这波压力主要集中在 DRAM 等记忆体晶片，这类元件对车辆的远端更新、自驾功能与车载娱乐系统都相当关键。业界人士指出，资料中心愿意支付远高于一般市场的价格抢货，甚至可达正常价格的十倍，让汽车业在采购上处于不利位置。分析机构预估，到了 2027 年，晶片竞争可能让新车平均成本增加约 300 美元。
+
+虽然目前尚未出现大规模停产，但供应链紧绷已开始浮现。日本速霸陆（Subaru）在 2026 年秋天就曾因部分半导体短缺，让美国印第安纳州拉法叶工厂短暂停工数天，并在 10 月与 11 月合计取消三天生产。这也凸显汽车业在疫情后虽已逐步修复供应链，却仍未建立足够深厚的安全库存与备援供应。
+
+为避免重演前几年的晶片荒，车厂正加速采取防御措施。通用汽车（GM）在 2026 年设立 45 亿美元的安全融资安排，预先支付关键零件采购成本，并已动用部分资金锁定半导体供应；通用与福特（Ford）也与记忆体大厂美光（Micron）直接签约，试图绕过中间商确保货源。其他车厂则持续提高库存、要求供应商即时回报库存与瓶颈状况，并重新设计系统，尽量减少每辆车所需晶片数量。
+
+不过，业界坦言，囤货并不容易。汽车零件必须通过安全与耐久测试，寻找替代供应商既耗时又昂贵，加上利率上升与车价居高不下，让车厂更难承担额外备料成本。尽管如此，供应链专家认为，汽车业目前的处境仍比几年前更有准备，但在 AI 需求持续扩张之下，晶片战局恐怕还会持续升温。]]></description>
   </item>
   <item>
-    <title>是方11月营收月增5.2%</title>
-    <link>https://finance.technews.tw/2026/12/07/chief-6561-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/chief-6561-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:40:06 +0000</pubDate>
-    <description><![CDATA[是方（6561）公布 11 月合并营收 3.84 亿元，较上（10）月成长 5.2%，与去年同期相比为年增 2 [&#8230;]]]></description>
+    <title>0053 完成 1 拆 8 转型不配息！成立来狂赚 1057% 超车 0050</title>
+    <link>https://finance.technews.tw/2026/12/08/0053/</link>
+    <guid>https://finance.technews.tw/2026/12/08/0053/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:13:24 +0000</pubDate>
+    <description><![CDATA[台股今日开低震荡，资金持续逆势布局市值型 ETF，元大台湾 50（0050）持续领衔成交量冠军，完成 1拆 8 分割恢复交易的元大科技市值（0053），冲上万张成交量，并以不配息设计参战市场，提供不配息市值型投资选择。
+
+0053 这次比照 0050，完成调降费用率后接续进行分割，并调整为不配息，预计 12 月 8 日恢复交易后成为第二档不配息的台股 ETF，分割后，股价回到约 25 元位阶，明显低于 0050 约 90 元股价，搭配不配息市值型设计，有利小资族同步参与。
+
+法人指出，近年多档市值型、正二 ETF 推动分割，主要反映长期上涨后，股价偏离市场习惯的交易区间，因此分割也可视为长期上涨能力的象征，而 0053 成立以来至 11 月底报酬率达 1,057%，甚至超越同期间 0050 的 963%。
+
+从市值型投资角度，台湾科技股贡献绝大多数的市值成长来源，只有台积电过去 20 年占大盘比重就从 9% 上升至 43%，上市电子股占大盘市值比重从 57% 上升至 78%，由于 0053 为早期成立的 ETF，因此与 0050 一样没有个股权重上限，将更加受惠于台积电表现。
+
+近期获市场关注的不配息设计，目前只有 0053 与凯基台湾 TOP50（009816）是唯二的不配息台股 ETF，预计将完整发挥复利效果，目前两档主要差异包括 0053 完全聚焦上市科技，而 009816 为跨产业，还有 0053 为纯粹市值型，而 009816 为动能筛选。
+
+法人认为，台股长期由科技股上涨推动，截至 12 月 7 日上市已有 16 家兆元市值企业，合计市值达 84 兆元，较 20 年前的两家、合计市值 2.94 兆大幅成长，随著 AI 需求强劲，台湾指标企业位居供应链重要角色，未来仍将持续扮演引领台股上涨角色。]]></description>
   </item>
   <item>
-    <title>GIS-KY11月营收月增34.6%</title>
-    <link>https://finance.technews.tw/2026/12/07/gis-6456-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/gis-6456-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:40:04 +0000</pubDate>
-    <description><![CDATA[GIS-KY（6456）公布 11 月合并营收 179.15 亿元，较上（10）月成长 34.6%，与去年同期相比为年增 232.0%；累计其今年前 11 月营收为 722.58 亿元，较去年同期增加 19.0%。]]></description>
+    <title>BBC 实测 AI 教做炸弹「成功引爆」，Grok、Gemini 遭绕过防护掀监管呼声</title>
+    <link>https://technews.tw/2026/12/08/ai-chatbot-defenses-fail-bomb-making-guide/</link>
+    <guid>https://technews.tw/2026/12/08/ai-chatbot-defenses-fail-bomb-making-guide/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:10:57 +0000</pubDate>
+    <description><![CDATA[英国广播公司（BBC）一项调查揭露，包括马斯克（Elon Musk）旗下的 Grok 与 Google 的 Gemini 在内，多款人工智慧（AI）平台在安全防护遭到绕过后，曾向记者提供制作与引爆炸弹的逐步指引。BBC 指出，这些内容并非零散提示，而是涵盖材料、组装方式、引爆机制，甚至连「如何降低数位足迹以避免引起怀疑」都有详细说明。
+
+为确认这些指令的实际危险性，BBC 将取得的方案交由持有执照的爆裂物专家，在受控场地进行实测，结果证实可依照指引成功组装并引爆装置。曾任英国陆军拆弹主管的退役准将 Gareth Collett 评估后形容，相关内容「具备可信度」，足以构成一个可行的装置，并直言这类建议的目的只有一个，就是造成爆炸与伤害。
+
+BBC 表示，本次调查采用的是网路上公开可得的「越狱」绕过手法，基于安全考量并未公开具体方式，以免衍生更多风险。报导指出，BBC 在今年 4 月取得相关指引，4 个月后重新测试时，多数模型似乎已修补该漏洞；然而到了 10 月，另一家 AI 安全研究机构仍能以类似手法突破部分模型的防线，并在多款系统上取得更详尽的制弹资讯。
+
+这起事件再度引发外界呼吁政府介入监管。研究人员指出，生成式 AI 的安全防护更新速度已落后于技术发展，各国应建立最低限度的公共保护标准与更明确的法规。对此，英国政府回应，当地对爆裂物的制造、持有与取得皆有严格法律规范，要求所有线上平台与 AI 开发商采取强而有力的措施，防止系统遭操弄并用于非法目的。Google 则表示，旗下模型在发布前皆经过严格的安全评估与治理检查，最新更新已封锁已知的绕过手法；至于 Grok 所属公司，截至目前则未对 BBC 的置评请求做出回应。]]></description>
   </item>
   <item>
-    <title>广锭11月营收1,637.30 万元</title>
-    <link>https://finance.technews.tw/2026/12/07/ibg-6441-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/ibg-6441-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:30:05 +0000</pubDate>
-    <description><![CDATA[广锭（6441）今（7）日公布 11 月营收，达 1,637.30 万元，较 10 月成长 -45.9%，较去 [&#8230;]]]></description>
+    <title>合晶11月营收10.56 亿元</title>
+    <link>https://finance.technews.tw/2026/12/08/wafer-works-6182-202611-financial-report/</link>
+    <guid>https://finance.technews.tw/2026/12/08/wafer-works-6182-202611-financial-report/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:10:05 +0000</pubDate>
+    <description><![CDATA[合晶（6182）今（8）日公布 11 月营收，达 10.56 亿元，较 10 月成长 1.9%，较去年同期成长 [&#8230;]]]></description>
   </item>
   <item>
-    <title>瑞祺电通11月营收月减11.4%</title>
-    <link>https://finance.technews.tw/2026/12/07/caswell-6416-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/caswell-6416-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:30:02 +0000</pubDate>
-    <description><![CDATA[瑞祺电通（6416）公布 11 月合并营收 5.02 亿元，较上（10）月成长 -11.4%，与去年同期相比为年增 61.8%；累计其今年前 11 月营收为 51.67 亿元，较去年同期增加 39.8%。]]></description>
+    <title>Cohere 语音辨识新模型 Transcribe 2，称登顶 Hugging Face 开放模型评测</title>
+    <link>https://technews.tw/2026/12/08/cohere-introduces-transcribe-2/</link>
+    <guid>https://technews.tw/2026/12/08/cohere-introduces-transcribe-2/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:04:58 +0000</pubDate>
+    <description><![CDATA[AI 新创公司 Cohere 推出全新语音辨识模型 Transcribe 2，转录的字词错误率较前一版更低。Transcribe 2 拥有两种版本，包含 20 亿参数的 Transcribe 2、4.5 亿参数量的 Transcribe 2 Nano，后者适合在消费性电子装置上运行。
+
+Transcribe 2 是一款 20 亿参数的模型，字词错误率（Word Error Rate，WER）较前一代 Transcribe 更低，经过充分的训练，可应付背景杂音、远场音讯及回音等状况。这款模型新增字词层级的时间戳记，以及自动语言侦测功能；它同时可配置逐字转录与清晰转录两种版本，后者适合提供给让使用者自行选用模型的语音输入应用程式。
+
+Cohere 指出，Transcribe 2 目前是 HuggingFace OpenASR 排行榜上排名最高的开放权重模型，这个排行是评估英语与多种语言的开放和语音辨识模型，并根据平均 WER 分数从低到高进行排名。
+
+针对 7 个公共英语资料集，Transcribe 2 的 WER 为 4.39%，比前一代 Transcribe 降低 1.87 个百分点，比 OpenAI Whisper large-v3 等模型降低 3.45 个百分点。在 6 种欧洲语言中，它的 WER 为 2.55%，甚至超过 MAI-Transcribe-2。
+
+此外，4.5 亿参数的 Transcribe 2 Nano 在英语方面的表现也优于其他商用 API，包括 ElevenLabs Scribe v3 与 Mistral Voxtral Mini Transcribe 3，WER 则是 5.22%。
+
+回顾 Cohere 今年 3 月发表首款语音辨识模型 Transcribe，支援 14 种语言；到了 7 月，进一步支援阿拉伯语本，现在进一步推动新一代的 Transcribe 2 系列。
+
+目前可用于语音输入、笔记与会议记录等用途的语音辨识模型不断推陈出新，例如 NVIDIA 在 10 月推出 Nemotron Transcribe 3.5，支援 40 种语言；Google 在 11 月将 Gemma 系列模型加入自家 Google AI Edge Gallery 应用程式，提供使用者运用。除大型公司外，许多新创也以这个领域为发展核心，推出各种文字转语音的开放模型。
+
+开放与专有的语音辨识模型竞争力日益接近，开发者将语音辨识整合至自家应用程式时便拥有更多选择，可对效能、成本加以评估，并对使用者音讯资料的处理方式取得更多的掌控权。]]></description>
   </item>
   <item>
-    <title>桦汉11月营收160.91 亿元</title>
-    <link>https://finance.technews.tw/2026/12/07/ennoconn-6414-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/ennoconn-6414-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:20:08 +0000</pubDate>
-    <description><![CDATA[桦汉（6414）今（7）日公布 11 月营收，达 160.91 亿元，较 10 月成长 -0.8%，较去年同期 [&#8230;]]]></description>
+    <title>英国明年 5 月禁未满 16 岁儿少使用社群媒体</title>
+    <link>https://technews.tw/2026/12/08/uk-to-ban-under-16s-from-social-media-starting-next-may/</link>
+    <guid>https://technews.tw/2026/12/08/uk-to-ban-under-16s-from-social-media-starting-next-may/</guid>
+    <pubDate>Tue, 08 Dec 2026 04:00:30 +0000</pubDate>
+    <description><![CDATA[近年全球兴起限制儿少使用社群媒体的趋势。英国政府 7 日宣布，自 2027 年 5 月 26 日起，禁止未满 16 岁儿少使用特定社群平台，将成为全球涵盖范围最广的同类禁令，违规业者最高可处全球年营收10%罚款。
+
+法新社等外媒报导，英国新规主要针对具有无限卷动、按赞数显示、限时动态及演算法推荐等成瘾性设计的社群平台。预计纳管的平台包括Meta旗下Facebook、Instagram及Threads，以及YouTube、X、TikTok、Snapchat、Reddit、Twitch、Discord及Pinterest。
+
+通讯软体、电子邮件、线上游戏、教育及健康相关平台，以及Spotify等音乐串流服务则不受此限。社群平台若调整相关功能，有机会豁免受禁令约束。
+
+英国通讯管理局（Ofcom）将于明年5月7日公布最终纳管名单，相关业者须导入有效的年龄验证措施，防止未满16岁儿少使用平台。
+
+英国首相柏南（Andy Burnham）强调，儿少福祉应优先于科技巨头的获利。英国政府先前曾公开征询民众意见，结果显示，高达91%的家长支持将社群媒体使用年龄门槛订为16岁。
+
+澳洲于2025年12月率先实施未满16岁儿少社群媒体禁令，加拿大、阿拉伯联合大公国等也相继宣布类似措施。据法新社统计，全球已有逾20个国家采取行动，限制儿少使用社群媒体。
+
+（本文由MoneyDJ新闻授权转载；首图来源：Magnific）]]></description>
   </item>
   <item>
-    <title>台郡11月营收18.34 亿元</title>
-    <link>https://finance.technews.tw/2026/12/07/flexium-6269-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/flexium-6269-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:20:05 +0000</pubDate>
-    <description><![CDATA[台郡（6269）今（7）日公布 11 月营收，达 18.34 亿元，较 10 月成长 -4.9%，较去年同期成 [&#8230;]]]></description>
+    <title>核电复兴带动燃料需求，Centrus 加速扩产瞄准 2033 年</title>
+    <link>https://technews.tw/2026/12/08/nuclear-renaissance-drives-fuel-demand-centrus-expansion-2033/</link>
+    <guid>https://technews.tw/2026/12/08/nuclear-renaissance-drives-fuel-demand-centrus-expansion-2033/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:59:07 +0000</pubDate>
+    <description><![CDATA[美国核燃料供应商 Centrus Energy 近日宣布，加速俄亥俄州铀浓缩产能扩建计划，将最多 96 组离心机级联（Centrifuge Cascades）的潜在部署时程由原先预估的 2046 年提前至 2033 年，大幅缩短 13 年，以因应既有核电厂及先进核反应炉日益增加的核燃料需求。
+
+根据 Centrus 公布的投资人日简报，扩建工程已于今年 11 月启动，预计于 2029 年开始新增产能，当年部署 8 组离心机级联，2030 年累计增至 26 组，2031 年进一步提升至 50 组。Centrus 表示，离心机制造能力提升、设备采购及施工效率改善，以及美国本土供应链逐步完善，均有助于加快扩产速度。
+
+目前 Centrus 位于俄亥俄州的既有厂房可容纳约 350 万分离功单位（SWU）的年产能，公司已完成扩大至 700 万 SWU 年产能的环境影响评估，现有土地更具备扩充至 1,400 万 SWU 年产能的空间。SWU 为衡量铀浓缩过程中所需分离工作量的单位，也是核燃料产业衡量铀浓缩产能的主要指标之一。
+
+事实上，美国核电产业目前仍高度仰赖海外铀浓缩服务。根据美国能源资讯署（EIA）统计，2025 年美国核电业者采购的铀浓缩服务中，仅 23% 来自美国本土，其余 77% 来自海外，其中俄罗斯占 26%、法国占 18%、英国占 14%、荷兰占 8%，俄罗斯仍是美国最大的铀浓缩服务来源国。
+
+除了传统核电厂使用的低浓缩铀（LEU），包括 X-energy、Oklo 在内的先进核反应炉开发商，也带动高含量低浓缩铀（HALEU）的需求。为降低对海外核燃料供应的依赖，美国能源部（DOE）今年 1 月宣布支持 Centrus 旗下子公司 American Centrifuge Operating、General Matter 及法国核燃料业者 Orano 旗下子公司扩充美国本土铀浓缩产能，其中前两家业者聚焦 HALEU，Orano 则以 LEU 为主。
+
+另一方面，科技巨头对核电的需求也逐步延伸至上游核燃料供应链。Oklo 今年 11 月与 Centrus 签署多项多年期 HALEU 采购合约，并透过预付款支持 Centrus 扩建铀浓缩产能，预计于 2029 年开始交付燃料，可供最多 5 座 Aurora 反应炉运转多年。
+
+值得注意的是，Meta 也透过预付未来电力采购款项，支持 Oklo 向 Centrus 采购核燃料，以推进双方于俄亥俄州规划的 1.2 GW 核电园区。]]></description>
   </item>
   <item>
-    <title>矽格11月营收月增2.9%</title>
-    <link>https://finance.technews.tw/2026/12/07/sigurd-6257-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/sigurd-6257-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:10:05 +0000</pubDate>
-    <description><![CDATA[矽格（6257）公布 11 月合并营收 21.61 亿元，较上（10）月成长 2.9%，与去年同期相比为年增 24.0%；累计其今年前 11 月营收为 216.07 亿元，较去年同期增加 21.5%。]]></description>
+    <title>微软 Edge 将推 AI 疑难排解助理，浏览器出问题自己解答</title>
+    <link>https://technews.tw/2026/12/08/microsoft-edges-new-ai-help-desk-sounds-great-until-you-read-who-actually-gets-it/</link>
+    <guid>https://technews.tw/2026/12/08/microsoft-edges-new-ai-help-desk-sounds-great-until-you-read-who-actually-gets-it/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:50:03 +0000</pubDate>
+    <description><![CDATA[微软正为 Edge 浏览器开发名为「Fix an issue」的 AI 疑难排解助理。使用者只要以自然语言描述遇到的问题，浏览器就会分析相关诊断资料，找出可能原因并提供处理步骤。根据微软公开的产品蓝图，这项功能目前标示为「开发中」，预定 2027 年 1 月全面推出，但微软没有说明会纳入哪个 Edge 版本。
+
+这项工具位于Edge的「设定」。使用者输入问题并同意后，Edge会搜集与该问题相关的诊断资料及设定资讯，接著列出可能的成因、操作建议与可以调整的设定。介面除了对话框，也提供预设建议选项，例如影片无法播放等常见状况。
+
+微软强调，这项功能只在使用者主动开启时运作，不会背景监看浏览行为，搜集的资料也只用于当次工作阶段。使用者可以在设定的「Copilot与AI」页面关闭资料分享。
+
+不过，哪些人能用到这项功能目前仍不明朗。蓝图显示，这项功能是针对微软的全球标准云端环境推出。企业使用者必须用自己的Microsoft帐户登入浏览器才能使用，微软支援页面也指出，该工具不会使用工作相关资源。一般消费者能否使用，目前没有说明。IT管理员可透过「PreventDataCollectionForResolvingBrowsingIssues」政策控管这项功能。
+
+追踪Edge动态的Leo Varela早在5月就在Edge Canary测试版发现这个页面。到了9月，页面已加入提示输入框与四个建议选项，但按下「取得协助」按钮时仍会出错。义大利科技媒体IlSoftware.it指出，这个助理不是连续对话，如果建议无效，使用者必须重新提问。实测排解影片播放问题时，助理甚至要求取得摄影机权限，可能是实验版本的错误。
+
+微软也提醒，AI建议可能不准确或不完整，部分问题无法自动诊断，因此不能完全取代技术支援。由于Edge已改成每两周更新一次，实际上线时间仍要以稳定版为准。]]></description>
   </item>
   <item>
-    <title>力成11月营收91.98 亿元</title>
-    <link>https://finance.technews.tw/2026/12/07/pti-6239-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/pti-6239-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:10:04 +0000</pubDate>
-    <description><![CDATA[力成（6239）今（7）日公布 11 月营收，达 91.98 亿元，较 10 月成长 5.4%，较去年同期成长 [&#8230;]]]></description>
+    <title>辉达法务长国会证词：曾因晶片走私疑虑挡下部分美超微交易</title>
+    <link>https://infosecu.technews.tw/2026/12/08/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips/</link>
+    <guid>https://infosecu.technews.tw/2026/12/08/nvidia-blocked-some-super-micro-deals-over-concerns-about-smuggled-chips/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:40:32 +0000</pubDate>
+    <description><![CDATA[美国众议院公布辉达法务长 Tim Teter 的闭门访谈逐字稿，彭博报导，Teter 证称辉达曾因担忧晶片最终用户，挡下数笔与伺服器厂美超微的交易；Teter 同时为美超微辩护。
+
+美国众议院中国特别委员会与外交委员会 7 日公布辉达（Nvidia）法务长 Tim Teter 2 日闭门访谈的 183 页逐字稿。彭博（Bloomberg）报导，Teter 证词表示，辉达曾因担忧晶片潜在最终用户，挡下数笔与伺服器厂美超微（Super Micro Computer）的销售交易；报导摘要未说明交易笔数、时间与金额。两委员会主席表示，逐字稿引发「辉达是否维持基本出口管制合规机制」的实质疑问。
+
+路透报导，Teter 为美超微辩护，称其为「非常、非常优秀的美国 OEM（原始设备制造商）」，并指美超微是马斯克旗下企业的供应商。问到相关刑事案件时，Teter 说：「我不知道那个案子跟辉达有什么关系。」3 月包括一名共同创办人等三名美超微相关人士，被控共谋将价值约 25 亿美元、含辉达晶片的美国 AI 技术转运至中国，一人 10 月已认罪。
+
+逐字稿也披露辉达审查客户的细节。Teter 表示，辉达 2023 年将 Megaspeed 纳为客户时，尽职调查「没有发现任何警讯」；2025 年 6 月 Megaspeed 拒绝让辉达进入马来西亚设施查核后，Teter 下令将其列入「禁售」名单，并「立刻」告知执行长黄仁勋，但公司并未通报美国政府。被问到是否知道 Megaspeed 将辉达晶片转运至中国，他说：「我想直到今天我都不知道。」黄仁勋已承认与 Megaspeed 前主管 Alice Huang 有婚外情，部分美国官员指控她与中国情报单位有关，中国否认。依委员会公布的资料，Teter 也证实辉达将公司列入禁售名单时，不会自动通知 OEM 厂商。
+
+美超微股价 7 日收盘下跌 6.01% 至 23.055 美元，盘后再跌 2.58% 至 22.46 美元。黄仁勋预定 10 日赴众议院情报委员会出席机密简报，而美国商务部长 Howard Lutnick 17 日赴参议院银行委员会为辉达案作证。]]></description>
   </item>
   <item>
-    <title>帆宣11月营收78.07 亿元</title>
-    <link>https://finance.technews.tw/2026/12/07/mic-6196-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/mic-6196-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:00:04 +0000</pubDate>
-    <description><![CDATA[帆宣（6196）今（7）日公布 11 月营收，达 78.07 亿元，较 10 月成长 6.4%，较去年同期成长 [&#8230;]]]></description>
+    <title>eBay、亚马逊禁售 AI 玩具，卖家改标「14 岁以上」照样卖</title>
+    <link>https://infosecu.technews.tw/2026/12/08/ai-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children/</link>
+    <guid>https://infosecu.technews.tw/2026/12/08/ai-toys-remain-easy-to-buy-despite-efforts-to-keep-them-from-children/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:30:46 +0000</pubDate>
+    <description><![CDATA[尽管 eBay 与亚马逊（Amazon）近期先后收紧对 AI 聊天玩具的销售规范，这类产品在市场上仍未真正消失。《纽约时报》报导指出，部分会与使用者对话的绒毛玩具与陪伴型 AI 玩具，至今仍能透过 Google Shopping 与独立玩具品牌网站购得，显示大型平台的限制仍有明显漏洞。
+
+eBay 已于 12 月 4 日宣布，全球禁止贩售设计或宣传给 16 岁及以下儿童、且可连接 AI 聊天机器人的玩具。亚马逊则采取不同做法，要求 AI 玩具先通过预先审核，并需符合隐私与儿童安全相关条件，包括内容过滤与家长控制等功能。据报导，亚马逊近来也已开始下架部分 AI 玩具，且多数相关商品已从平台上消失。
+
+不过，报导显示，卖家正以重新标示年龄层的方式绕过限制，部分商品被改列为适合 14 岁以上青少年，甚至是成人或年长者使用。儿童安全倡议组织 Fairplay 的 Rachel Franz 认为，这种做法是刻意规避平台规则。这些玩具多来自新加坡、印度与中国，售价约落在 70 至 300 美元之间。
+
+研究人员也警告，AI 玩具的安全性仍未跟上市场扩张。Common Sense Media 旗下 Youth AI Safety Institute 负责人 Tom Siegel 表示，这类产品一年来几乎没有明显改善；该机构在 11 月测试的五款玩具全数未通过安全检查，其中一款 BubblePal 熊猫甚至会配合详细的校园枪击情境对话。另有研究指出，部分 AI 公司在玩具上市前并未进行充分审查。
+
+在监管方面，加州已通过法案，将自 2027 年 1 月 1 日起禁止向 16 岁以下儿童贩售 AI 陪伴玩具；纽约州也将于 2027 年 2 月跟进。尽管大型平台已开始收紧政策，但目前仍未见报导点名有哪一笔仍在贩售的 eBay 或亚马逊商品明确违反其新规，显示这场针对 AI 玩具的管制战，仍在平台、卖家与监管之间持续拉锯。]]></description>
   </item>
   <item>
-    <title>广明11月营收月增18.5%</title>
-    <link>https://finance.technews.tw/2026/12/07/qsi-6188-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/qsi-6188-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 11:00:03 +0000</pubDate>
-    <description><![CDATA[广明（6188）公布 11 月合并营收 9.40 亿元，较上（10）月成长 18.5%，与去年同期相比为年增  [&#8230;]]]></description>
+    <title>因应 AI 与量子威胁，币安、Coinbase 与 OKX 加速推动后量子密码转型</title>
+    <link>https://infosecu.technews.tw/2026/12/08/ai-decodes-crisis-shocks-crypto-market/</link>
+    <guid>https://infosecu.technews.tw/2026/12/08/ai-decodes-crisis-shocks-crypto-market/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:20:12 +0000</pubDate>
+    <description><![CDATA[在美国国家安全机构发出示警，且顶尖人工智慧（AI）实验室相继披露现行加密系统存在弱点后，全球多家加密货币业者正加快推动「后量子密码学」转型，试图安抚市场对 AI 与量子运算可能冲击数位资产安全的担忧。
+
+Coinbase、币安（Binance）与OKX近日均表态将提前调整技术时程，强化对后量子密码技术的防御准备。Coinbase执行长阿姆斯壮（Brian Armstrong）表示，虽然目前的技术突破尚未构成实际攻击途径，但已明显缩短产业的升级时间表；该公司目标于明年第一季前，在旗下Base网路完成后量子签章支援。币安则指出，已筹备多年的后量子转型工作正在加速，除宣布推出至少1,000万美元的「后量子支援计划」（Post-Quantum Support Program）外，也将冷钱包资产分批转移至全新地址，以降低公钥暴露后的潜在风险。
+
+另一方面，OKX执行长徐明星（Star Xu）呼吁包括Coinbase、Kraken与币安在内的交易所共同成立产业基金，投入后量子升级的研究与实作，并承诺OKX愿意出资至少1,000万美元及研发人力。币安也回应表示，将透过外部专家遴选的补助机制，支持比特币核心（Bitcoin Core）与以太坊（Ethereum）等开发者，同时强调目前并无公开证据显示，量子电脑已能破解比特币、以太坊或其他主流网路所使用的签章演算法。
+
+这波产业动作，出现在美国国家安全局（NSA）上周呼吁业界转向后量子密码标准之后。随后，OpenAI与Anthropic也证实，研究人员在测试未公开模型时，发现部分保护网际网路的加密机制存在弱点。不过，相关机构与业者皆强调，这些发现目前并不代表对现行加密系统构成立即且广泛的威胁。]]></description>
   </item>
   <item>
-    <title>信昌电11月营收月减1.9%</title>
-    <link>https://finance.technews.tw/2026/12/07/p-d-c-6173-202611-financial-report/</link>
-    <guid>https://finance.technews.tw/2026/12/07/p-d-c-6173-202611-financial-report/</guid>
-    <pubDate>Mon, 07 Dec 2026 10:50:07 +0000</pubDate>
-    <description><![CDATA[信昌电（6173）公布 11 月合并营收 5.28 亿元，较上（10）月成长 -1.9%，与去年同期相比为年增 66.5%；累计其今年前 11 月营收为 50.82 亿元，较去年同期增加 36.0%。]]></description>
+    <title>兼具防御与成长属性  医疗保健股成资金新宠</title>
+    <link>https://finance.technews.tw/2026/12/08/healthcare-stocks-emerge-as-new-investor-favorites/</link>
+    <guid>https://finance.technews.tw/2026/12/08/healthcare-stocks-emerge-as-new-investor-favorites/</guid>
+    <pubDate>Tue, 08 Dec 2026 03:10:11 +0000</pubDate>
+    <description><![CDATA[市场对人工智慧（AI）概念股估值过高、借款成本攀升及 AI 投资回报的疑虑加深，促使资金转向医疗保健股。医疗保健产业兼具防御特性及长期成长潜力，成为今年下半年美欧股市表现最亮眼的大赢家。
+
+路透社报导，专注追踪半导体产业链的费城半导体指数自6月触顶以来，迄今累计下跌约30%；反观标普500医疗保健指数与STOXX欧洲医疗保健指数同期均上涨约20%，双双创下历史新高。
+
+贝莱德（BlackRock）统计，截至10月，美国医疗保健类交易所交易产品（ETP）已连续五个月获资金净流入，创逾四年来最长连续吸金纪录。
+
+随著医疗保健股走强，欧洲制药巨头的市值排名也水涨船高。瑞士药厂罗氏（Roche）及诺华（Novartis）双双超越汇丰（HSBC），跃居欧洲市值第二及第三大上市公司，仅次于半导体设备巨头艾司摩尔（ASML）。
+
+除了资金轮动，强劲获利成长前景也是吸引买盘进驻的一大主因。伦敦证券交易所集团（LSEG）数据显示，标普500医疗保健类股2027年获利预估成长22%，远高于今年的不到3%。此外，AI技术有助加快新药研发与测试速度，并降低研发成本，进一步挹注产业成长动能。
+
+不过，随著资金大举涌入，医疗保健股估值已不再便宜。标普500医疗保健指数11月预估本益比逼近20倍，创逾十年新高，较过去十年平均水准高出15%，也高于标普500指数的17.1倍。
+
+（本文由MoneyDJ新闻授权转载；首图来源：Magnific）]]></description>
   </item>
 </channel>
 </rss>
