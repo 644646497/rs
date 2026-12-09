@@ -4,7 +4,74 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Tue, 08 Dec 2026 22:53:03 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 08:52:39 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 9 – Gaia Discovers Thousands of Potential Exoplanets</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-9-gaia-discovers-thousands-of-potential-exoplanets/</guid>
+    <pubDate>Wed, 09 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+To view this video please enable JavaScript, and consider upgrading to a web browser thatsupports HTML5 video
+
+Explanation:Has someone strung up holiday lights across the Milky Way?Today’s videodepicts 963 twinkling lights, each associated with a potentialexoplanetfound byESA’sGaia missionusing thetransit method. Each dot corresponds to a star system and each blink (exaggerated so we can see) corresponds to a planet passing in front of the star, blocking some of its light. The video is sped up to include 5.5 years of the mission. Over that time,Gaia revealed 9,600 potential planetsthroughout theMilky Wayand theMagellanic Clouds. The majority were discovered with theastrometry method: the wobble of a star as it travels due to the gravitational pull of its planet(s). Only 6,500 exoplanets have been discovered usingall detection methodssince thefirst exoplanet discoveryin 1992. With more and more exoplanet discoveries — from missions likeTESSandRomantobackyard telescopes and enthusiastic citizen scientists— we are understanding more about how our Solar System fits in and why Earth is currently the only known planet to host life.Tomorrow's picture:open space]]></description>
+  </item>
+  <item>
+    <title>Hunting for Hidden Fires in the Amazon</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/hunting-for-hidden-fires-in-the-amazon/</guid>
+    <pubDate>Wed, 09 Dec 2026 05:01:00 +0000</pubDate>
+    <description><![CDATA[NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler, and harder-to-spot.
+
+As unusually severe fires charred rainforests in Brazil’s Santarém region in western Pará during the 2026 dry season, NASA scientists supplemented key fire-monitoring systems by searching for hidden fires. By scrutinizing satellite data, they located tens of thousands of “candidate” fires that are smaller, cooler, and harder to identify than those reported by automated detection systems.
+
+Satellite fire-detection systems give firefighters, land managers, and researchers a near-real-time view of where fires are burning. One key tool is NASA’sFire Information for Resource Management System(FIRMS), a platform for accessing and distributingactive fire detectionsfrom NASA and NOAA satellites. Other systems such as Brazil’sBDQueimadasandGlobal Nature Watchfrom the World Resources Institute distribute active fire data from satellites as well.
+
+Fires are common in western Pará, where the spread of ranching, farming, and logging hasfueled widespread deforestationin recent decades. People regularly burn fields in the dry season to maintain pastures and farmland, and new patches of forest are bulldozed and burned every year.
+
+However, the 2026 fires have been unusual, NASA scientists say. In October, for instance, BDQueimadas reported about 350 thermal anomalies, or"hotspots,"per day in Uruará, a municipality in western Pará.That was more thanany other municipalityandmore than twicethe usual number.
+
+With astrong El Niñogripping the Pacific, northern Brazil has beenunusually dry. What might have been routine pasture fires in other years have spread into adjacent rainforests and become wildfires that will likely burn until seasonal rains arrive, said Douglas Morton, a scientist at NASA's Goddard Space Flight Center. He added that many fires are burning with exceptional intensity and spreading rapidly along the forest floor.
+
+Yet elevated active fire counts from fire monitoring systems likely don’t capture all the burning. The automated detection algorithms are designed to be conservative, flagging only clear fire signals to avoid false alarms. As a result, low-intensity fires creeping along the surface beneath a dense rainforest canopy can fall below their detection thresholds.
+
+Thousands of miles away, at NASA's Goddard Space Flight Center in Maryland, scientists are hand-checking satellite data fromVIIRS. The process is the scientific equivalent of looking for a needle in a haystack that's already been searched, said Coffield.
+
+Analysis by Shane Coffield, a University of Maryland researcher based at Goddard, indicates the actual number of hotspots may be twice as high as the automated algorithms indicate. The team found similar patterns in the neighboring municipalities of Santarém, Mojuí dos Campos, Placas, and Aveiro.
+
+The automated algorithm for counting a VIIRS anomaly as a fire hotspot is based onbrightness temperature—how much mid-infrared radiation the satellites detect compared to the surrounding area. However, the rainforest canopy—as well as thick smoke or clouds—can block or weaken the signal so much that areas with slightly elevated brightness temperatures don’t always meet the threshold for being classified as hotspots.
+
+By sifting through the underlying VIIRS data, the researchers are locating "candidate fires"—areas where the brightness temperature is elevated but not as much as if a fire were burning in the open. In the image above, the locations of VIIRS candidate fires identified by Coffield appear as yellow dots overlaid on a Landsat image. Red dots show the locations of VIIRS hotspots using the standard algorithm.
+
+By triangulating with other datasets like maps of land cover and the location of confirmed fires, Coffield said, the researchers can conclude with a high degree of confidence that many of these candidate fires are indeed fires.
+
+Shi Jun Wee, a doctoral student at the University of Maryland, is focusing on a similar technique to locate additional fires detected by sensors on Landsat and Sentinel-2, using a combined dataset known asHLS(Harmonized Landsat Sentinel-2). These sensors have a highspatial resolutionand are better at detecting small fires, but they make observations less frequently than VIIRS. And, currently, Landsat-based fire data are incorporated into FIRMS only for North America, so Wee has identified many hidden candidate fires around Santarém (blue dots below).
+
+Landsat also excels in providing the land-use context for a given fire, Wee said. For instance, in the Landsat images above, it's apparent that many of these fires started in pastures and then spread out organically into the surrounding forest. That may not be clear from VIIRS fire data alone, he added, given the highly fragmented nature of tropical landscapes.
+
+According to Brazilian news reports, fires have damaged homes, killed cattle and wild animals,]]></description>
+  </item>
+  <item>
+    <title>Perseverance Update: When Hearing Hoofbeats, Think… Zebras</title>
+    <link>https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/</link>
+    <guid>https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/</guid>
+    <pubDate>Wed, 09 Dec 2026 02:03:37 +0000</pubDate>
+    <description><![CDATA[Written by Hayley O'Vell, Ph.D. student at Purdue University
+
+In March of this year, Perseverance discovered stripes on several tiny grains exposed on the “Arathusa” outcrop. At the time, the rover was investigating Arathusa as a part of its exploration of the wider “Lac de Charmes” region. Using its Remote Micro-Imager, Perseverance gave the rover team several close looks at the outcrop. The camera zoomed in to capture full-color photos of just a few centimeters of rock at a time. The fine details in these photos revealed a strange texture in some of the rock grains. These textured areas were small, about the size of a fingernail, and contained even smaller stripes.
+
+On Earth, rocks can have stripes for several reasons. The pattern is usually related to high pressures during metamorphism or the slow cooling of magma under the Earth’s surface. These processes create metamorphic and igneous rocks, respectively. Stripes have been found on Mars as well. One famous example, the“Freya Castle”rock, was photographed by Perseverance over two years ago. The smaller stripes found in Arathusa, however, cover only a few mineral grains within the larger outcrop. The exact process that created them is currently unknown.
+
+The mini stripes of Arathusa are made up of pyroxenes. Pyroxenes are a common mineral group on Earth and are often found in metamorphic or igneous rocks. Different types of pyroxenes contain different elements, changing some of their properties. Color is one property that varies depending on chemistry. The different colored stripes in Arathusa represent two different kinds of pyroxenes.
+
+The tiny patterns bear some resemblance to zebra stripes. Fittingly, Arathusa — and the rocks that make it up — get their names from various locations in South Africa, part of the native habitat of two different kinds of zebras. Recently, Perseverance has been exploring “Idubi,” another Martian region with a South African namesake. Idubi, too, has offered many fascinating points for Perseverance to observe, including“Singita,”the rover’s newest sample.
+
+Explore this collection of Mars images, videos, resources, PDFs, and toolkits. Discover valuable content designed to inform, educate, and inspire,…
+
+Each robotic explorer sent to the Red Planet has its own unique capabilities driven by science. Many attributes of a…
+
+NASA’s Mars Perseverance rover seeks signs of ancient life and collects samples of rock and regolith for possible Earth return.]]></description>
+  </item>
   <item>
     <title>NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat</title>
     <link>https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/</link>
@@ -33,6 +100,25 @@ International partnerships are essential to establishing a strong, sustainable l
 For more information about NASA’s Moon Base plans, visit:
 
 Camille Gallo / Elizabeth ShawHeadquarters, Washington202-358-1600camille.m.gallo@nasa.gov/elizabeth.a.shaw@nasa.gov]]></description>
+  </item>
+  <item>
+    <title>December 2026 Satellite Puzzler</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/</guid>
+    <pubDate>Tue, 08 Dec 2026 22:08:54 +0000</pubDate>
+    <description><![CDATA[Every month,NASA Earth Observatoryfeatures a puzzling satellite image. The December 2026 puzzler appears above.
+
+Your ChallengeIdentify the location shown in this satellite image. Share what clues you see, where you think it is, and what makes this place interesting or unique to you.
+
+How to AnswerSubmit your response usingthis formand select “Puzzler Answer” as the topic. Please include your preferred name or alias.
+
+You can keep it simple and just guess the location. Want to impress us? Tell us which satellite and instrument captured the image, which spectral bands were used, or point out a subtle detail about the geology or history of the area. If something catches your eye, or if this is your home or means something to you, we’d love to hear about it.
+
+The PrizeWe can’t offer prize money or a trip to space to see Earth like satellites andastronauts do. But wecanoffer something almost as rewarding: puzzler bragging rights.
+
+About a week after the challenge, we’ll post the answer at the top of this page, along with a link to an Earth ObservatoryImage of the Daystory that explains the image in more detail. We’ll recognize the first person who correctly guesses the location, and we may also highlight readers who share especially thoughtful or interesting answers. By submitting a response, you acknowledge that your comments may be edited, excerpted, and published on this page.
+
+Until then, zoom in, look closely, and enjoy the challenge. See you at the reveal!]]></description>
   </item>
   <item>
     <title>NASA Selects First Vendors for Space Weather Constellation</title>
@@ -148,66 +234,6 @@ Studying impact-altered rocks like Mafotini along the outer rim region of Jezero
 NASA’s Jet Propulsion Laboratory, a division of Caltech in Pasadena, California, built and manages operations of the Perseverance Mars rover for the agency’s Science Mission Directorate in Washington. Malin Space Science Systems (MSSS) in San Diego provided the WATSON camera and operates it jointly with JPL.
 
 More information about Perseverance is available at https://science.nasa.gov/mission/mars-2020-perseverance/.]]></description>
-  </item>
-  <item>
-    <title>Perseverance’s Close-Up of ‘Pumbe’ Abrasion Patch</title>
-    <link>https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/</link>
-    <guid>https://science.nasa.gov/photojournal/perseverances-close-up-of-pumbe-abrasion-patch/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:49:08 +0000</pubDate>
-    <description><![CDATA[NASA’s Perseverance Mars rover captured this close-up view of a rock abrasion patch nicknamed “Pumbe” on Oct. 17, 2026, the 2,011th Martian day, or sol, of the mission. The image was taken by the WATSON (Wide Angle Topographic Sensor for Operations and eNgineering) camera mounted on the turret at the end of the rover’s 7-foot-long (2-meter-long) robotic arm.
-
-Before imaging the target, Perseverance used an abrading bit to grind away the dusty, weathered outer layer, exposing a circular patch of fresh interior rock roughly 2 inches (5 centimeters) across.
-
-Grinding into Pumbe revealed coarse, interlocking mineral crystals of gabbro — an igneous rock that forms when magma cools slowly beneath the surface, giving light- and dark-colored mineral grains time to grow large enough to see clearly in close-up imagery. Fine fractures cut across both the pale and reddish-brown crystals inside the abraded circle.
-
-Studying coarse-grained rocks like gabbro along the outer rim region of Jezero Crater helps scientists reconstruct early Martian magmatic activity, ancient crustal history, and the rocks’ exposure to heat, impacts, or water over billions of years.
-
-NASA’s Jet Propulsion Laboratory, a division of Caltech in Pasadena, California, built and manages operations of the Perseverance Mars rover for the agency’s Science Mission Directorate in Washington. Malin Space Science Systems (MSSS) in San Diego provided the WATSON camera and operates it jointly with JPL.
-
-More information about Perseverance is available at https://science.nasa.gov/mission/mars-2020-perseverance/.]]></description>
-  </item>
-  <item>
-    <title>Technicians Prepare Electra-Lite Radio for NASA’s Perseverance</title>
-    <link>https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/</link>
-    <guid>https://science.nasa.gov/photojournal/technicians-prepare-electra-lite-radio-for-nasas-perseverance/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:48:26 +0000</pubDate>
-    <description><![CDATA[Clean room technicians clean and inspect an Electra-Lite UHF radio transceiver on Dec. 6, 2018, during pre-launch preparations for NASA’s Perseverance Mars rover. Measuring about 8 by 5.2 by 4.3 inches (20.3 by 13.1 by 10.8 centimeters) and weighing about 6.6 pounds (3 kilograms), the compact gold-colored unit is one of two Electra-Lite radios — a primary and a backup — mounted inside the rover’s protective chassis.
-
-Designed for Mars landers and rovers with size, mass, and power restrictions, Electra-Lite is a streamlined version of the larger Electra UHF transceivers carried aboard Mars relay orbiters, starting with NASA’s Mars Reconnaissance Orbiter. On the Red Planet, Perseverance uses the UHF radio to relay high-rate science and engineering data through passing orbiters back to Earth. The radio also supports precision timing synchronization and Doppler navigation tracking.
-
-Electra-Lite was developed for NASA’s Mars Exploration Program through a collaboration between the agency’s Jet Propulsion Laboratory in Southern California, which created the radio’s baseband signal-processing software and firmware, and L3Harris, which developed, integrated, and tested the flight hardware. The Electra-Lite was first flown on NASA’s Curiosity Mars rover.
-
-JPL, a division of Caltech in Pasadena, California, built and manages operations of the Perseverance rover for NASA’s Science Mission Directorate in Washington.
-
-More information about Perseverance is available athttps://science.nasa.gov/mission/mars-2020-perseverance/.]]></description>
-  </item>
-  <item>
-    <title>Perseverance Captures a Record-Breaking Drive</title>
-    <link>https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/</link>
-    <guid>https://science.nasa.gov/photojournal/perseverance-captures-a-record-breaking-drive/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:47:41 +0000</pubDate>
-    <description><![CDATA[NASA’s Perseverance Mars rover captured this movie showing the landscape where it set the record for greatest distance ever driven on another world. The rover reached a distance of 28.10 miles (45.22 kilometers) on Oct. 11, 2026, eclipsing the record of 28.06 miles (45.16 kilometers) set by NASA’s Opportunity rover, which explored Mars from 2004 to 2018. Perseverance reached the mark on the 2,006th Martian day, or sol, of its mission, covering in 5½ years a distance that took Opportunity almost 15 years to achieve.
-
-The images that make up the video were captured by one of the rover’s navigation cameras. The video, which documents that day's drive of about 300 feet (91 meters), was speeded up more than 200 times.
-
-Managed for NASA by Caltech, NASA’s Jet Propulsion Laboratory in Southern California built and manages operations of the Perseverance rover on behalf of the agency’s Science Mission Directorate as part of NASA’s Mars Exploration Program portfolio.
-
-https://science.nasa.gov/mission/mars-2020-perseverance]]></description>
-  </item>
-  <item>
-    <title>Curiosity’s Close-Up of the ‘Nazca’ Drill Hole</title>
-    <link>https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/</link>
-    <guid>https://science.nasa.gov/photojournal/curiositys-close-up-of-the-nazca-drill-hole/</guid>
-    <pubDate>Tue, 08 Dec 2026 17:46:49 +0000</pubDate>
-    <description><![CDATA[NASA’s Curiosity Mars rover captured this close-up of the 49th successful hole it drilled on the Red Planet. The image of the hole and rock target, nicknamed “Nazca,” was captured Nov. 7, 2026, the 5,065th Martian day, or sol, of the mission. The rock surface includes crystal forms about the size of rolled oats or grains of rice that are mostly made of ancient sediment. A small amount of crystal mineral within the sediment grew into the flakelike and sticklike textures seen here.
-
-Figure A is the same image with a scale bar. The drill hole is 0.6 inches (16 millimeters) across, a little smaller than a U.S. dime.
-
-This single close-up image was captured by the Mars Hand Lens Imager (MAHLI) camera on the end of Curiosity’s robotic arm. The color has been adjusted to match lighting conditions as the human eye would see them on Earth.
-
-Curiosity was built by NASA’s Jet Propulsion Laboratory, which is managed by Caltech in Pasadena, California. JPL leads the mission on behalf of NASA’s Science Mission Directorate in Washington as part of NASA’s Mars Exploration Program portfolio. Malin Space Science Systems in San Diego built and operates MAHLI.
-
-https://science.nasa.gov/mission/msl-curiosity/]]></description>
   </item>
 </channel>
 </rss>
