@@ -4,242 +4,234 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Thu, 10 Dec 2026 21:43:02 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 13:01:41 GMT</lastBuildDate>
   <item>
-    <title>NASA’s Space Station Research Advances Future Moon, Mars Infrastructure</title>
-    <link>https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/</link>
-    <guid>https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/</guid>
-    <pubDate>Thu, 10 Dec 2026 16:30:00 +0000</pubDate>
-    <description><![CDATA[International Space Station Research Communications Team
+    <title>Forces on a Baseball</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:59:54 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth. The International Space Station provides a unique environment to test technology outside of Earth’s gravity and protective atmosphere, helping advance the tools and capabilities future explorers will need to build and maintain infrastructure on the surface of the Moon or Mars.
+When a baseball is thrown or hit, the resulting motion of the ball is determined byNewton’s laws of motion. From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces. A force, which is a vector quantity, may be thought of as a push or pull in a specific direction. If the initial velocity and direction are known, and we can determine the magnitude and direction of all the forces on the ball, then we can predict the flight path using Newton’s laws.
 
-From self-assembling structures to welding in space, the Northrop Grumman Commercial Resupply Services 25 mission for NASA recently delivered new research sponsored by the agency and the International Space Station National Laboratory to explore innovative technologies that could help sustain a long-term human presence beyond Earth.
+There are three forces that act on a baseball in flight.  The forces are theweight,drag, andlift. Lift and drag are actually two components of a single aerodynamic force acting on the ball.Dragacts in a direction opposite to the motion, andliftacts perpendicular to the motion. Let’s consider each of these forces separately.
 
-Imagine if large satellites and space habitats could robotically assemble themselves in space after launching in compact pieces. The Self-Assembling Robotic Modules for In-Space Infrastructure and Construction (TESSERAE Gen 5) project is testing this concept with an autonomous swarm of tiles that use magnetic edges to create structures in space. Building onprevious researchdeveloped by Aurelia Institute and managed through Rendezvous Robotics, this investigation tests a set of larger, lighter tiles that magnetically connect to assemble a full spherical structure aboard the space station. Autonomous assembly enables safer construction and frees up crew time for other tasks.
+Weight is a force that is always directed toward the center of the earth. In general, the magnitude of the weight depends on the mass of an object as determined by Newton’s law of gravitation. By rule, the weight of a major league baseball is 5 ounces. A baseball is made with a solid core, a string wrapping around the core, and a stitched covering, so the weight is distributed throughout the ball. But we can often think of the weight as collected and acting through a single point called the center of gravity. The center of gravity is the average location of the weight of an object. To first order, the center of gravity for a baseball is located at the exact center of the ball. In flight, the ball rotates about the center of gravity. Newton’s laws of motion describe the translation of the center of gravity. The physics describing the rotation, translation, weight and center of gravity of a baseball is the same for any ball. A softball is larger and slightly heavier than (6.25 ounces) than a baseball. So the trajectory of a batted softball will be similar, but not the same as a batted baseball. In the software described below, the student can vary the type of ball to see the difference that weight produces in the flight of a ball.
 
-Future explorers also may be able to create structures on demand, reducing the need to launch bulky equipment from Earth and preserving valuable cargo space. In a collaboration between the University of Illinois Urbana-Champaign and Champaign-Urbana Aerospace,Voyager Rapid Extrusionuses microgravity to test a method for producing strong, lightweight carbon fiber structures in space. This investigation is evaluating a resin that can be stored for months and then hardened when needed using less time and energy than traditional epoxy-curing methods. This technology could give astronauts the ability to craft lightweight beams for communications equipment and structural components at future destinations.
+Strictly speaking, the weight of the ball should not be specified in ounces. The ounce(oz.) is a measure of mass and not of weight. Weight is a force, mass times acceleration, and is not equal to the mass of an object. The pound is a measure of force. Unfortunately, people often use the units for weight and mass interchangeably; the assumption being that we are talking about the weight at the surface of the Earth where the acceleration is a constant (32.2 ft/sec^2 or 9.8 m/sec^2). So when the rule states that the ball weighs 5 oz, it should more correctly specify that the weight is 5/16 lb. At NASA, we have to be very careful of the distinction between mass and weight. On Mars, the mass of a baseball is the same as on Earth. But since the gravitational acceleration on Mars is 1/3 that of the Earth, the weight of a baseball on Mars is only 5/48 lb.
 
-When NASA begins building its Moon Base and looks toward Mars, astronauts may even turn the ground beneath their boots into construction materials. Porous Lightweight Material Development (POSITIVE) is testing the capability to produce foams and porous materials aboard the space station using simulated lunar materials. Researchers from Admantis will compare materials produced in microgravity with those made on Earth to better understand how gravity affects the manufacturing process. This technology could help future explorers use locally available resources to build strong, insulated habitats, reducing dependence on supplies transported from Earth.
+As the ball moves through the air, the air resists the motion of the ball and the resistance force is called drag. Drag is directedalong and opposedto the flight direction. In general, there are many factors that affect the magnitude of the drag force including the shape and size of the object, the square of the velocity of the object, and conditions of the air; particularly, the density and viscosity of the air. Determining the magnitude of the drag force is difficult because it depends on the details of how the flow interacts with the surface of the object. For a baseball, this is particularly difficult because the stitches used to hold the ball together are not uniformly or symmetrically distributed around the ball. Depending on the orientation of the ball in flight, the drag changes as the flow is disturbed by the stitches. To determine the magnitude of the drag, aerodynamicists normally use a wind tunnel to measure the drag on a model. For a baseball, the drag can be determined experimentally by throwing the ball and accurately measuring the change in velocity as the ball passes between two points of known distance. A softball is slightly larger than a baseball, so the magnitude of the drag force will be different for a softball. Students can use the software mentioned below to study these differences.
 
-Once built, future structures and habitats must survive the harsh environment of space and protect crews from radiation. In an investigation supported by Aexa Aerospace,Lunar Concrete with Visual Indicator of Radiation Damageis testing a color-changing concrete made from insect-derived materials and material simulant designed to mimic resources found near the Moon’s South Pole. By exposing the material to the environment outside the space station, researchers will observe how long fluorescence lasts and how well the material withstands extreme temperatures and radiation. This technology may give astronauts a way to visually identify damage to structures and equipment, improving safety during future missions.
+Lift is the component of the aerodynamic force that is perpendicular to the flight direction. Airplane wings generate lift to overcome the weight of the airplane and allow the airplane to fly. A rotating cylinder and a spinning ball also generate aerodynamic lift. Like the drag, the magnitude of the lift depends on several factors related to the conditions of the air and the object, and the velocity between the object and the air. For a spinning ball, the speed of rotation affects the magnitude of the aerodynamic force and the direction of the force is perpendicular to the axis of rotation.
 
-Although space structures are built to withstand harsh conditions, astronauts still will need to perform maintenance and repairs. While engineers use different techniques to fuse and bond metals, differences in gravity and temperature can affect how these methods perform in space.
-
-One approach, known as brazing, joins metals by melting a filler material between them to create a stronger bond than soldering while requiring higher temperatures. NASA is studying this method as part of Solidification Using a Baffle in Sealed Ampoules-BRazing of Aluminum-alloys IN Space 2 (SUBSA-BRAINS2). Developed by the University of Kentucky and Consolidated Safety Services Inc., this investigation examines how alloys melt, flow, and solidify in microgravity. This research will help engineers understand how gravity and material movement affect the quality of metallic bonds and could improve techniques for creating stronger bonds when manufacturing spacecraft and habitats. These methods also could help repair structures that have been damaged by micrometeoroids or orbital debris.
-
-To advance in-space manufacturing and repair capabilities, Lockheed Martin’s Joining Demonstrations In Space (JOINS) will test the welding capabilities of robotic systems in the challenging conditions of space – including vacuum, microgravity, and thermal extremes. The experiment will be exposed to ]]></description>
+The orientation of the axis of rotation can be varied by the pit]]></description>
   </item>
   <item>
-    <title>Replica Spacesuit at Embassy of Italy</title>
-    <link>https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/</link>
-    <guid>https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/</guid>
-    <pubDate>Thu, 10 Dec 2026 16:12:40 +0000</pubDate>
-    <description><![CDATA[A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026. NASA Administrator Jared Isaacman and Ambassador and Special Commissioner Mario Cospito of the Italian Space Agencysigned an agreementfor the Multi-Purpose Habitation module at the event, formalizing Italy’s role in supporting NASA’s Moon Base architecture.]]></description>
+    <title>Drag on a Baseball</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:58:56 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
+
+As an object moves through the air, the air resists the motion of the object. This resistance is calledaerodynamic drag. Drag is present on all objects moving through the air from airliners to baseballs. Drag is the component of the aerodynamic force that is aligned and opposite to the flight direction. On this page we will discuss some of the details of the drag on a baseball.
+
+The details of how a moving baseball creates drag are fairly complex. If we move with an object through the air, the object appears to stand still and the air moves past the object at the speed of the object. Next to the surface of the object, the molecules of the air stick to the surface, as discussed in the properties of air slide. This thin layer of molecules pulls on the surrounding flow of air. The relative strength of the inertial (momentum) and viscous forces in the flow determines how the flow moves around the object and the value of the drag of the object. The ratio of the inertial force to the viscous force is called the Reynolds number. The equation for the Reynolds number is:
+
+whereρis the air density ,Vis the velocity,bis the radius of the ball, andμis the air viscosity. If the value of the Reynolds number is very low (~100), the viscous forces dominate the inertial forces and thick laminar boundary layers are formed on the surface of the object. If the Reynolds number is very large (~ 107), the inertial forces dominate the viscous forces and the boundary layer is thin.
+
+Unfortunately, the state of the boundary layer is not the only factor that determines the drag on an object. Size , shape , and atmospheric conditions also affect the value of the drag. To predict the value of drag, aerodynamicists use the drag equation:
+
+whereDis the drag,Ais the cross-sectional area, andCdis the drag coefficient a number that represents all of the complex factors affecting drag. Drag coefficients for a specific object are determined experimentally using a model in a wind tunnel.
+
+For flow past a ball, determining the drag coefficient gets a little more confusing. The drag on a ball is being generated by the boundary layer separating from the back of the ball. As the flow separates, it creates a viscous wake behind the ball. A large, wide wake generates a large amount of drag; a thin wake produces less drag. The thickness of the wake, and thedrag on the ball, depends on the conditions in the boundary layer which, as we have seen, depends on the Reynolds number. For the graph on the right of the figure, we show some experimental data for a smooth ball (in blue). The drag coefficient has a high value at low Re values, then drops down to a lower value from which it continues to increase with increasing Re. The interpretation of the curve is that, at lower Re values, the boundary layer is laminar and the wake is thick. As Re increases, the boundary layer transitions to turbulent, which initially produces a thinner wake, but with increasing speed and Re, the wake thickens and the drag increases.
+
+A baseball has a diameter of 2.9 inches (radius = .12 feet). Atmospheric density and viscosity are given on the aerodynamic properties page. For a baseball thrown at 100 mph at sea level on a standard day, the value of the Reynolds number is approximately:
+
+From the curve for a smooth ball, this relatively low Reynolds number value would indicate that the flow in the boundary layer is laminar, and the drag coefficient would be high. For a smooth ball, the drag coefficient is approximately:
+
+But we know that a baseball is not a smooth ball. The stitches on the ball produce surface roughness that disturbs the boundary layer, causing the boundary layer to transition at a lower value of the Reynolds number than for a smooth ball. We show a second dashed line on the graph that is more representative of a rough surfaced baseball. From this graph, the value of the drag coefficient for a baseball is approximately:]]></description>
   </item>
   <item>
-    <title>NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies</title>
-    <link>https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/</link>
-    <guid>https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/</guid>
-    <pubDate>Thu, 10 Dec 2026 14:40:16 +0000</pubDate>
-    <description><![CDATA[Public Affairs Officer, NASA Langley Research Center
+    <title>Fly Ball Results</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:58:37 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and 2029.
+Above is a table of calculations made using theHit Modeler Interactive Simulator.  You can use these results to check your version of the program.
 
-The progress was highlighted during a technical review and working group meetings held Nov. 3-5 at NASA’s Langley Research Center in Hampton, Virginia. More than 100 participants gathered to assess technical progress and coordinate the next steps in developing advanced composite manufacturing technologies.
+Each case uses a 100 mph hit angled at 45 degrees which is typical for a big league ball player. The first case was run by setting the drag coefficient to 0.0 to model a ballistic trajectory. Without any aerodynamic drag, the ball flies 669 feet. Obviously, aerodynamics must be very important because we don’t see any 670 foot home runs in the majors!
 
-Through the Advanced Composites Consortium, a 22-member public-private partnership that includes NASA, HiCAM is working with industry to develop technologies that could increase production rates for lightweight composite aircraft. These materials can reduce aircraft weight, improve fuel efficiency, and lower operating costs.
+The second case is a reference case. We set the location to Cleveland on an Average Day; 60 degrees F, 29 inches of mercury pressure, no wind, and a drag coefficient of .3. For this set of conditions, the ball flies 378 feet. Much more realistic than the ballistic flight.
 
-During the review, research teams presented results from initial manufacturing trials focused on improving part quality and repeatability, testing manufacturing processes on larger components, and assessing whether existing equipment can support higher production speeds. Findings from these trials will guide the development of automated industrial systems to be demonstrated later in the project. Teams also introduced predictive assembly technologies with the potential to increase manufacturing rates.
+The third case looks at the effect of temperature. We set the atmospheric input to Hot Day. 90 degrees F. All other variables are the same as the reference. The ball now flies 387 feet. We gain 9 feet on the average day because with increased temperature, the density goes down and therefore the drag is reduced.
 
-More than 20 working group sessions supported collaboration across research teams. The agreement on designs enables the procurement of specialized equipment and tooling needed to manufacture demonstration components and allows each partner to move forward with its role in the collaborative effort.
+The second case is a reference case. We set the location to Cleveland on an Average Day; 60 degrees F, 29 inches of mercury pressure, no wind, and a drag coefficient of .3. For this set of conditions, the ball flies 378 feet. Much more realistic than the ballistic flight.
 
-The project’s Capstone Assembly and Advanced Production Systems teams also advanced plans for the upcoming demonstrations, defining roles and responsibilities to support build schedules and formal cost proposals.
+The fourth case also looks at temperature. We set the atmospheric input to Cold Day, 35 degrees F. All other variables are the same as the reference. The ball now flies only 370 feet. We loose 8 feet to the average day because with decreased temperature, the density goes up and therefore the drag increases.
 
-The large-scale wing and fuselage demonstrations will complete a multiyear research and development effort and help inform United States industry decisions about producing the next generation of commercial passenger aircraft.
+The fifth case looks at the effect of pressure. We set the day to an average day, then select “Specify” and enter 28 inches of mercury in the pressure input. The ball flies 384 feet. We gain 6 feet on the reference conditions because with decreased pressure, the density is decreased and the drag is reduced.
 
-Kimiko BookerNASA Langley Research Center]]></description>
+The sixth case looks at the effect of wind velocity. We set the atmospheric conditions to Average Day and all other conditions the same as the reference. We then change the wind velocity to 5 mph. The ball flies 417 feet with the wind at the back of the hitter. Wind is very important.
+
+The seventh case looks at wind in the batters face. Conditions are set equal to the reference conditions and then the wind is set to -5 mph. The ball only flies 338 feet.
+
+The eighth and final case looks at the special conditions that exist at Coors Field in Denver. We reset the wind to 0.0, pick an average day, and change the location to Denver. Denver is the “mile high city” with atmospheric pressure at only 24 inches of mercury. The ball flies 405 feet. The same hit in Cleveland only goes 378 feet. The reduced pressure and density in Denver has reduced the aerodynamic drag, so the ball flies much farther.]]></description>
   </item>
   <item>
-    <title>APOD: 2026 December 10 – Toward the Galactic Center Roman</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/</guid>
-    <pubDate>Thu, 10 Dec 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+    <title>Curveball Trajectory</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:58:20 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-Explanation:There are 300 million stars in the full resolution version of thisimagefrom theGalactic Center. It is one of the first seven images fromNASA'sRoman Space Telescopereleased this week. After its launch inAugust 30, 2026, Roman completed its three-monthjourneyto L2, anEarth-Sun Lagrange point. Thefirst images, obtained during itscommissioningphase, showcase its remarkable capabilities. For example, Roman will search forexoplanetsin two main ways. One is studying how detected stellar light is affected by a planettransitingin front of the star. Another is using a foreground staras a lensto magnify a more distant star, and looking for a planet signature in the lens. The best way to discover new planets is to survey many stars, and the Galactic Center is the mostcrowdedstellar field in the sky. One of Roman'sprogramsis to repeatedly image this field, where it is expected to discover around100 thousand new worlds.Tomorrow's image:what's next?]]></description>
+All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is generated are fairly complex, but the magnitude of the forceFdepends on the radius of the ballb, the spin of the balls, the velocityVof the pitch, the densityrho (ρ)of the air, and an experimentally determined lift coefficientCl.
+
+\[\LARGE F=Cl\cdot\left(4\cdot\mathrm\pi^2\cdot b^3\cdot s\cdot\mathrm\rho\cdot V\right)\cdot\frac43\ \]
+
+where pi (π) is the number 3.14159 .. the ratio of the circumference to the diameter of a circle.
+
+As the force acts on the ball, it is deflected along its flight path. If we neglect the viscous forces on the ball, which slow it down and change the magnitude and direction of the force, we have a constant force always actingperpendicular(at a right angle) to the flow direction. The resulting flight path is a circular arc. On the figure, we see the trajectory of the baseball as it moves from the pitching mound to the plate from right to left. Each white dot is the location of the ball at .05 second intervals. It gets to the plate pretty fast! The radius of curvatureRof the flight path depends on the velocityVof the pitch and the accelerationaproduced by the side force.
+
+We can determine this acceleration fromNewton’s second lawof motion using the force for a spinning ball and the mass (m) of the baseball (5 oz.).
+
+Since the radius of curvature depends on the force, all the factors that affect the force will also affect the trajectory. Collecting all the information into one equation:
+
+\[\LARGE R=\frac{3\cdot m\cdot V}{16\cdot Cl\cdot\rho\cdot s\cdot b^3\cdot\mathrm\pi^2}\ \]
+
+We can use this equation to make some predictions about the trajectory of a spinning ball. Higher spinsproduces a smaller radius of curvatureRand a sharper curve. Higher velocityVproduces a larger radius of curvature and a straighter curve. A ball with a smaller mass, like a ping-pong ball, has a lower radius of curvature and curves more. At higher altitudes, the densityrho (ρ)is lower producing a larger radius of curvature and a straighter path. It’s very hard to make a ball curve on Mt. Everest, no matter how much it spins. That is good for golfers and bad for baseball pitchers.The altitude effect helps to explain the high batting averages and poor earned run averages for the Colorado Rockies who play 81 games a year at a high altitude ball park. It is much harder to throw a curve ball at Coors Field than at Dodger Stadium.
+
+Knowing the radius of curvature and the distance from the pitching mound to home plate, we can also calculate the distance that the ball is deflected (Yd) along the flight path.
+
+Here we have a sketch of the geometry of the pitch. There is aright triangleformed by the radius of curvatureR, the distance to the plateDat the top, and the radius of curvature minus the deflection distanceR – Ydon the right. We can then use the Pythagorean Theorem to relate the sides of this triangle:
+
+\[\LARGE  R^2= D^2+\left( R-{ Y}_{ d}\right)^2\ \]
+
+\[\LARGE  R^2- D^2=\left( R-{ Y}_{ d}\right)^2\ \]
+
+\[\LARGE \sqrt{ R^2- D^2}= R-{ Y}_{ d}\ \]
+
+The pitcher can release the ball at different distances from the center of the plate (Yp). The difference between Ypand Ydwill give the final location of the pitch relative to the center of the plate.]]></description>
   </item>
   <item>
-    <title>A Wet Turnaround for the Four Corners</title>
-    <link>https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</link>
-    <guid>https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/</guid>
-    <pubDate>Thu, 10 Dec 2026 05:01:00 +0000</pubDate>
-    <description><![CDATA[Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest.
+    <title>Baseball Motion Interactive Simulator</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:57:12 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-What a difference three months makes. Virtually all of the Four Corners region was either abnormally dry or in drought in early September 2026, according to data from theU.S. Drought Monitorand NASA. About 30% of the area of those four Southwestern states (Arizona, Utah, Colorado, and New Mexico) faced extreme or exceptional drought at the time—the two most intense categories on theDrought Monitor scale.
+With this simulator you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the lift and drag of an aircraft wing.
 
-By early December 2026, after a series of unusually intense rainstorms charged through the region, the situation was dramatically different. Only 3% of the area of the Four Corners states still met the threshold for extreme or exceptional drought.
+This program is designed to be interactive, so you have to work with the program. There are a variety of choices which you must make regarding the analysis and the display of results by using achoice box. A choice box has a descriptive word displayed and an arrow at the right of the box. To make a choice, click on the arrow, hold down and drag to make your selection. The current values of the design variables are presented to you in boxes. To change the value in an input box, select the box by moving the cursor into the box and clicking the mouse, then backspace over the old number, enter a new number, then hit theEnterkey on your keyboard.You must hit Enter to send the new value to the program.For most input variables you can also use a slider located next to the input box. Click on the slider bar, hold down and drag the slider bar to change values, or you can click on the arrows at either end of the slider. At any time, to return to the original default conditions, click the redResetbutton at the upper right of the program.
 
-The region’s changing fortunes also show up clearly in NASA estimates ofshallow groundwater. The maps above depict wetness percentile—how the amount of shallow groundwater compares with the long-term record (1948–2014)—in early September (left) and early December (right). Blue areas have more water than usual, and orange and red areas have less.
+If you experience difficulties when using the sliders to change variables, simply click away from the slider and then back to it. If the arrows on the end of the sliders disappear, click in the areas where the left and right arrow images should appear, and they should reappear.
 
-The maps are based on aland surface model and data assimilation systemdeveloped by scientists at NASA’s Goddard Space Flight Center. The model incorporates water storage observations from theGRACE(Gravity Recovery and Climate Experiment) mission, which operated from 2002 to 2017, and its successor,GRACE-FO(GRACE Follow-On), which has collected data since 2018. It combines these observations with long-term meteorological data—precipitation, temperature, and solar radiation from ground- and space-based sources—to produce a continuous record of soil moisture and groundwater dating back to 1948.
+The program screen is divided into two main parts:
 
-“Droughts can end abruptly, but it’s still remarkable to see this amount of change,” said Matthew Rodell, a scientist at Goddard. He noted that the Four Corners states were hit with back-to-back major rainstorms in late October and early November that caused serious flood damage. One of these storms includedthe remnantsof Hurricane Trudy; the other was anatmospheric river.
+Beginning on the left, you must specify the the speed of the pitch, the spin on the ball, and the orientation of the axis of the spin. As mentioned above, if the spin axis is vertical (angle equals zero), the aerodynamic force is purely side to side. If the axis is horizontal (angle equal to +/- 90 degrees), the side force lifts or dives the ball, depending on the direction of rotation (+/- value of spin). For values between zero and ninety degrees you get both a horizontal and a vertical component of the aerodynamic force. You can be a right hander pitcher or a lefty by clicking on the round buttons below the spin axis inputs. The direction of rotation is reversed between righty and lefty. In the lower left, we see some colored buttons. The green “PITCH” button throws the ball. The blue “Save” button can be used to freeze the graphics of a completed pitch for comparison with a later pitch. The white “Clear” button erases all the graphics and prepares you for the next pitch. When you click on the “PITCH” button, the ball is thrown and the boxes below the buttons record the time, speed, and magnitude of the forces during the flight of the ball. The orange “Reset” button can be used at any time to return the program to its initial conditions.
 
-Both storms—and other autumn rain events that drenched the region—were likely influenced by thecurrent El Niño, the pattern of unusual warmth in the central and eastern tropical Pacific Ocean. Precipitation averaged across the four states between September and November was the highest on record, according to NOAA'sNational Center for Environmental Information.
+Moving to the right lower half of the screen, we find the inputs needed to specify the point on the pitcher’s mound from which youreleasethe ball, and theangleat which you release the ball. A small arrow on the ball in the graphics window will help you determine these values. And the red stitches on the ball shows the direction and rate of spin. You can vary the height and the vertical angle of release, and the side distance and angle from the center of the pitcher’s rubber. Below theReleaseinputs are some choice buttons to select the stadium location and the weather conditions. Changing the stadium location changes the atmospheric conditions. The default weather conditions are anAverage Dayat the selected stadium. The average is based on an NASA model of the atmosphere and how the pressure and temperature change with altitude. For the average day, we have the temperature set to 59 degrees at each stadium. AHot Daysets the temperature to 89 degrees, and aCold Daysets the temperature to 35 degrees. You can change all of the atmospheric conditions by using theSpecifyoption on the choice button. You can change the temperature, the atmospheric pressure, and the relative humidity of the air; the program will calculate the air density that affects the magnitude of the aerodynamic forces.
 
-“What we’re seeing depicted in these maps is the model’s estimate of how much of all that September, October, and November rain filtered down below 2 meters,” explained Benjamin Zaitchik, a hydrologist at Johns Hopkins University and one of the scientists who helped developthe techniquesfor assimilating GRACE data.
+Try setting up a pitch and then change the location. What happens to the trajectory?
 
-While wells provide complementary ground-based measurements of groundwater, they are unevenly distributed and completely absent in some areas. GRACE observations help fill those gaps.
-
-The U.S. Drought Monitor uses GRACE-based groundwater and soil moisturedataon a weekly basis as one of the inputs for mapping the intensity of drought. The red areas on the maps above (low wetness percentiles) line up closely with the Drought Monitor’s “extreme” and “exceptional” drought categories, Rodell noted.
-
-Because the current modeling system operates at a relatively coarse resolution, with grid cells roughly 14 kilometers by 11 kilometers, it is better at capturing large-scale changes than small, localized ones, added Augusto Getirana, another Goddard scientist who helped develop GRACE data assimilation techniques for drought monitoring.
-
-Getirana is looking forward to a major upgrade toNLDAS(North American Land Data Assimilation System) that he expects within the next year or two. “When the system starts usingNLDAS-3rather thanNLDAS-2, we’ll see a tenfold increase in the resolution of this type of map,” he said. Put another way, he added, the data will come in grid cells 1 kilometer by 1 kilometer, making them useful at a scale closer to anindividual farmer’s fieldrather than a county or state, as is currently the case.
-
-NASA Earth Observatory images by Michala Garrison, usingGRACE-FOdata fromThe National Drought Mitigation Centerat the University of Nebraska-Lincoln.Story by Adam Voiland.
-
-Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
-
-Rainfall deficits and high temperatures have created unusually dry conditions and have spurred water shortages on much of the tropical…
-
-Rounds of heavy rain in the U.S. Southwest flooded rivers and rapidly raised New Mexico’s second-largest reservoir.
-
-Drought in the Rio Grande basin contributed to New Mexico’s largest reservoir dwindling to its lowest level in decades.
-
-Subscribe to the Earth Observatory and get the Earth in your inbox.
-
-NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
-
-Open access to NASA’s archive of Earth science data]]></description>
+The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.]]></description>
   </item>
   <item>
-    <title>NASA Science Activation Program Supports Young Scientists from Kindergarten Through Life</title>
-    <link>https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/</link>
-    <guid>https://science.nasa.gov/learning-resources/science-activation/nasa-science-activation-program-supports-young-scientists-from-kindergarten-through-life/</guid>
-    <pubDate>Wed, 09 Dec 2026 23:16:19 +0000</pubDate>
-    <description><![CDATA[In 2012, kindergartner Teslin Brannan, who grew up in a small rural community nestled against the boreal forest of interior Alaska, began her participation in a schoolwide 10-year environmental impact/water quality study of the Piledriver Slough. As a young student at a school focused on place-based learning, contributing to this study – which was part of the mitigation process for the construction of a levee and accompanying bridge near her home – helped her establish an early foundation in science. Because the study examined local waters and wild salmon – an important food source for her family and community – Teslin saw how environmental changes could affect the people and places she cared about, sparking her interest in water quality and fisheries. Throughout elementary and secondary school, she continued to help collect and share data for the study three times a year, while mentoring peers and educators new to the initiative.
+    <title>Curve Ball Pitch Interactive</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:56:51 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-What began as educational outreach by the local nonprofit Tanana Valley Watershed Association (TVWA) developed into a partnership with the NASA Science Activation Program’sArctic and Earth SIGNs(STEM Integrating GLOBE and NASA assets) project, led by Principal Investigator Elena Sparrow. The adoption of TVWA and Salcha Elementary’s Piledriver Slough study by the Arctic and Earth SIGNs project provided scientifically established protocols, training, and a data repository through the GLOBE (Global Learning and Observation to Benefit the Environment) Program and its partnership with the University of Alaska Fairbanks. It also provided logistical and funding support needed to share their results at local, state, regional, national, and international scientific conferences, allowing young emerging scientists from a rural area to have a voice for their community. A notable finding of the study was a 6°C increase in average summer water temperature over the 10-year period, an alarming increase for a salmon bearing stream, which require cold water for spawning and early/end stages of life. Because of the Arctic and Earth SIGNs project support, Teslin was able to present as a high school student at the 2022 American Geophysical Union (AGU) Fall Meeting. In 2023, she became the youngest scientist featured in the National Center for Atmospheric Research (NCAR) “What does a scientist look like?” exhibit. Now an undergraduate student, Teslin continues to build on the foundation Arctic and Earth SIGNs and GLOBE gave her early in life as she prepares for a future career in environmental science.
+With this simulation you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the lift of an aircraft wing.
 
-The skills Teslin learned while participating in the 10-year Piledriver Slough water quality study utilizing GLOBE hydrosphere protocols set her up for paid summer internships while still in high school. She conducted water quality monitoring on multiple rivers within the Tanana Valley watershed, adding to the same skills she learned and practiced in elementary school. Teslin submitted her ongoing work to the GLOBE International Virtual Science Symposium in 2024, and, as one of the top-performing submissions, was selected as the attendee for the North American Region to attend the 2024 GLOBE Student Experience at the Annual Meeting in Fredonia, New York. While in attendance, Teslin and her mentor teacher, Christi Buffington, were asked to lead the GLOBE hydrosphere training for the student experience participants on Lake Erie – a great example of the benefit of early skill development and experience for enhancing other students’ experiences through peer mentoring.
+This program is designed to be interactive. There are a variety of choices that you must make regarding the analysis and the display of results by using achoice box. A choice box has a descriptive word displayed and an arrow at the right of the box. To make a choice, click on the arrow, hold down and drag to make your selection. The current values of the design variables are presented to you in boxes. By convention, a light box with dark numbers is an input box and you can change the value of the number. A dark box with light numbers is an output box and the value is computed by the program. To change the value in an input box, select the box by moving the cursor into the box and clicking the mouse, then backspace over the old number, enter a new number, then hit theEnterkey on your keyboard.You must hit Enter to send the new value to the program.For most input variables you can also use a slider located next to the input box. Click on the slider bar, hold down and drag the slider bar to change values, or you can click on the arrows at either end of the slider. At any time, to return to the original default conditions, click the redResetbutton at the upper right of the program.
 
-As a senior in high school, Teslin attended the University of Alaska Fairbanks dual-credit North Star College program on the Troth Yeddha’ campus. Teslin’s previous GLOBE experience allowed the prerequisites for a 300-level Watershed Management course to be waived. After graduating, she chose to attend Linfield University, majoring in environmental science with a minor in biology, while also competing as a collegiate athlete in the pole vault. During her summer breaks, Teslin worked as a field intern with the TVWA in Alaska, which included mentoring Fairbanks Soil and Water Conservation District’s Youth for Habitat middle-schoolers in GLOBE water quality protocols, minnow trap installations, and streambank rehabilitation. When not rehabilitating streambanks, Teslin, as a GLOBE Educator, defined sites and assisted with training educators and youth in conducting water quality measurements as part of TVWA’s Adopt-A-Stream program. Recently, she received the national American Water Resources Association (AWRA) Richard A. Herbert Memorial Education Scholarship for Undergraduate Candidates, presented at the 2025 AWRA national conference, and was selected as a Class of 2026-2028 NOAA Hollings Scholar. Having just returned from a semester abroad in New Zealand studying climate change through Māori perspectives, she is now researching projects for her 10-week summer 2027 paid internship as part of the NOAA (National Oceanic and Atmospheric Administra]]></description>
+If you experience difficulties when using the sliders to change variables, simply click away from the slider and then back to it. If the arrows on the end of the sliders disappear, click in the areas where the left and right arrow images should appear, and they should reappear.
+
+The program screen is divided into three main parts:
+
+The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.]]></description>
   </item>
   <item>
-    <title>NASA Awards Moon Base Transportation Engineering Support Contract</title>
-    <link>https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/</link>
-    <guid>https://www.nasa.gov/news-release/nasa-awards-moon-base-transportation-engineering-support-contract/</guid>
-    <pubDate>Wed, 09 Dec 2026 21:58:09 +0000</pubDate>
-    <description><![CDATA[NASA has selected a.i. solutions Inc. to provide engineering and mission operations support to the Moon Base Transportation Office at the agency’s Kennedy Space Center in Florida. The office works with commercial providers to deliver the equipment and supplies needed to build and sustain the Moon Base.
+    <title>Hit Modeler Interactive Simulator</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:56:33 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-The Moon Base Transportation Engineering Support (TENS) award is a fixed-price, level-of-effort task order under the company’s existing One Acquisition Solution for Integrated Services Plus contract with the U.S. General Services Administration. The task order has a total potential value of approximately $45.8 million. The base period runs from Monday, Jan. 4, through Sept. 30, 2027. If NASA exercises all four one-year options and the final two-month option, work will continue through Nov. 29, 2031.
+With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the drag of an aircraft wing. The flight trajectory is determined by the initial velocity and the relative size of the drag and weight of the ball. We provide a page of results which you can use to check your calculations.
 
-Under TENS, engineers at NASA Kennedy will independently analyze how commercial spacecraft and their cargo will perform during launch and flight. They will review spacecraft designs and test results to help NASA assess whether a provider can meet the requirements for each delivery.
+You can select a baseball, a softball, or any ball that you describe by giving the diameter, weight and drag coefficient. The motion is two dimensional and you can study the trajectory of the ball at the ballpark of your choice, and with selected weather conditions. This page contains detailed instructions on the use of the sliders and buttons in the program.
 
-For information about NASA and agency programs, visit:
+This program is designed to be interactive, so you have to work with the program. There are a variety of choices which you must make regarding the analysis and the display of results by using achoice box. A choice box has a descriptive word displayed and an arrow at the right of the box. To make a choice, click on the arrow, hold down and drag to make your selection. The current values of the design variables are presented to you in boxes. By convention, a white box with black numbers is an input box and you can change the value of the number. A black box with yellow numbers is an output box and the value is computed by the program. To change the value in an input box, select the box by moving the cursor into the box and clicking the mouse, then backspace over the old number, enter a new number, then hit theEnterkey on your keyboard.You must hit Enter to send the new value to the program.For most input variables you can also use a slider located next to the input box. Click on the slider bar, hold down and drag the slider bar to change values, or you can click on the arrows at either end of the slider. At any time, to return to the original default conditions, click the orangeResetbutton at the lower left of the program.
 
-James GannonHeadquarters, Washington(202) 358‑1600james.h.gannon@nasa.gov
+If you experience difficulties when using the sliders to change variables, simply click away from the slider and then back to it. If the arrows on the end of the sliders disappear, click in the areas where the left and right arrow images should appear, and they should reappear.
 
-Kenna PellJohnson Space Center, Houston281-483-5111kenna.m.pell@nasa.gov]]></description>
+The program screen is divided into three main parts:
+
+The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.
+
+Please note: the simulation below is best viewed on a desktop computer. It may take a few minutes for the simulation to load.]]></description>
   </item>
   <item>
-    <title>NASA Upgrades Weather Models for Weeks, Months Ahead</title>
-    <link>https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/</link>
-    <guid>https://science.nasa.gov/earth/nasa-upgrades-weather-models-for-weeks-months-ahead/</guid>
-    <pubDate>Wed, 09 Dec 2026 20:41:16 +0000</pubDate>
-    <description><![CDATA[With a historically strong El Niño this winter, many people may have questions about their local weather outlook: Will it be rainier than normal in three weeks? How much will it cost to heat my home this year? NASA's newly upgraded modeling system uses satellite observations and a cutting-edge atmosphere-ocean model to help bridge a gap in our weather knowledge.
+    <title>Hit Modeler Weather Interactive Simulator</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:56:15 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-While 10-day weather forecasts and long-term climate projections are common tools, less known is the forecast window spanning a few weeks to months out. This mid-range period is important for decisions ranging from agriculture and energy demand to infrastructure planning and insurance, but it's so difficult to predict that meteorologists have a term for it: the forecasting desert.
+With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the drag of an aircraft wing. The flight trajectory is determined by the initial velocity and the relative size of the drag and weight of the ball. We provide a page of results which you can use to check your calculations.
 
-"The first thing they tell you in meteorology graduate school is that you can't predict the weather more than two weeks in advance," said Lesley Ott, a research meteorologist at NASA's Goddard Space Flight Center in Greenbelt, Maryland. "But the scientific community sees hope in predicting the risk of extreme events and broad, unusual patterns that can enable planning beyond weather forecasting timescales."
+The motion is two dimensional and you can study the trajectory of the ball with selected weather conditions. This page contains instructions on the use of the buttons in the program.
 
-Enter the Subseasonal to Seasonal (S2S) modeling system, which produces forecasts for this mid-range period. The key to extending these predictions lies in the ocean and other parts of Earth's system that change more slowly than the atmosphere. Warm ocean waters, wet or dry soils, and reservoirs of mountain snow can influence weather weeks to months later, providing clues into the factors that control future weather. NASA satellites track these conditions, providing the information modelers use to improve predictions. The agency shares its S2S projections with researchers at the National Oceanic and Atmospheric Administration and universities, who combine predictions from several centers when developing official forecasts.
+This simulator is designed to be interactive, so you have to work with the program. All input for this version of the program is made withbuttons. To operate a button, use your mouse to move the cursor over the button, then left click on the mouse to “push” the button. The current values of variables are presented to you in boxes. A black box with cyan numbers are inputs to the program which are set by the selected buttons. A white box with black numbers is an output box and the value is computed by the program.
 
-Meteorologists expect this year'sstrong El Niñoto bring more record-breaking precipitation patterns, floods, droughts, and marine heatwaves. As concentrated ocean heat influences global weather patterns,NASA's S2S modelhelps forecasters anticipate unusual winter precipitation and temperature patterns that will affect water availability for crops, as well as pollution levels, storms, and wildfire risks worldwide.
+The program screen is divided into two parts:
 
-At NASA Goddard, researchers like Ott and Andrea Molod, a NASA scientist who leads development of the S2S model, use satellites and other observations to build a picture of the atmosphere, ocean, land, and ice. Supercomputers then simulate how those parts of the Earth system may change. NASA scientists run multiple S2S simulations with slightly different starting conditions to make predictions from a few weeks to months in advance. The scientists recently upgraded to a new version, which features better characterization of ice melt runoff, precipitation, salinity, and ocean bathymetry, all of which more realistically simulate how the ocean and atmosphere interact.
+The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.
 
-"The memory in the Earth system lives in the ocean," Molod said. A stretch of unusually warm water can persist for months, influencing winds and rainfall.Salinityhelps determine how readily surface water mixes with the water below, which affects how much heat stays near the surface.
-
-This year, surface waters in the tropical Pacific are warming and producing El Niño weather patterns. In November, El Niño already was underway as S2S data was projecting wetter-than-usual conditions across much of the southern United States. This winter's El Niño will be a test of the latest version of the S2S model.
-
-Water on and beneath land is a key feature of the S2S model, according to Sujay Kumar, a NASA Goddard scientist. The amount of rain falling on wet or dry soil can produce different amounts of runoff, and snow already on the ground can influence water supplies months later.
-
-To track how much water will end up in rivers, soil, and underground reservoirs, Kumar and his team combined NASA's S2S predictions withsatellite measurementsof rainfall, soil moisture, and groundwater. They used this combination of information to drive an advanced hydrology model, which provided additional detail to water resource managers.
-
-The finer detail in atmospheric, ocean, and land conditions helps NASA better represent intense moisture bands known as atmospheric rivers, which can carry heavy rain to the West Coast. The team is now testing how well the new system captures where those storms reach land and how much they contribute to the season's rainfall.
-
-ThroughNASA's POWER(Prediction of Worldwide Energy Resources) and WADE (Weather Analysis and Diagnostic Evaluation) projects, scientists are piloting the use of S2S in applications for extreme weather planning. In an initial pilot project, for example, researchers used the updated S2S system to revisit the February 2021 Texas cold snap, when a prolonged freeze left millions without electricity. In forecasts starting three weeks before the event, the pre]]></description>
+Please note: the simulation below is best viewed on a desktop computer. It may take a few minutes for the simulation to load.]]></description>
   </item>
   <item>
-    <title>NASA Invites Media to Artemis III Short Stack Tanking Test</title>
-    <link>https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/</link>
-    <guid>https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/</guid>
-    <pubDate>Wed, 09 Dec 2026 19:47:42 +0000</pubDate>
-    <description><![CDATA[Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida. This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following its successful Artemis II mission in April.
+    <title>Forces on a Soccer Ball</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:52:55 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-The short stack consists of the core stage and twin solid rocket boosters without an upper stage or Orion spacecraft. NASA is targeting rollout no earlier than Monday, Dec. 28. During rollout, the rocket will travel from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. Media can capture imagery of the rocket during rollout and cover tanking test activities.
+When a soccer ball iskickedthe resulting motion of the ball is determined byNewton’s laws of motion. From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces. A force may be thought of as a push or pull in a specific direction; a force is a vector quantity. If the initial velocity and direction are known, and we can determine the magnitude and direction of all the forces on the ball, then we can predict the flight path using Newton’s laws.
 
-Credentialing is open to United States media. The application deadline is 11:59 p.m. EST, Tuesday, Dec. 15. All accreditation requests must be submitted online at:
+This slide shows the three forces that act on asoccer ballin flight. The forces are shown in blue and include theweight,drag, andlift or side force. Lift and drag are actually two components of a singleaerodynamic forceacting on the ball. In the figure, the ball is moving from the upper right to the lower left (in perspective), as indicated by the red arrow.Dragacts in a direction opposite to the motion, whileliftacts perpendicular to the motion. Let’s consider each of these forces separately.
 
-Media will receive a confirmation email, if approved. NASA’smedia accreditation policyis available online. For questions about accreditation, or to request special logistical support, email:KSC-Media-Accreditat@mail.nasa.gov. For other questions, please contact NASA’s Kennedy Space Center newsroom at: 321-867-2468.
+Weightis a force that is always directed toward the center of the earth. In general, themagnitudeof the weight depends on the mass of an object as determined by Newton’s law of gravitation. By rule, the weight of a major league soccer ball is one pound. A soccer ball is hollow and inflated with high pressure air, so the weight is distributed around the outside of the ball. But we can often think of the weight as collected and acting through a single point called thecenter of gravity.The center of gravity is the average location of the weight of an object. To first order, the center of gravity for a soccer ball is located at the exact center of the ball. In flight, the ballrotatesabout thecenter of gravity. Newton’s laws of motion describe thetranslationof the center of gravity.
 
-During the tanking test, launch teams will demonstrate countdown and tanking procedures by loading the core stage with liquid hydrogen and liquid oxygen propellants. Teams will count down to a planned hold point approximately 30 seconds before launch, drain propellants from the core stage, and then perform additional countdown demonstrations.
+As the ball moves through the air, the air resists the motion of the ball and the resistance force is calleddrag. Drag is directedalong and opposedto the flight direction. In general, there are manyfactorsthat affect the magnitude of the drag force including theshapeandsizeof the object, the square of thevelocityof the object, and conditions of the air; particularly, thedensityandviscosityof the air. Determining the magnitude of the drag force is difficult because it depends on thedetailsof how the flow interacts with the surface of the object. For a soccer ball, this is particularly difficult because stitches are used to hold the ball together. So the surface of the ball is not smooth. During the recent World Cup, 2010, grooves were added to the surface of the ball in an attempt to make the surface more uniform. To determine the magnitude of the drag, aerodynamicists normally use a wind tunnel to measure the drag on a model. For a soccer ball, thedragcan be determined experimentally by throwing the ball at a measured speed and accurately measuring the change in velocity as the ball passes between two points of known distance.
 
-NASA also will evaluate the performance of newly manufactured and installed liquid hydrogen and liquid oxygen quick-disconnect interfaces following lessons learned from previous Artemis missions. The upgraded hardware is designed to improve tanking operations by reducing the risk of hydrogen leaks.
+Lift is the component of the aerodynamic force that is perpendicular to the flight direction. Airplane wings generateliftto overcome the weight of the airplane and allow the airplane to fly. Arotating cylinderand aspinning ballalso generate aerodynamic lift. Like the drag, the magnitude of the lift depends on severalfactorsrelated to the conditions of the air and the object, and the velocity between the object and the air. For a spinning ball, thespeed of rotationaffects the magnitude of the aerodynamic force. The direction of the force is perpendicular to the axis of rotation as noted on the figure.
 
-During Artemis III, the SLS rocket will launch the Orion spacecraft and its crew, comprised of NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA (European Space Agency) astronaut Luca Parmitano, to low Earth orbit. After Orion systems checkouts, the spacecraft will, for the first time, demonstrate rendezvous and docking capabilities with test versions of commercial human landing systems in development by Blue Origin and SpaceX. This is a critical test before these systems are ready for joint missions to the Moon.
+The orientation of the axis of rotation can be varied depending on how the ball is kicked. If the axis is vertical, the lift force is horizontal, and the ball can be made tocurveto one side. In soccer this is called “bending” the kick. If the axis is horizontal, the lift force is vertical, and the ball can be made to dive or loft depending on the direction of rotation.
 
-As part of a Golden Age of innovation and exploration, NASA will send Artemis astronauts on increasingly difficult missions at the lunar South Pole to explore more of the Moon than ever before. In addition to providing economic benefits and advancing scientific discovery through its Moon missions, NASA will establish an enduring human presence on the lunar surface and build on the agency’s foundation for the first crewed mission to Mars.
-
-Learn more about the Artemis III mission:
-
-https://www.nasa.gov/mission/artemis-iii/
-
-Amber JacobsonHeadquarters, Washington202-358-1600amber.c.jacobson@nasa.gov
-
-Tiffany FairleyKennedy Space Center, Fla.321-867-2468tiffany.l.fairley@nasa.gov]]></description>
+The surface roughness of a soccer ball introduces some additional complexity in the determination of lift and drag. For any object, the aerodynamic force acts through thecenter of pressure. The center of pressure is the average location of the aerodynamic forces on an object. For an ideal, smooth ball, symmetry considerations place the center of pressure at the center of the ball along with the center of gravity. But a soccer ball in flight is neither smooth nor symmetric because of the stitches. So, the center of pressure for a soccer ball moves slightly about the center of the ball with time, depending on the orientation of the stitches. The time-varying aerodynamic force causes the ball to move erratically. This motion is also the source of the “dancing” knuckleball in major league baseball that confuses both batters and catchers alike. To account for the complexities when making predictions of the lift, aerodynamicists make anideal predictionusing theory, and then correct the prediction using experim]]></description>
   </item>
   <item>
-    <title>NASA’s Chandra Confirms Record-Breaking Black Hole Pair</title>
-    <link>https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/</link>
-    <guid>https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/</guid>
-    <pubDate>Wed, 09 Dec 2026 19:46:11 +0000</pubDate>
-    <description><![CDATA[Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday.
+    <title>Ideal Flow Around a Spinning Ball</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/</guid>
+    <pubDate>Fri, 11 Dec 2026 12:52:37 +0000</pubDate>
+    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-These cosmic giants appear to be only 570 light-years apart, which is the smallest separation of any confirmed black hole pair at its distance, when the universe was about 2 billion years old. The system containing these close black holes is called MG B2016+112.
+All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning ball. Summarizing the results, the amount of force generated by a spinning ball depends on the amount of spin, the velocity of the ball, the size of the ball, and the density of the fluid.
 
-These results are published in two related papers in The Astrophysical Journal and The Astrophysical Journal Letters: one focused onChandra data, and the other concentrated on data taken by the Very Large Telescope’s Multi Unit Spectroscopic Explorer(MUSE).
+The figure shows a view of the flow as if we were moving with the ball. The ball appears stationary, and the flow moves from left to right. As the ball spins, the air near the surface of the ball moves with the surface of the ball. If there was no free stream flow and the ball was stopped and spinning, there would be circular flow around the ball which would match the speed of rotation at the surface and die away to nothing far from the ball. When the free stream flow is added to this circular flow, the resulting flow has a net turning and produces a force. On the figure the ball spins counterclockwise, so the free stream flow over the top of the ball is opposed by the circular flow; the free stream flow below the ball is assisted by the circular flow. In the figure we can see that the streamlines around the ball are distorted because of the spinning. The net turning of the flow has produced a downward force.
 
-“Finding these very close supermassive black holes in the young universe is vital,” said Dan Schwartz of the Center for Astrophysics | Harvard & Smithsonian (CfA), who led the Chandra paper. “It gives us clues about how quickly these black holes and the galaxies they inhabit grew, and how they interacted with each other.”
+The left window shows a view of a ball placed in a flow of air. The ball is a foot in diameter and it is moving 100 miles an hour. You can spin the ball by using the slider below the view window or by backspacing over the input box, typing in your new value and hitting theEnterkey on the keyboard. On the right is a graph of the lift versus spin. The red dot shows your conditions. Below the graph is the numerical value of the lift. You can display either the lift value (in English or Metric units) or the lift coefficient by using the choice buttons surrounding the output box. select the choice button and select from the drop-menu.
 
-It is impossible to separate such close pairs of supermassive black holes at this enormous distance even with the most powerful telescopes by themselves. The investigations were possible only by using “gravitational lensing” and viewing the X-ray emission through a natural magnifying glass. This happens when a large intervening mass splits the light from a distant source and creates multiple brighter and magnified images.
+Notice that spinning the ball clockwise generates a positive value for lift, while spinning the ball counter-clockwise generates a negative value of lift. For a clockwise spin, with flow from left to right, the ball would rise. For a counter-clockwise spin, the ball would move downward.
 
-Previously, astronomers found evidence for at least one supermassive black hole in MG B2016+112. Then in 2021, Schwartz’s team used Chandra data toreport evidence fortwo objects in MG B2016+112 producing X-rays. However, it was conceivable that the second object was a magnified jet from the known supermassive black hole.
+As the force acts on the ball, it is deflected along it’s flight path. If the ball is always spinning, the force is continuous and the ball is deflected along a circular arc. The mathematical details of the ball’s trajectory are given on a separate slide.
 
-Much deeper Chandra data obtained by Schwartz and collaborators now shows that the X-ray output of the second object can only be explained by a second supermassive black hole that is heavily obscured by gas. Combined with the MUSE data, the teams concluded that there are two growing supermassive black holes in very close proximity.
-
-“Our work gives definitive proof that the system contains two supermassive black holes,” said co-author Julia Sisk-Reynes, formerly at CfA and currently at the University of Maryland Baltimore County. “We think that two large galaxies, each with its own supermassive black hole, collided and merged. Their supermassive black holes each tend to sink toward the center of the merged galaxy.”
-
-“We think gravity from surrounding stars and gas has tugged on the black holes, so they are forced closer together,” said co-author Anna Barnacka, also of CfA. “We don’t know if this will continue, but our result does show that this effect has brought the black holes to a smaller separation than ever seen before at this distance.”
-
-Even though these black holes are extremely close on cosmic scales, they are not bound to each other by gravity yet. To become locked together and more likely to keep spiraling inward, they would need to be much less than 100 light-years apart. If the separation then continued to shrink, the pair of black holes may eventually become so close that they produce gravitational waves as they orbit, before they inevitably merge to produce a single, larger black hole. This process may take about two billion years.
-
-The new results from MUSE, in an analysis co-led by Sisk-Reynes and Jianghao Huyan, from the University of South Carolina and Nanjing University in China, suggest that the two supermassive black holes each have at least ten million times the mass of the Sun.
-
-“This work is important for understanding the dynamical evolution of supermassive black holes when galaxies in the young universe merge,” said Adi Foord from the University of Maryland, Baltimore County, a co-author of the MUSE paper. “These are one-of-a-kind observations that have allowed us to image the environment around each supermassive black hole separately, which would have been impossible without gravitational lensing.”
-
-Even though the phenomenon of gravitational lensing is rare, new missions and facilities like NASA’s Nancy Grace Roman Space Telescope, the National Science Foundation-Department of Energy Vera C. Rubin Observatory, ESA’s (European Space Agency’s) Euclid mission, and the Square Kilometer Array are all expected to find many more systems like MG B2016+112. Astronomers can combine those new discoveries with the X-ray capabilities of a telescope like Chandra to uncover the true nature of these systems.
-
-NASA's Marshall Space Flight Center in Huntsville, Alabama, manages the Chandra program. The Smithsonian Astrophysical Observatory's Chandra X-ray Center controls science operations from Cambridge, Massachusetts, and flight operations from Burlington, Massachusetts.
-
-Read more from NASA’s Chandra X-ray Observatory
-
-To learn more about NASA’s Chandra mission, visit:
-
-An artist's illustration shows two closely spaced superma]]></description>
+Be particularly aware of the simplifying assumptions that have gone into this analysis. The type of flow field shown in the figure is called anideal flow field. We have produced the ideal flow field by superimposing the flow field from an ideal vortex centered on the ball with a uniform free stream flow. There is no viscosity in this model, no boundary layer on the ball, even though viscosity is the real origin of the circulating flow! In reality, the flow around a spinning ball is very complex because of the boundary layer growth and transition. In addition, the flow off the rear of the ball is normally separated and can even be unsteady. BUT, the simplified model helps us to determine the important parameters and the dependence of the lift force on the value of the parameters. To obtain an accurate value for the force, engineers typically use a lift coefficient that is determined experimentally and accounts for the details that are too complex to model in the analysis.]]></description>
   </item>
 </channel>
 </rss>
