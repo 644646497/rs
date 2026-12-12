@@ -4,234 +4,194 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Fri, 11 Dec 2026 13:01:41 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 12 Dec 2026 09:00:32 GMT</lastBuildDate>
   <item>
-    <title>Forces on a Baseball</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-baseball/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:59:54 +0000</pubDate>
-    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
+    <title>APOD: 2026 December 12 – Phaethon’s Brood</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/</guid>
+    <pubDate>Sat, 12 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
 
-When a baseball is thrown or hit, the resulting motion of the ball is determined byNewton’s laws of motion. From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces. A force, which is a vector quantity, may be thought of as a push or pull in a specific direction. If the initial velocity and direction are known, and we can determine the magnitude and direction of all the forces on the ball, then we can predict the flight path using Newton’s laws.
-
-There are three forces that act on a baseball in flight.  The forces are theweight,drag, andlift. Lift and drag are actually two components of a single aerodynamic force acting on the ball.Dragacts in a direction opposite to the motion, andliftacts perpendicular to the motion. Let’s consider each of these forces separately.
-
-Weight is a force that is always directed toward the center of the earth. In general, the magnitude of the weight depends on the mass of an object as determined by Newton’s law of gravitation. By rule, the weight of a major league baseball is 5 ounces. A baseball is made with a solid core, a string wrapping around the core, and a stitched covering, so the weight is distributed throughout the ball. But we can often think of the weight as collected and acting through a single point called the center of gravity. The center of gravity is the average location of the weight of an object. To first order, the center of gravity for a baseball is located at the exact center of the ball. In flight, the ball rotates about the center of gravity. Newton’s laws of motion describe the translation of the center of gravity. The physics describing the rotation, translation, weight and center of gravity of a baseball is the same for any ball. A softball is larger and slightly heavier than (6.25 ounces) than a baseball. So the trajectory of a batted softball will be similar, but not the same as a batted baseball. In the software described below, the student can vary the type of ball to see the difference that weight produces in the flight of a ball.
-
-Strictly speaking, the weight of the ball should not be specified in ounces. The ounce(oz.) is a measure of mass and not of weight. Weight is a force, mass times acceleration, and is not equal to the mass of an object. The pound is a measure of force. Unfortunately, people often use the units for weight and mass interchangeably; the assumption being that we are talking about the weight at the surface of the Earth where the acceleration is a constant (32.2 ft/sec^2 or 9.8 m/sec^2). So when the rule states that the ball weighs 5 oz, it should more correctly specify that the weight is 5/16 lb. At NASA, we have to be very careful of the distinction between mass and weight. On Mars, the mass of a baseball is the same as on Earth. But since the gravitational acceleration on Mars is 1/3 that of the Earth, the weight of a baseball on Mars is only 5/48 lb.
-
-As the ball moves through the air, the air resists the motion of the ball and the resistance force is called drag. Drag is directedalong and opposedto the flight direction. In general, there are many factors that affect the magnitude of the drag force including the shape and size of the object, the square of the velocity of the object, and conditions of the air; particularly, the density and viscosity of the air. Determining the magnitude of the drag force is difficult because it depends on the details of how the flow interacts with the surface of the object. For a baseball, this is particularly difficult because the stitches used to hold the ball together are not uniformly or symmetrically distributed around the ball. Depending on the orientation of the ball in flight, the drag changes as the flow is disturbed by the stitches. To determine the magnitude of the drag, aerodynamicists normally use a wind tunnel to measure the drag on a model. For a baseball, the drag can be determined experimentally by throwing the ball and accurately measuring the change in velocity as the ball passes between two points of known distance. A softball is slightly larger than a baseball, so the magnitude of the drag force will be different for a softball. Students can use the software mentioned below to study these differences.
-
-Lift is the component of the aerodynamic force that is perpendicular to the flight direction. Airplane wings generate lift to overcome the weight of the airplane and allow the airplane to fly. A rotating cylinder and a spinning ball also generate aerodynamic lift. Like the drag, the magnitude of the lift depends on several factors related to the conditions of the air and the object, and the velocity between the object and the air. For a spinning ball, the speed of rotation affects the magnitude of the aerodynamic force and the direction of the force is perpendicular to the axis of rotation.
-
-The orientation of the axis of rotation can be varied by the pit]]></description>
+Explanation:Based on its well-measured orbit,3200 Phaethon(sounds like FAY-eh-thon) is recognized as the source of the meteoroid stream responsible for the annualGeminid Meteor Shower. Even though most meteor shower parents are comets, 3200 Phaethon is a known andclosely tracked near-Earth asteroidwith a 1.4 year orbital period.Rocky and sun-baked, itsperihelion or closestapproach to the Sun is well within the orbit of innermost planet Mercury. In this telescopic field of view, the asteroid's rapid motion against background stars of the heroic constellation Perseus left a short trail during the two minute total exposure time. The faint parallel streaks of its meteoric children flashed much more quickly across the scene. The family portrait was recorded near the Geminid meteor shower's very active peak on 2017 December 13. That was just three days before3200 Phaethon'shistoricclose approachto planet Earth. This year, the night of December 13/14 should again see the peak of the Geminid Meteor Shower. But the next similar close approach of 3200 Phaethon to our fair planet isn'texpected until 2093.Watch:Geminid Meteor ShowerTomorrow's picture:meteor MAGIC]]></description>
   </item>
   <item>
-    <title>Drag on a Baseball</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/drag-on-a-baseball/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:58:56 +0000</pubDate>
+    <title>Historical Wind Tunnel Gallery</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/</guid>
+    <pubDate>Fri, 11 Dec 2026 19:22:28 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-As an object moves through the air, the air resists the motion of the object. This resistance is calledaerodynamic drag. Drag is present on all objects moving through the air from airliners to baseballs. Drag is the component of the aerodynamic force that is aligned and opposite to the flight direction. On this page we will discuss some of the details of the drag on a baseball.
+As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.
 
-The details of how a moving baseball creates drag are fairly complex. If we move with an object through the air, the object appears to stand still and the air moves past the object at the speed of the object. Next to the surface of the object, the molecules of the air stick to the surface, as discussed in the properties of air slide. This thin layer of molecules pulls on the surrounding flow of air. The relative strength of the inertial (momentum) and viscous forces in the flow determines how the flow moves around the object and the value of the drag of the object. The ratio of the inertial force to the viscous force is called the Reynolds number. The equation for the Reynolds number is:
-
-whereρis the air density ,Vis the velocity,bis the radius of the ball, andμis the air viscosity. If the value of the Reynolds number is very low (~100), the viscous forces dominate the inertial forces and thick laminar boundary layers are formed on the surface of the object. If the Reynolds number is very large (~ 107), the inertial forces dominate the viscous forces and the boundary layer is thin.
-
-Unfortunately, the state of the boundary layer is not the only factor that determines the drag on an object. Size , shape , and atmospheric conditions also affect the value of the drag. To predict the value of drag, aerodynamicists use the drag equation:
-
-whereDis the drag,Ais the cross-sectional area, andCdis the drag coefficient a number that represents all of the complex factors affecting drag. Drag coefficients for a specific object are determined experimentally using a model in a wind tunnel.
-
-For flow past a ball, determining the drag coefficient gets a little more confusing. The drag on a ball is being generated by the boundary layer separating from the back of the ball. As the flow separates, it creates a viscous wake behind the ball. A large, wide wake generates a large amount of drag; a thin wake produces less drag. The thickness of the wake, and thedrag on the ball, depends on the conditions in the boundary layer which, as we have seen, depends on the Reynolds number. For the graph on the right of the figure, we show some experimental data for a smooth ball (in blue). The drag coefficient has a high value at low Re values, then drops down to a lower value from which it continues to increase with increasing Re. The interpretation of the curve is that, at lower Re values, the boundary layer is laminar and the wake is thick. As Re increases, the boundary layer transitions to turbulent, which initially produces a thinner wake, but with increasing speed and Re, the wake thickens and the drag increases.
-
-A baseball has a diameter of 2.9 inches (radius = .12 feet). Atmospheric density and viscosity are given on the aerodynamic properties page. For a baseball thrown at 100 mph at sea level on a standard day, the value of the Reynolds number is approximately:
-
-From the curve for a smooth ball, this relatively low Reynolds number value would indicate that the flow in the boundary layer is laminar, and the drag coefficient would be high. For a smooth ball, the drag coefficient is approximately:
-
-But we know that a baseball is not a smooth ball. The stitches on the ball produce surface roughness that disturbs the boundary layer, causing the boundary layer to transition at a lower value of the Reynolds number than for a smooth ball. We show a second dashed line on the graph that is more representative of a rough surfaced baseball. From this graph, the value of the drag coefficient for a baseball is approximately:]]></description>
+Under the direction of Project Lead the Way Aerospace Engineering Teacher John Mackin, students at Kirkwood High School in Kirkwood, MO. have tested a variety of airfoil shapes in their wind tunnel.]]></description>
   </item>
   <item>
-    <title>Fly Ball Results</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fly-ball-results/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:58:37 +0000</pubDate>
+    <title>Basic Object Motion</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:05:34 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-Above is a table of calculations made using theHit Modeler Interactive Simulator.  You can use these results to check your version of the program.
+We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways. An object translates, or changeslocation, from one point to another. And an object rotates, or changes itsattitude. In general, the motion of any object involves both translation and rotation. The translations are in direct response to external forces. The rotations are in direct response to external torques or moments (twisting forces).
 
-Each case uses a 100 mph hit angled at 45 degrees which is typical for a big league ball player. The first case was run by setting the drag coefficient to 0.0 to model a ballistic trajectory. Without any aerodynamic drag, the ball flies 669 feet. Obviously, aerodynamics must be very important because we don’t see any 670 foot home runs in the majors!
+The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the aerodynamic forces which affects the translation. To understand and describe the motion of an aircraft, we usually try to break down the complex problem into a series of easier problems. We can, for instance, assume that the aircraft translates from one point to another as if all the mass of the aircraft were collected into a single point called the center of gravity.
 
-The second case is a reference case. We set the location to Cleveland on an Average Day; 60 degrees F, 29 inches of mercury pressure, no wind, and a drag coefficient of .3. For this set of conditions, the ball flies 378 feet. Much more realistic than the ballistic flight.
-
-The third case looks at the effect of temperature. We set the atmospheric input to Hot Day. 90 degrees F. All other variables are the same as the reference. The ball now flies 387 feet. We gain 9 feet on the average day because with increased temperature, the density goes down and therefore the drag is reduced.
-
-The second case is a reference case. We set the location to Cleveland on an Average Day; 60 degrees F, 29 inches of mercury pressure, no wind, and a drag coefficient of .3. For this set of conditions, the ball flies 378 feet. Much more realistic than the ballistic flight.
-
-The fourth case also looks at temperature. We set the atmospheric input to Cold Day, 35 degrees F. All other variables are the same as the reference. The ball now flies only 370 feet. We loose 8 feet to the average day because with decreased temperature, the density goes up and therefore the drag increases.
-
-The fifth case looks at the effect of pressure. We set the day to an average day, then select “Specify” and enter 28 inches of mercury in the pressure input. The ball flies 384 feet. We gain 6 feet on the reference conditions because with decreased pressure, the density is decreased and the drag is reduced.
-
-The sixth case looks at the effect of wind velocity. We set the atmospheric conditions to Average Day and all other conditions the same as the reference. We then change the wind velocity to 5 mph. The ball flies 417 feet with the wind at the back of the hitter. Wind is very important.
-
-The seventh case looks at wind in the batters face. Conditions are set equal to the reference conditions and then the wind is set to -5 mph. The ball only flies 338 feet.
-
-The eighth and final case looks at the special conditions that exist at Coors Field in Denver. We reset the wind to 0.0, pick an average day, and change the location to Denver. Denver is the “mile high city” with atmospheric pressure at only 24 inches of mercury. The ball flies 405 feet. The same hit in Cleveland only goes 378 feet. The reduced pressure and density in Denver has reduced the aerodynamic drag, so the ball flies much farther.]]></description>
+We can describe the motion of the center of gravity by using Newton’s laws of motion. There are four forces acting on the aircraft; the lift, drag, thrust, and weight. Depending on the relative magnitudes and directions of these forces, the aircraft climbs (increases in altitude), dives (decreases in altitude), or banks (rolls to one side and turns). The magnitude of the aerodynamic forces depends on the attitude of the aircraft during the translations. The attitude depends on the rotations about the center of gravity. A rotation is caused by a force being applied, at some distance from the center of gravity. When the aircraft is trimmed, rotations caused by several forces are balanced and the aircraft does not rotate.]]></description>
   </item>
   <item>
-    <title>Curveball Trajectory</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curveball-trajectory/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:58:20 +0000</pubDate>
+    <title>Motion of Free Falling Object</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:04:57 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning baseball. The details of how the force is generated are fairly complex, but the magnitude of the forceFdepends on the radius of the ballb, the spin of the balls, the velocityVof the pitch, the densityrho (ρ)of the air, and an experimentally determined lift coefficientCl.
+An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because of the action of gravity is said to befree fallingand its motion is described by Newton’s second law of motion. With algebra we can solve for theaccelerationof a free falling object. The acceleration is constant and equal to the gravitational accelerationgwhich is 9.8 meters per square second at sea level on the Earth. The weight, size, and shape of the object are not a factor in describing a free fall. In a vacuum, a beach ball falls with the same acceleration as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time using the following equations.
 
-\[\LARGE F=Cl\cdot\left(4\cdot\mathrm\pi^2\cdot b^3\cdot s\cdot\mathrm\rho\cdot V\right)\cdot\frac43\ \]
+whereais the acceleration,Vis the velocity, andXis the displacement from an initial location. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with describing the motion of the object is more complex.
 
-where pi (π) is the number 3.14159 .. the ratio of the circumference to the diameter of a circle.
+Here is a table of calculated acceleration (meters per second squared), velocity (meters per second), and displacement (meters) at 1 second intervals.
 
-As the force acts on the ball, it is deflected along its flight path. If we neglect the viscous forces on the ball, which slow it down and change the magnitude and direction of the force, we have a constant force always actingperpendicular(at a right angle) to the flow direction. The resulting flight path is a circular arc. On the figure, we see the trajectory of the baseball as it moves from the pitching mound to the plate from right to left. Each white dot is the location of the ball at .05 second intervals. It gets to the plate pretty fast! The radius of curvatureRof the flight path depends on the velocityVof the pitch and the accelerationaproduced by the side force.
+Notice that the acceleration is a constant, the velocity increases linearly, and the location increases quadratically.
 
-We can determine this acceleration fromNewton’s second lawof motion using the force for a spinning ball and the mass (m) of the baseball (5 oz.).
+The remarkable observation that all free falling objects fall at the same rate was first proposed byGalileo,nearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend. However, if the experiment had been attempted, he would have observed that one ball hit before the other! Falling cannon balls are not actually free falling – they are subject to air resistance and would fall at different terminal velocities.
 
-Since the radius of curvature depends on the force, all the factors that affect the force will also affect the trajectory. Collecting all the information into one equation:
-
-\[\LARGE R=\frac{3\cdot m\cdot V}{16\cdot Cl\cdot\rho\cdot s\cdot b^3\cdot\mathrm\pi^2}\ \]
-
-We can use this equation to make some predictions about the trajectory of a spinning ball. Higher spinsproduces a smaller radius of curvatureRand a sharper curve. Higher velocityVproduces a larger radius of curvature and a straighter curve. A ball with a smaller mass, like a ping-pong ball, has a lower radius of curvature and curves more. At higher altitudes, the densityrho (ρ)is lower producing a larger radius of curvature and a straighter path. It’s very hard to make a ball curve on Mt. Everest, no matter how much it spins. That is good for golfers and bad for baseball pitchers.The altitude effect helps to explain the high batting averages and poor earned run averages for the Colorado Rockies who play 81 games a year at a high altitude ball park. It is much harder to throw a curve ball at Coors Field than at Dodger Stadium.
-
-Knowing the radius of curvature and the distance from the pitching mound to home plate, we can also calculate the distance that the ball is deflected (Yd) along the flight path.
-
-Here we have a sketch of the geometry of the pitch. There is aright triangleformed by the radius of curvatureR, the distance to the plateDat the top, and the radius of curvature minus the deflection distanceR – Ydon the right. We can then use the Pythagorean Theorem to relate the sides of this triangle:
-
-\[\LARGE  R^2= D^2+\left( R-{ Y}_{ d}\right)^2\ \]
-
-\[\LARGE  R^2- D^2=\left( R-{ Y}_{ d}\right)^2\ \]
-
-\[\LARGE \sqrt{ R^2- D^2}= R-{ Y}_{ d}\ \]
-
-The pitcher can release the ball at different distances from the center of the plate (Yp). The difference between Ypand Ydwill give the final location of the pitch relative to the center of the plate.]]></description>
+NASA STEM Opportunities and Activities For Students]]></description>
   </item>
   <item>
-    <title>Baseball Motion Interactive Simulator</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/baseball-motion-curveball-interactive/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:57:12 +0000</pubDate>
+    <title>Free Fall without Air Resistance</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:04:40 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-With this simulator you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the lift and drag of an aircraft wing.
+An object thatfalls through a vacuumis subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the weightWto be equal to the mass of the objectmtimes the gravitational accelerationg:
 
-This program is designed to be interactive, so you have to work with the program. There are a variety of choices which you must make regarding the analysis and the display of results by using achoice box. A choice box has a descriptive word displayed and an arrow at the right of the box. To make a choice, click on the arrow, hold down and drag to make your selection. The current values of the design variables are presented to you in boxes. To change the value in an input box, select the box by moving the cursor into the box and clicking the mouse, then backspace over the old number, enter a new number, then hit theEnterkey on your keyboard.You must hit Enter to send the new value to the program.For most input variables you can also use a slider located next to the input box. Click on the slider bar, hold down and drag the slider bar to change values, or you can click on the arrows at either end of the slider. At any time, to return to the original default conditions, click the redResetbutton at the upper right of the program.
+the value ofgis 9.8 meters per square second on the surface of the earth. The gravitational accelerationgdecreases with the square of the distance from the center of the earth. But for many practical problems, we can assume this factor to be a constant. An object that moves because of the action of gravity alone is said to befree falling. If the object falls through the atmosphere, there is an additional drag force acting on the object and the physics involved with the motion of the object is more complex.
 
-If you experience difficulties when using the sliders to change variables, simply click away from the slider and then back to it. If the arrows on the end of the sliders disappear, click in the areas where the left and right arrow images should appear, and they should reappear.
+The motion of any moving object is described by Newton’s second law of motion, forceFequals massmtimes accelerationa:
 
-The program screen is divided into two main parts:
+We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:
 
-Beginning on the left, you must specify the the speed of the pitch, the spin on the ball, and the orientation of the axis of the spin. As mentioned above, if the spin axis is vertical (angle equals zero), the aerodynamic force is purely side to side. If the axis is horizontal (angle equal to +/- 90 degrees), the side force lifts or dives the ball, depending on the direction of rotation (+/- value of spin). For values between zero and ninety degrees you get both a horizontal and a vertical component of the aerodynamic force. You can be a right hander pitcher or a lefty by clicking on the round buttons below the spin axis inputs. The direction of rotation is reversed between righty and lefty. In the lower left, we see some colored buttons. The green “PITCH” button throws the ball. The blue “Save” button can be used to freeze the graphics of a completed pitch for comparison with a later pitch. The white “Clear” button erases all the graphics and prepares you for the next pitch. When you click on the “PITCH” button, the ball is thrown and the boxes below the buttons record the time, speed, and magnitude of the forces during the flight of the ball. The orange “Reset” button can be used at any time to return the program to its initial conditions.
+For a free falling object, thenet external forceis just the weight of the object:
 
-Moving to the right lower half of the screen, we find the inputs needed to specify the point on the pitcher’s mound from which youreleasethe ball, and theangleat which you release the ball. A small arrow on the ball in the graphics window will help you determine these values. And the red stitches on the ball shows the direction and rate of spin. You can vary the height and the vertical angle of release, and the side distance and angle from the center of the pitcher’s rubber. Below theReleaseinputs are some choice buttons to select the stadium location and the weather conditions. Changing the stadium location changes the atmospheric conditions. The default weather conditions are anAverage Dayat the selected stadium. The average is based on an NASA model of the atmosphere and how the pressure and temperature change with altitude. For the average day, we have the temperature set to 59 degrees at each stadium. AHot Daysets the temperature to 89 degrees, and aCold Daysets the temperature to 35 degrees. You can change all of the atmospheric conditions by using theSpecifyoption on the choice button. You can change the temperature, the atmospheric pressure, and the relative humidity of the air; the program will calculate the air density that affects the magnitude of the aerodynamic forces.
+Substituting into the second law equation gives:
 
-Try setting up a pitch and then change the location. What happens to the trajectory?
+\[\LARGE a=\frac Wm=\frac{m\cdot g}m=g\ \]
 
-The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.]]></description>
+Theaccelerationof the object equals the gravitational acceleration. The mass, size, and shape of the object are not a factor in describing the motion of the object. So all objects, regardless of size or shape or weight, free fall with the same acceleration. In a vacuum, a beach ball falls at the same rate as an airliner. Knowing the acceleration, we can determine the velocity and location of any free falling object at any time.
+
+The remarkable observation that all free falling objects fall with the same acceleration was first proposed byGalileo Galileinearly 400 years ago. Galileo conducted experiments using a ball on an inclined plane to determine the relationship between the time and distance traveled. He found that the distance depended on the square of the time and that the velocity increased as the ball moved down the incline. The relationship was the same regardless of the mass of the ball used in the experiment. The experiment was successful because he was using a ball for the falling object and the friction between the ball and the plane was much smaller than the gravitational force. He also used a very shallow incline, so the velocity was small and the drag on the ball was very small compared to the gravitational force. (The story that Galileo demonstrated his findings by dropping two cannon balls off the Leaning Tower of Pisa is just a legend.)
+
+NASA STEM Opportunities and Activities For Students]]></description>
   </item>
   <item>
-    <title>Curve Ball Pitch Interactive</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/curve-ball-pitch-interactive/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:56:51 +0000</pubDate>
+    <title>Falling Object with Air Resistance</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:04:24 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-With this simulation you can investigate how a big league pitcher throws a curveball by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the lift of an aircraft wing.
+An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the second force is the aerodynamic drag of the object. The weight equation defines the weightWto be equal to the massmof the object times the gravitational accelerationg:
 
-This program is designed to be interactive. There are a variety of choices that you must make regarding the analysis and the display of results by using achoice box. A choice box has a descriptive word displayed and an arrow at the right of the box. To make a choice, click on the arrow, hold down and drag to make your selection. The current values of the design variables are presented to you in boxes. By convention, a light box with dark numbers is an input box and you can change the value of the number. A dark box with light numbers is an output box and the value is computed by the program. To change the value in an input box, select the box by moving the cursor into the box and clicking the mouse, then backspace over the old number, enter a new number, then hit theEnterkey on your keyboard.You must hit Enter to send the new value to the program.For most input variables you can also use a slider located next to the input box. Click on the slider bar, hold down and drag the slider bar to change values, or you can click on the arrows at either end of the slider. At any time, to return to the original default conditions, click the redResetbutton at the upper right of the program.
+The value ofgis 9.8 meters per square second on the surface of the earth. The gravitational acceleration decreases with the square of the distance from the center of the earth. But for most practical problems in the atmosphere, we can assume this factor is constant. If the object were falling in a vacuum, this would be the only force acting on the object. But in the atmosphere, the motion of a falling object is opposed by the aerodynamic drag. The drag equation tells us that dragDis equal to a drag coefficientCdtimes one half the air densityrho (ρ)times the velocityVsquared times a reference areaAon which the drag coefficient is based:
 
-If you experience difficulties when using the sliders to change variables, simply click away from the slider and then back to it. If the arrows on the end of the sliders disappear, click in the areas where the left and right arrow images should appear, and they should reappear.
+On the figure at the top, and in the equation below, the density is expressed by the Greek symbol “rho”. The symbol looks like a script “p”. This is the standard symbol used by aeronautical engineers.
 
-The program screen is divided into three main parts:
+\[\LARGE D=Cd\cdot \frac{\rho\cdot V^2\cdot A}2\ \]
 
-The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.]]></description>
+The motion of any moving object can be described by Newton’s second law of motion, forceFequals massmtimes accelerationa:
+
+We can do a little algebra and solve for the acceleration of the object in terms of the net external force and the mass of the object:
+
+Weight and drag areforceswhich are vector quantities. Thenet external forceis then equal to the difference of the weight and the drag forces:
+
+The acceleration of the object then becomes:
+
+Thedrag forcedepends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there isno net external forceon the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s first law of motion. The constant velocity is called the terminal velocity.
+
+NASA STEM Opportunities and Activities For Students]]></description>
   </item>
   <item>
-    <title>Hit Modeler Interactive Simulator</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-interactive/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:56:33 +0000</pubDate>
+    <title>Aircraft Motion – Newton’s first law</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:03:30 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the drag of an aircraft wing. The flight trajectory is determined by the initial velocity and the relative size of the drag and weight of the ball. We provide a page of results which you can use to check your calculations.
+Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition ofinertia. The key point here is that if there is no net force resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.
 
-You can select a baseball, a softball, or any ball that you describe by giving the diameter, weight and drag coefficient. The motion is two dimensional and you can study the trajectory of the ball at the ballpark of your choice, and with selected weather conditions. This page contains detailed instructions on the use of the sliders and buttons in the program.
+An aircraft in flight is a particularly good example of the first law of motion. There are four major forces acting on an aircraft; lift, weight, thrust, and drag. If we consider the motion of an aircraft at a constant altitude, we can neglect the lift and weight. A cruising aircraft flies at a constant airspeed and the thrust exactly balances the drag of the aircraft. This is the first part cited in Newton’s first law; there isno net forceon the airplane and it travels at aconstant velocityin a straight line.
 
-This program is designed to be interactive, so you have to work with the program. There are a variety of choices which you must make regarding the analysis and the display of results by using achoice box. A choice box has a descriptive word displayed and an arrow at the right of the box. To make a choice, click on the arrow, hold down and drag to make your selection. The current values of the design variables are presented to you in boxes. By convention, a white box with black numbers is an input box and you can change the value of the number. A black box with yellow numbers is an output box and the value is computed by the program. To change the value in an input box, select the box by moving the cursor into the box and clicking the mouse, then backspace over the old number, enter a new number, then hit theEnterkey on your keyboard.You must hit Enter to send the new value to the program.For most input variables you can also use a slider located next to the input box. Click on the slider bar, hold down and drag the slider bar to change values, or you can click on the arrows at either end of the slider. At any time, to return to the original default conditions, click the orangeResetbutton at the lower left of the program.
+Now if the pilot changes the thrust of the engine, the thrust and drag are no longer in balance. If the thrust is increased, the aircraft accelerates and the velocity increases. This is the second part sited in Newton’s first law; a net external force changes the velocity of the object. The drag of the aircraft depends on the square of the velocity. So the drag increases with increased velocity. Eventually, the new drag equals the new thrust level and at that point, the forces again balance out, and the acceleration stops. The airplane continues to fly at a new constant velocity that is higher than the initial velocity. We are again back to the first part of the law with the aircraft traveling at a constant velocity.
 
-If you experience difficulties when using the sliders to change variables, simply click away from the slider and then back to it. If the arrows on the end of the sliders disappear, click in the areas where the left and right arrow images should appear, and they should reappear.
+Remember, in this simple example, that we are only considering the motion of the aircraft in a horizontal direction; we are neglecting any effects of the thrust on weight or on lift. On real aircraft, increasing the throttle setting increases the fuel usage and decreases the weight, and the increase in velocity increases the lift as well as the drag. Each of these changes affect the vertical motion of the aircraft, but to simplify our understanding of Newton’s laws, we are neglecting these effects in this example.
 
-The program screen is divided into three main parts:
+It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.
 
-The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.
-
-Please note: the simulation below is best viewed on a desktop computer. It may take a few minutes for the simulation to load.]]></description>
+NASA STEM Opportunities and Activities For Students]]></description>
   </item>
   <item>
-    <title>Hit Modeler Weather Interactive Simulator</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/hit-modeler-weather-interactive/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:56:15 +0000</pubDate>
+    <title>Aircraft Translations</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:03:11 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-With this simulator you can investigate how a baseball flies through the air by changing the values of the factors that affect the aerodynamic forces on the ball. These are the same forces that generate the drag of an aircraft wing. The flight trajectory is determined by the initial velocity and the relative size of the drag and weight of the ball. We provide a page of results which you can use to check your calculations.
+We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object cantranslate, or changelocation, from one point to another. And an object can rotate, or change itsattitude. In general, the motion of an object involves both translation and rotation. The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the forces which affect translations.
 
-The motion is two dimensional and you can study the trajectory of the ball with selected weather conditions. This page contains instructions on the use of the buttons in the program.
+On this page we will consider only the translation of an aircraft within our domain. We can specify the location of our aircraft at any timetby specifying three coordinatesx, y,andzon an orthogonal coordinate system. An orthogonal coordinate system has each of its coordinate directions perpendicular to all other coordinate directions. Initially, our aircraft is at point “0”, with coordinatesx0, y0,andz0at timet0. In general, the aircraft moves through the domain until at some later timet1the aircraft is at point “1” with coordinatesx1, y1,andz1. We can specify thedisplacement – din each coordinate direction by the difference in coordinate from point “0” to point “1”. The x-displacement equals \((x_1 – x_0\)), the y-displacement equals \((y_1 – y_0\)), and the z-displacement equals \((z_1 – z_0\)). For simplicity on the slide we are only going to consider the x coordinate.
 
-This simulator is designed to be interactive, so you have to work with the program. All input for this version of the program is made withbuttons. To operate a button, use your mouse to move the cursor over the button, then left click on the mouse to “push” the button. The current values of variables are presented to you in boxes. A black box with cyan numbers are inputs to the program which are set by the selected buttons. A white box with black numbers is an output box and the value is computed by the program.
+The total displacement is a vector quantity, which means that the displacement has a size and a direction associated with it. The direction is from point “0” to point “1”. The individualx-, y-,andz-displacements are the components of the displacement vector in the coordinate directions. All of the quantities derived from the displacement are also vector quantities.
 
-The program screen is divided into two parts:
+Thevelocity -Vof the aircraft through the domain is the change of the location with respect to time. In the X – direction, the average velocity is the displacement divided by the time interval:
 
-The original source code for the simulations is available for users to download at theBGA Simulations on GitHub.
+This is an average velocity and the aircraft could speed up and slow down between points “0” and “1”. At any instant, the aircraft could have a velocity that is different than the average. If we shrink the time difference down to a very small (differential) size, we can define theinstantaneous velocityto be the differential change in position divided by the differential change in time;
 
-Please note: the simulation below is best viewed on a desktop computer. It may take a few minutes for the simulation to load.]]></description>
+where the symbold / dtis the differential from calculus. So when we initially specified the location of our aircraft withx0, y0,z0,andt0coordinates, we could also specify an initial instantaneous velocityV0. Likewise at the final positionx1,y1,z1,andt1, the velocity changes to a velocityV1. Again, for simplicity, we are considering only the x-component of the velocity. In reality, the aircraft velocity changes in all three directions. Velocity is a vector quantity and has both a magnitude and a direction.
+
+It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.
+
+It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.
+
+Theacceleration (a)of the aircraft through the domain is the change of the velocity with respect to time. In the X – direction, the average acceleration is the change in velocity divided by the time interval:
+
+As with the velocity, this is an average acceleration. At any instant, the aircraft could have an acceleration that is different than the average. If we shrink the time difference down to a very small (differential) size, we can define theinstantaneous accelerationto be the differential change in velocity divided by the differential change in time:
+
+It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the fir]]></description>
   </item>
   <item>
-    <title>Forces on a Soccer Ball</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/forces-on-a-soccer-ball/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:52:55 +0000</pubDate>
+    <title>Airplane Parts and Function</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/airplane-parts-and-function/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:02:03 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-When a soccer ball iskickedthe resulting motion of the ball is determined byNewton’s laws of motion. From Newton’s first law, we know that the moving ball will stay in motion in a straight line unless acted on by external forces. A force may be thought of as a push or pull in a specific direction; a force is a vector quantity. If the initial velocity and direction are known, and we can determine the magnitude and direction of all the forces on the ball, then we can predict the flight path using Newton’s laws.
+This page shows the parts of an airplane and their functions. Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft.
 
-This slide shows the three forces that act on asoccer ballin flight. The forces are shown in blue and include theweight,drag, andlift or side force. Lift and drag are actually two components of a singleaerodynamic forceacting on the ball. In the figure, the ball is moving from the upper right to the lower left (in perspective), as indicated by the red arrow.Dragacts in a direction opposite to the motion, whileliftacts perpendicular to the motion. Let’s consider each of these forces separately.
+For any airplane to fly, one must lift the weight of the airplane itself, the fuel, the passengers, and the cargo. The wings generate most of the lift to hold the plane in the air. To generate lift, the airplane must be pushed through the air. The air resists the motion in the form of aerodynamic drag. Modern airliners use winglets on the tips of the wings to reduce drag. The turbine engines, which are located beneath the wings, provide the thrust to overcome drag and push the airplane forward through the air. Smaller, low-speed airplanes use propellers for the propulsion system instead of turbine engines.
 
-Weightis a force that is always directed toward the center of the earth. In general, themagnitudeof the weight depends on the mass of an object as determined by Newton’s law of gravitation. By rule, the weight of a major league soccer ball is one pound. A soccer ball is hollow and inflated with high pressure air, so the weight is distributed around the outside of the ball. But we can often think of the weight as collected and acting through a single point called thecenter of gravity.The center of gravity is the average location of the weight of an object. To first order, the center of gravity for a soccer ball is located at the exact center of the ball. In flight, the ballrotatesabout thecenter of gravity. Newton’s laws of motion describe thetranslationof the center of gravity.
+To control and maneuver the aircraft, smaller wings are located at the tail of the plane. The tail usually has a fixed horizontal piece, called the horizontal stabilizer, and a fixed vertical piece, called the vertical stabilizer. The stabilizers’ job is to provide stability for the aircraft, to keep it flying straight. Thevertical stabilizerkeeps the nose of the plane from swinging from side to side, which is called yaw. Thehorizontal stabilizerprevents an up-and-down motion of the nose, which is called pitch. (On the Wright brother’s first aircraft, the horizontal stabilizer was placed in front of the wings. Such a configuration is called acanardafter the French word for “duck”).
 
-As the ball moves through the air, the air resists the motion of the ball and the resistance force is calleddrag. Drag is directedalong and opposedto the flight direction. In general, there are manyfactorsthat affect the magnitude of the drag force including theshapeandsizeof the object, the square of thevelocityof the object, and conditions of the air; particularly, thedensityandviscosityof the air. Determining the magnitude of the drag force is difficult because it depends on thedetailsof how the flow interacts with the surface of the object. For a soccer ball, this is particularly difficult because stitches are used to hold the ball together. So the surface of the ball is not smooth. During the recent World Cup, 2010, grooves were added to the surface of the ball in an attempt to make the surface more uniform. To determine the magnitude of the drag, aerodynamicists normally use a wind tunnel to measure the drag on a model. For a soccer ball, thedragcan be determined experimentally by throwing the ball at a measured speed and accurately measuring the change in velocity as the ball passes between two points of known distance.
+At the rear of the wings and stabilizers are small moving sections that are attached to the fixed sections by hinges. In the figure, these moving sections are colored brown. Changing the rear portion of a wing will change the amount of force that the wing produces. The ability to change forces gives us a means of controlling and maneuvering the airplane. The hinged part of the vertical stabilizer is called the rudder; it is used to deflect the tail to the left and right as viewed from the front of the fuselage. The hinged part of the horizontal stabilizer is called the elevator; it is used to deflect the tail up and down. The outboard hinged part of the wing is called the aileron; it is used to roll the wings from side to side. Most airliners can also be rolled from side to side by using the spoilers. Spoilers are small plates that are used to disrupt the flow over the wing and to change the amount of force by decreasing the lift when the spoiler is deployed.
 
-Lift is the component of the aerodynamic force that is perpendicular to the flight direction. Airplane wings generateliftto overcome the weight of the airplane and allow the airplane to fly. Arotating cylinderand aspinning ballalso generate aerodynamic lift. Like the drag, the magnitude of the lift depends on severalfactorsrelated to the conditions of the air and the object, and the velocity between the object and the air. For a spinning ball, thespeed of rotationaffects the magnitude of the aerodynamic force. The direction of the force is perpendicular to the axis of rotation as noted on the figure.
+The wings have additional hinged, rear sections near the body that are called flaps. Flaps are deployed downward on takeoff and landing to increase the amount of force produced by the wing. On some aircraft, the front part of the wing will also deflect.Slatsare used at takeoff and landing to produce additional force. The spoilers are also used during landing to slow the plane down and to counteract the flaps when the aircraft is on the ground. The next time you fly on an airplane, notice how the wing shape changes during takeoff and landing.
 
-The orientation of the axis of rotation can be varied depending on how the ball is kicked. If the axis is vertical, the lift force is horizontal, and the ball can be made tocurveto one side. In soccer this is called “bending” the kick. If the axis is horizontal, the lift force is vertical, and the ball can be made to dive or loft depending on the direction of rotation.
+The fuselage or body of the airplane, holds all the pieces together. The pilots sit in thecockpitat the front of the fuselage. Passengers and cargo are carried in the rear of the fuselage. Some aircraft carry fuel in the fuselage; others carry the fuel in the wings.
 
-The surface roughness of a soccer ball introduces some additional complexity in the determination of lift and drag. For any object, the aerodynamic force acts through thecenter of pressure. The center of pressure is the average location of the aerodynamic forces on an object. For an ideal, smooth ball, symmetry considerations place the center of pressure at the center of the ball along with the center of gravity. But a soccer ball in flight is neither smooth nor symmetric because of the stitches. So, the center of pressure for a soccer ball moves slightly about the center of the ball with time, depending on the orientation of the stitches. The time-varying aerodynamic force causes the ball to move erratically. This motion is also the source of the “dancing” knuckleball in major league baseball that confuses both batters and catchers alike. To account for the complexities when making predictions of the lift, aerodynamicists make anideal predictionusing theory, and then correct the prediction using experim]]></description>
+As mentioned above, the aircraft configuration in the figure was chosen only as an example. Individual aircraft may be configured quite differently from this airliner. The Wright Brothers 1903 Flyer had pusher propellers and the elevators at the front of the aircraft. Fighter aircraft often have the jet engines buried inside the fuselage instead of in pods hung beneath the wings. Many fighter aircraft also combine the horizontal stabilizer and elevator into a single stabilator surface. There are many possible aircraft configurations, but any configuration must provide for the four forces needed for flight.]]></description>
   </item>
   <item>
-    <title>Ideal Flow Around a Spinning Ball</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/ideal-flow-spinning-ball/</guid>
-    <pubDate>Fri, 11 Dec 2026 12:52:37 +0000</pubDate>
+    <title>Fuselage</title>
+    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/</link>
+    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/fuselage/</guid>
+    <pubDate>Fri, 11 Dec 2026 17:01:46 +0000</pubDate>
     <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
 
-All that is necessary to create lift is to turn a flow of air. The airfoil of a wing turns a flow, but so does a spinning ball. Summarizing the results, the amount of force generated by a spinning ball depends on the amount of spin, the velocity of the ball, the size of the ball, and the density of the fluid.
+Airplanes are transportation devices which are designed to move people and cargo from one place to another. Airplanes come in many different shapes and sizes depending on the mission of the aircraft. The airplane shown on this slide is a turbine-powered airliner which has been chosen as a representative aircraft.
 
-The figure shows a view of the flow as if we were moving with the ball. The ball appears stationary, and the flow moves from left to right. As the ball spins, the air near the surface of the ball moves with the surface of the ball. If there was no free stream flow and the ball was stopped and spinning, there would be circular flow around the ball which would match the speed of rotation at the surface and die away to nothing far from the ball. When the free stream flow is added to this circular flow, the resulting flow has a net turning and produces a force. On the figure the ball spins counterclockwise, so the free stream flow over the top of the ball is opposed by the circular flow; the free stream flow below the ball is assisted by the circular flow. In the figure we can see that the streamlines around the ball are distorted because of the spinning. The net turning of the flow has produced a downward force.
+Thefuselage, or body of the airplane, is a long hollow tube which holds all the pieces of an airplane together. The fuselage is hollow to reduce weight. As with most other parts of the airplane, the shape of the fuselage is normally determined by the mission of the aircraft. A supersonic fighter plane has a very slender, streamlined fuselage to reduce the drag associated with high speed flight. An airliner has a wider fuselage to carry the maximum number of passengers. On an airliner, the pilots sit in acockpitat the front of the fuselage. Passengers and cargo are carried in the rear of the fuselage and the fuel is usually stored in the wings. For a fighter plane, the cockpit is normally on top of the fuselage, weapons are carried on the wings, and the engines and fuel are placed at the rear of the fuselage.
 
-The left window shows a view of a ball placed in a flow of air. The ball is a foot in diameter and it is moving 100 miles an hour. You can spin the ball by using the slider below the view window or by backspacing over the input box, typing in your new value and hitting theEnterkey on the keyboard. On the right is a graph of the lift versus spin. The red dot shows your conditions. Below the graph is the numerical value of the lift. You can display either the lift value (in English or Metric units) or the lift coefficient by using the choice buttons surrounding the output box. select the choice button and select from the drop-menu.
-
-Notice that spinning the ball clockwise generates a positive value for lift, while spinning the ball counter-clockwise generates a negative value of lift. For a clockwise spin, with flow from left to right, the ball would rise. For a counter-clockwise spin, the ball would move downward.
-
-As the force acts on the ball, it is deflected along it’s flight path. If the ball is always spinning, the force is continuous and the ball is deflected along a circular arc. The mathematical details of the ball’s trajectory are given on a separate slide.
-
-Be particularly aware of the simplifying assumptions that have gone into this analysis. The type of flow field shown in the figure is called anideal flow field. We have produced the ideal flow field by superimposing the flow field from an ideal vortex centered on the ball with a uniform free stream flow. There is no viscosity in this model, no boundary layer on the ball, even though viscosity is the real origin of the circulating flow! In reality, the flow around a spinning ball is very complex because of the boundary layer growth and transition. In addition, the flow off the rear of the ball is normally separated and can even be unsteady. BUT, the simplified model helps us to determine the important parameters and the dependence of the lift force on the value of the parameters. To obtain an accurate value for the force, engineers typically use a lift coefficient that is determined experimentally and accounts for the details that are too complex to model in the analysis.]]></description>
+The weight of an aircraft is distributed all along the aircraft. The fuselage, along with the passengers and cargo, contribute a significant portion of the weight of an aircraft. The center of gravity of the aircraft is the average location of the weight and it is usually located inside the fuselage. In flight, the aircraft rotates around the center of gravity because of torques generated by the elevator, rudder, and ailerons. The fuselage must be designed with enough strength to withstand these torques.]]></description>
   </item>
 </channel>
 </rss>
