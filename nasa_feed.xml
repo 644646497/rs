@@ -4,7 +4,57 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Sun, 13 Dec 2026 20:42:18 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 11:49:52 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 14 – Wings of the Seagull Nebula</title>
+    <link>https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</link>
+    <guid>https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/</guid>
+    <pubDate>Mon, 14 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:This celestial seagull seems to have two sets of wings. The most famous wings are colored yellow, visible near the top of the frame, andprominentin manyotherimagesoftheSeagullNebula. DubbedSh2-296, these wings arethought to bepart of a star-forming collision between a wall of existing gas and an expandingshockwavedriven bysupernovasthat occurred only millions of years ago. But the featured deep and wide exposure brings up much more expansive wings that extend to over 10 times the diameter of the fullMoon. They are colored red from the glow ofhydrogengas. These wings were likely caused by an older and now fadingshockwavedriven bysupernovas that occurred perhaps millions of years earlier. On the lower right, in blue, is another famous nebula that is, perhaps surprisingly, much smaller:Thor's Helmet.Tomorrow's picture:Open Space]]></description>
+  </item>
+  <item>
+    <title>Record Heat in California’s Coastal Waters</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/</guid>
+    <pubDate>Mon, 14 Dec 2026 05:01:00 +0000</pubDate>
+    <description><![CDATA[El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.
+
+The waters off the coast of California are running hot. The effects of a strengthening El Niño, stacked on top of an existing marine heat wave and long-term ocean warming, pushed sea surface temperatures intorecord-breaking territoryin autumn 2026. What’s more, the thermal expansion of water has led to significant temporary rises in sea level along the coast, and the prolonged stretch of unusual ocean heat is disrupting fisheries and marine ecosystems.
+
+This map shows sea surface temperature anomalies on December 9, 2026, when many areas were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average (darkest red). The map is based on data from the Multiscale Ultrahigh Resolution Sea Surface Temperature (MUR SST) project, a Jet Propulsion Laboratory effort that blends measurements of sea surface temperatures from multiple NASA, NOAA, and international satellites, as well as ship and buoy observations.
+
+Since December 2025, scientists have been monitoring amarine heat wave—defined as a period of five or more days when sea surface temperatures are warmer than 90% of previous observations for the time of year—off Southern California’s coast. In spring 2026, before the arrival of El Niño, the event was setting sea surface temperature records. “This event was unusual on its own—we don’t often see heat waves of this magnitude off Southern California at that time of year,” said Andrew Leising, a research oceanographer at NOAA’s Southwest Fisheries Science Center. “This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.”
+
+With El Niño’s onset and strengtheningsince June, the area of unusually warm surface waters expanded northward and intensified. During an El Niño, trade winds over the equatorial Pacific weaken, which causes warm surface waters that are normally piled up to the west to “slosh” back toward the east. The sloshing occurs in pulses, during which a thickened warm surface layerpropagates eastward—a phenomenon known as aKelvin wave. This thickened top layer can heat up further from contact with the atmosphere and because it suppresses the upwelling of cool waters from below.
+
+“The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,” Leising said. “To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.”
+
+Analysis ofsatellite observationsand data collected atmonitoring stationsalong the California coast illustrates the scale and intensity of the marine heat throughout 2026. Sites off Southern California saw record-high sea surface temperatures on more than 100 days, as of early December, with more northerly locations seeing dozens of new daily highs. Temperatures were up to 7ºF (4ºC) above average on many days, and sometimes more.
+
+The ocean heat is having various effects on coastal zones. Thermal expansion of ocean water is producing temporaryrises in sea level, exacerbating risks of coastal flooding and erosion, especially when combined with high tides or storm surge. And the unusually warm water has the potential to fuel severe weather, as was the case with the storm thatdrenched Southern Californiaon December 1.
+
+Marine ecosystems are feeling the effects, as well. Tropical species are turning upfarther norththan they are typically seen, while species accustomed to cooler water are migrating northward and deeper. El Niño conditions can also suppress upwelling of the cool, nutrient-rich waters that form thefoundation of the region’s fisheries, and higher bottom temperatures affect many fish, shellfish, and squid species.
+
+As of early December,NOAA forecastsindicate the marine heat wave off the California coast is highly likely to extend through early 2027. Temperatures at depth are predicted to remain warmer than average with lessupwellinggoing into the winter.
+
+NASA Earth Observatory image by Lauren Dauphin, using data from theMultiscale Ultrahigh Resolution(MUR) project. Story by Lindsey Doermann.
+
+Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
+
+A 35-year satellite altimetry record lets scientists hold this year's El Niño up against its strongest predecessors.
+
+Temperature records toppled across the central and southern U.S. as the autumnal equinox approached.
+
+A series of heat waves in 2026 is breaking records and taking a toll in Europe.
+
+Subscribe to the Earth Observatory and get the Earth in your inbox.
+
+NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
+
+Open access to NASA’s archive of Earth science data]]></description>
+  </item>
   <item>
     <title>Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year</title>
     <link>https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/</link>
@@ -144,54 +194,6 @@ The acceleration of the object then becomes:
 Thedrag forcedepends on the square of the velocity. So as the body accelerates its velocity and the drag increase. It quickly reaches a point where the drag is exactly equal to the weight. When drag is equal to weight, there isno net external forceon the object, and the acceleration becomes zero. The object then falls at a constant velocity as described by Newton’s first law of motion. The constant velocity is called the terminal velocity.
 
 NASA STEM Opportunities and Activities For Students]]></description>
-  </item>
-  <item>
-    <title>Aircraft Motion – Newton’s first law</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/</guid>
-    <pubDate>Fri, 11 Dec 2026 17:03:30 +0000</pubDate>
-    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
-
-Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object remains at rest or in uniform motion in a straight line unless compelled to change its state by the action of an external force. This is normally taken as the definition ofinertia. The key point here is that if there is no net force resulting from unbalanced forces acting on an object (if all the external forces cancel each other out), then the object maintains a constant velocity. If that velocity is zero, then the object remains at rest. And if an additional external force is applied, the velocity changes because of the force.
-
-An aircraft in flight is a particularly good example of the first law of motion. There are four major forces acting on an aircraft; lift, weight, thrust, and drag. If we consider the motion of an aircraft at a constant altitude, we can neglect the lift and weight. A cruising aircraft flies at a constant airspeed and the thrust exactly balances the drag of the aircraft. This is the first part cited in Newton’s first law; there isno net forceon the airplane and it travels at aconstant velocityin a straight line.
-
-Now if the pilot changes the thrust of the engine, the thrust and drag are no longer in balance. If the thrust is increased, the aircraft accelerates and the velocity increases. This is the second part sited in Newton’s first law; a net external force changes the velocity of the object. The drag of the aircraft depends on the square of the velocity. So the drag increases with increased velocity. Eventually, the new drag equals the new thrust level and at that point, the forces again balance out, and the acceleration stops. The airplane continues to fly at a new constant velocity that is higher than the initial velocity. We are again back to the first part of the law with the aircraft traveling at a constant velocity.
-
-Remember, in this simple example, that we are only considering the motion of the aircraft in a horizontal direction; we are neglecting any effects of the thrust on weight or on lift. On real aircraft, increasing the throttle setting increases the fuel usage and decreases the weight, and the increase in velocity increases the lift as well as the drag. Each of these changes affect the vertical motion of the aircraft, but to simplify our understanding of Newton’s laws, we are neglecting these effects in this example.
-
-It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.
-
-NASA STEM Opportunities and Activities For Students]]></description>
-  </item>
-  <item>
-    <title>Aircraft Translations</title>
-    <link>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/</link>
-    <guid>https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-translations/</guid>
-    <pubDate>Fri, 11 Dec 2026 17:03:11 +0000</pubDate>
-    <description><![CDATA[Senior Workforce Dev & Stakeholder Specialist
-
-We live in world that is defined by three spatial dimensions and one time dimension. Objects can move within this domain in two ways. An object cantranslate, or changelocation, from one point to another. And an object can rotate, or change itsattitude. In general, the motion of an object involves both translation and rotation. The motion of an aircraft is particularly complex because the rotations and translations are coupled together; a rotation affects the magnitude and direction of the forces which affect translations.
-
-On this page we will consider only the translation of an aircraft within our domain. We can specify the location of our aircraft at any timetby specifying three coordinatesx, y,andzon an orthogonal coordinate system. An orthogonal coordinate system has each of its coordinate directions perpendicular to all other coordinate directions. Initially, our aircraft is at point “0”, with coordinatesx0, y0,andz0at timet0. In general, the aircraft moves through the domain until at some later timet1the aircraft is at point “1” with coordinatesx1, y1,andz1. We can specify thedisplacement – din each coordinate direction by the difference in coordinate from point “0” to point “1”. The x-displacement equals \((x_1 – x_0\)), the y-displacement equals \((y_1 – y_0\)), and the z-displacement equals \((z_1 – z_0\)). For simplicity on the slide we are only going to consider the x coordinate.
-
-The total displacement is a vector quantity, which means that the displacement has a size and a direction associated with it. The direction is from point “0” to point “1”. The individualx-, y-,andz-displacements are the components of the displacement vector in the coordinate directions. All of the quantities derived from the displacement are also vector quantities.
-
-Thevelocity -Vof the aircraft through the domain is the change of the location with respect to time. In the X – direction, the average velocity is the displacement divided by the time interval:
-
-This is an average velocity and the aircraft could speed up and slow down between points “0” and “1”. At any instant, the aircraft could have a velocity that is different than the average. If we shrink the time difference down to a very small (differential) size, we can define theinstantaneous velocityto be the differential change in position divided by the differential change in time;
-
-where the symbold / dtis the differential from calculus. So when we initially specified the location of our aircraft withx0, y0,z0,andt0coordinates, we could also specify an initial instantaneous velocityV0. Likewise at the final positionx1,y1,z1,andt1, the velocity changes to a velocityV1. Again, for simplicity, we are considering only the x-component of the velocity. In reality, the aircraft velocity changes in all three directions. Velocity is a vector quantity and has both a magnitude and a direction.
-
-It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.
-
-It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the first role – acceleration. For fighter planes high thrust is desirable. But some aircraft, like jet airliners, spend most of their existence in cruising flight balancing the drag. In that role engine efficiency (low fuel usage) is desirable. Depending on the mission of the aircraft, different types of engines are designed to provide high thrust or high efficiency.
-
-Theacceleration (a)of the aircraft through the domain is the change of the velocity with respect to time. In the X – direction, the average acceleration is the change in velocity divided by the time interval:
-
-As with the velocity, this is an average acceleration. At any instant, the aircraft could have an acceleration that is different than the average. If we shrink the time difference down to a very small (differential) size, we can define theinstantaneous accelerationto be the differential change in velocity divided by the differential change in time:
-
-It’s important to point out the role of engine thrust in this example. Thrust is used toacceleratethe aircraft, to change its velocity, and thrust is used tobalance the dragwhen the aircraft is cruising at a constant velocity. We normally think of only the fir]]></description>
   </item>
 </channel>
 </rss>
