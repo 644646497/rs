@@ -4,7 +4,41 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Thu, 17 Dec 2026 12:10:35 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 21:40:00 GMT</lastBuildDate>
+  <item>
+    <title>Northern Coalsack Nebula</title>
+    <link>https://www.nasa.gov/image-article/northern-coalsack-nebula/</link>
+    <guid>https://www.nasa.gov/image-article/northern-coalsack-nebula/</guid>
+    <pubDate>Thu, 17 Dec 2026 17:13:58 +0000</pubDate>
+    <description><![CDATA[This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation. First identified in images from Hubble, this dark and dusty scene is in the constellation Cygnus (The Swan) and is inhabited by two remarkable concentrations of gas and dust above and to the right of the two bright stars in this image.
+
+Image credit: NASA, ESA/Hubble, and R. Sahai]]></description>
+  </item>
+  <item>
+    <title>NASA Updates Exploration Architecture to Align with Space Policy</title>
+    <link>https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/</link>
+    <guid>https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/</guid>
+    <pubDate>Thu, 17 Dec 2026 16:52:46 +0000</pubDate>
+    <description><![CDATA[NASA released key documents Thursdaythat align NASA’shuman exploration architecturewith National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments as NASA establishes an enduring human presence on the lunar surface and builds on the foundation for the first crewed mission to Mars.
+
+Geared toward a technical audience, the documents capture progress toward crewed deep space exploration initiatives announced by NASA Administrator Jared Isaacman, including the evolutionary architecture of theMoon BaseandArtemis. They refine and replace NASA’s previous Moon to Mars architecture definition documents. Volumes on systems engineering foundations, Artemis, the Moon Base, and Mars detail NASA’s architecture strategy and exploration objectives, including the systems and infrastructure needed for long-term human exploration at the Moon, and look forward to the steps NASA is taking to enable future crewed missions to Mars.
+
+The new Moon Base volume provides details on NASA’s approach to address the challenges of the lunar environment, establish distributed infrastructure, deliver logistics to the lunar surface, develop a lunar power grid, and more. The volume outlines clear goals for each phase of Moon Base implementation, including success criteria. It also outlines NASA’s operational vision for the Moon Base through a series of examples across key capability areas.
+
+These include efforts announced atIgnition,Max Power, and other Moon Base events throughout the year:
+
+The volume also reflects NASA’srecent announcementthe Italian Space Agency will provide Moon Base with its Multi-Purpose Habitation module (called the “Initial Surface Habitat” in previous documentation).
+
+NASA has updated its previously published architecture-driventechnology gapsanddata gapsdocuments to align with the phased implementation of the Moon Base and captured these updates insupplemental spreadsheetsto the human exploration architecture volumes. The agency identified 13 priority data gaps for Moon Base activities and iscurrently seekingmissions, payloads, or existing data sets that could close them.
+
+The Mars volume includes the first formally documented elements for crewed exploration of the Red Planet. These elements include the Mars Telecommunications Network, Space Reactor-1 Freedom, and Skyfall, which are contributing to critical technology, capability and knowledge gaps.
+
+In addition to updated documentation, NASA also published two newarchitecture white paperson science objectives for crewed deep space exploration. The first paper outlines pending changes to NASA Objectives for the Exploration of the Moon and Mars for consideration by the global science community. The second paper identifies utilization long poles: target state of knowledge, technology demonstrations, operations, and architecture capabilities needed to accomplish specific science objectives.
+
+As part of a Golden Age of innovation and exploration, NASA will send Artemis astronauts on increasingly difficult missions to the lunar South Pole to explore more of the Moon than ever before. In addition to providing economic benefits and advancing scientific discovery through its Moon missions, NASA will establish an enduring human presence on the lunar surface and build on this foundation for the first crewed mission to Mars.
+
+Like the Moon, Mars is a rich destination for scientific discovery and a driver of technologies that will enable humans…]]></description>
+  </item>
   <item>
     <title>APOD: 2026 December 17 – Geminids Between Winter Walnut Trees</title>
     <link>https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/</link>
@@ -188,38 +222,6 @@ Jones’ path to NASA began long before he arrived at the agency. Inspired by hi
 His transition to a NASA civil servant comes at a historic time. From advancing NASA’sArtemisMoon missions to supporting propulsion test operations for commercial partners, the center is buzzing with activity.
 
 Each step of the way, Jones and the team will fabricate the hardware and make sure the necessary systems work safely to enable fast-paced test operations for both NASA and commercial partners.]]></description>
-  </item>
-  <item>
-    <title>NASA’s Hubble Catches an Exploding Star</title>
-    <link>https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/</link>
-    <guid>https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/</guid>
-    <pubDate>Wed, 16 Dec 2026 13:06:22 +0000</pubDate>
-    <description><![CDATA[This new image from NASA’s Hubble Space Telescope builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.
-
-The observation is part ofGeneral Observer Program 17410, which takes advantage of the multiwavelength coverage of Hubble’s instruments to look at exploding stars in different types of light. Called Type Ia supernovae, these exploding stars serve as reliable distance markers (or “standard candles”) that astronomers use to measure the Hubble Constant. Because scientists know their actual brightness, they can compare that value to the apparent brightness of a Type Ia supernova in a given image to measure how far away it is.
-
-In this program, Hubble is observing 100 supernovae in ultraviolet, visible, and infrared light to help astronomers separate the effects of the galaxy’s dust from the true color, and in turn, true brightness, of the supernova. The goal is to make these stellar explosions more reliable tools for measuring the expansion of the universe.
-
-This image shows an edge-on view of spiral galaxy ESO 480-G11 with Type Ia supernova 2023ONO—the small blue dot below the galaxy’s bright center. Hubble revisited the galaxy after the supernova faded, providing a reference image that lets astronomers subtract the galaxy’s light from the supernova and measure its true color.
-
-Claire AndreoliNASA'sGoddard Space Flight Center,Greenbelt, MDclaire.andreoli@nasa.gov
-
-Since its 1990 launch, the Hubble Space Telescope has changed our fundamental understanding of the universe.
-
-Our cosmos is growing, and that expansion rate is accelerating.
-
-Refining the expansion rate of the universe, called the Hubble Constant, brought new mysteries.
-
-Explore an assortment of galaxies with Hubble.]]></description>
-  </item>
-  <item>
-    <title>APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/</guid>
-    <pubDate>Wed, 16 Dec 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-
-Explanation:From Baby Eagle to baby stars!Today’s imagerevealsLBN 777, also known as theBaby Eagle Nebula. Despite being relatively faint, this nebula is listed inBeverly Lynds’Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into areflection nebula. It is fitting that the Baby Eagle is located in theTaurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to formbaby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. TheOrion Nebula, for example, was seen bythe Mayansasa cosmic fire of creation. TheCoal Sack Nebulaforms the head of theCelestial Emuin some Aboriginal cultures.What creature do you see?Tomorrow's picture:Did you catch the Geminids?]]></description>
   </item>
 </channel>
 </rss>
