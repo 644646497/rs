@@ -4,7 +4,33 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Thu, 17 Dec 2026 17:23:05 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 23:13:23 GMT</lastBuildDate>
+  <item>
+    <title>研究员宁愿放弃漏洞赏金，也要公开苹果「iOS 沙箱逃逸」零时差漏洞</title>
+    <link>https://infosecu.technews.tw/2026/12/18/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/</link>
+    <guid>https://infosecu.technews.tw/2026/12/18/researcher-forfeits-bug-bounty-publishes-ios-sandbox-escape-zero-day/</guid>
+    <pubDate>Thu, 17 Dec 2026 23:10:22 +0000</pubDate>
+    <description><![CDATA[据 AppleInsider 报导，早在大约 5 个月前，在 GitHub 上注册 lostfnm 帐号的资安研究人员 Simon Munch 便已向苹果通报一个 iOS 零时差漏洞，但直到现在仍迟迟未见苹果有任何修补的动作。Munch决定宁可放弃漏洞赏金，在 12 月 11 日公开这项发现。
+
+该漏洞被 Munch 命名为「hotd0g」。一旦成功利用该漏洞链，可能让存在漏洞的 iOS 装置上的恶意 App 存取其沙箱之外的档案，包括与其他 App 相关的本机内容，以及行动装置使用者 Library 目录中的档案（例如使用者偏好设定、网页浏览纪录等）。
+
+根据化名 Lost 的 Munch 在 GitHub 上发布的漏洞技术说明，「hotd0g」是由三项安全漏洞串联而成的漏洞链。第一个漏洞是，iOS 负责处理「捷径」的 siriactionsd 系统服务，在处理档案书签时，并未适当检查权限。
+
+第二个漏洞是 siriactionsd 服务未能验证书签资料中档案识别码的完整性，恶意 App 便可能在未经授权的情况下，突破施加在自身的沙箱限制，存取沙箱之外的档案。
+
+第三个是 PhotosFileProvider 元件中存在路径遍历（path traversal）漏洞，这会使得恶意 App 的存取范围进一步扩大至其他 App 的专属资料容器里。如此一来，恶意 App 就有可能从中窃得敏感资料，甚至篡改档案，对苹果使用者构成重大安全风险。
+
+显而易见的，面对如此风险的零时差漏洞，苹果官方理应迅速发布修补程式以杜绝任何可能的恶意攻击，但事实必非如此。Lost 早在 7 月 24 日便已向苹果官方通报该漏洞链，但在 iOS 27.3 正式版中仍未获得修补。
+
+虽然目前苹果仍未有任何回应，但随著该漏洞链的曝光，后续可能引发零时差漏洞攻击，苹果已处于「箭在弦上，不得不发」之境，所以该漏洞的修补也是迟早的事。]]></description>
+  </item>
+  <item>
+    <title>安森美推动 SiC JFET 进军车用市场，与 MOSFET 展开双轨分工</title>
+    <link>https://technews.tw/2026/12/18/onsemi-sic-jfet-automotive-mosfet-dual-track/</link>
+    <guid>https://technews.tw/2026/12/18/onsemi-sic-jfet-automotive-mosfet-dual-track/</guid>
+    <pubDate>Thu, 17 Dec 2026 23:00:01 +0000</pubDate>
+    <description><![CDATA[2026 年 11 月底安森美（onsemi）宣布旗下 EliteSiC JFET 技术获 Nidec Mobility 选用，将导入混合动力车 DC-DC 转换器。该技术主要是透过 Cascode 与双闸极封装改良，帮助 SiC JFET 克服安全疑虑，并凭借低比导通电阻、无闸氧退化问题等优势，避开 SiC MOSFET 主导的主驱逆变器红海，转而在高频 DC-DC 转换器领域找到差异化切入点，重新定义车用功率半导体的市场分工。本篇文章将带你了解 :架构改良化解常通型痛点，释放物理极限优势避开主驱红海，精准切入高频电源与配电大厂双线并进，功率器件迈向精细化分工]]></description>
+  </item>
   <item>
     <title>威刚斥资 1.72 亿元认购撼讯私募股，布局电竞与工控市场</title>
     <link>https://finance.technews.tw/2026/12/17/adata-invests-nt172-million-to-subscribe-to-tul-corporations-private-placement-shares/</link>
@@ -281,56 +307,6 @@ AI 除了改变网路流量结构，也加快资安漏洞的发现速度，使�
 全球网路基础架构也随著低轨卫星通讯服务普及而出现变化，据 Cloudflare 统计，Starlink 已跻身全球 114 个国家及地区的前五大网际网路服务供应商之列，并在其中 14 个国家及地区排名第一。
 
 值得注意的是，尽管全球网路基础架构持续完善，今年仍有四分之三的网际网路中断事件源于电网故障、战争或政府指令，而非网路基础架构本身发生故障，显示外部因素仍是影响全球网路服务稳定性的主要原因。]]></description>
-  </item>
-  <item>
-    <title>长途转场除了加油还得供氧，美陆军为 MV-75 寻求可拆式制氧系统</title>
-    <link>https://technews.tw/2026/12/17/us-army-is-seeking-roll-onoff-oxygen-generators-for-the-mv-75s/</link>
-    <guid>https://technews.tw/2026/12/17/us-army-is-seeking-roll-onoff-oxygen-generators-for-the-mv-75s/</guid>
-    <pubDate>Thu, 17 Dec 2026 08:36:33 +0000</pubDate>
-    <description><![CDATA[美国陆军近日向厂商征询适用于 MV-75「夏安二型」（Cheyenne II）倾斜旋翼机的可拆式制氧系统，希望让这款机舱未加压的新一代突击机能在高空长途巡航，自行飞往太平洋各地的前进基地。
-
-根据美国陆军航空暨飞弹司令部（AMCOM）近日公告，这套系统需要能在最高 18,000 英尺（约 5,486 公尺）气压高度下，为至少两名飞行员和一名非驾驶机组员持续供氧约 7 小时。
-
-陆军希望这套滚装式（Roll-on/Roll-off，RORO）设备能放进宽 24 公分、深 40 公分、高 70 公分的空间内，无须对机体做永久性改装，并可在机上自行制氧，减少对氧气瓶和地面充填设备的依赖。
-
-2022 年底，贝尔（Bell）以 V-280 英勇式（Valor）赢得美国陆军「未来长程突击机」（FLRAA）竞标，由这款验证机发展而来的 MV-75 将逐步取代部分 UH-60 黑鹰直升机，不过受到经费短缺影响，首架测试机最快得等到 2027 年才能交付。
-
-陆军预估夏安二型的速度和航程约为黑鹰的两倍，MV-75 巡航时速约 515 公里，最大航程约 1,480 公里，实际能飞多远则视酬载、天候和飞行高度而定。
-
-由于高空空气较稀薄，MV-75 以定翼机模式在高空巡航有助于节省燃油，不过若没有额外供氧，飞行高度就会受到限制，碰到恶劣天候时还可能得绕道，增加油耗和飞行时间。
-
-2022 年美国海军陆战队派出 4 架同样没有加压机舱的 MV-22B 鱼鹰式（Osprey），从夏威夷飞往菲律宾参加「肩并肩」（Balikatan）演习，光是夏威夷到第一站威克岛（Wake Island）的航程就达 3,700 公里，途中还得由 KC-130J 空中加油 3 次。
-
-美国陆军目前正为第 160 特种作战航空团开发配备空中受油探管的 MV-75，也在评估是否让一般陆航部队的夏安二型具备空中加油能力。
-
-对美军来说，战时若能让更多 MV-75 自行飞往前线，就能将大型运输机的舱位留给人员和重装备，夏安二型抵达前进基地后，地勤人员则可卸下制氧设备，腾出机舱空间载运部队执行低空突击任务。
-
-（首图来源：Danazar,CC BY-SA 4.0, via Wikimedia Commons）]]></description>
-  </item>
-  <item>
-    <title>GPT-6.3 Astra 看手指动作就能猜出手机 PIN 码？测试影片网上疯传</title>
-    <link>https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/</link>
-    <guid>https://technews.tw/2026/12/17/can-gpt-6-3-astra-guess-your-phone-s-pin-just-by-watching-you-type/</guid>
-    <pubDate>Thu, 17 Dec 2026 08:34:24 +0000</pubDate>
-    <description><![CDATA[一段来自美国新创公司 Intelligence 的影片在社群平台上疯传，利用 OpenAI 的 GPT-6.3 Astra 模型进行分析，单凭观看使用者的拇指点击方式，就能推算出手机 PIN 码。
-
-Intelligence 透过一台 MacBook 的网路摄影机与 Photo Booth 应用程式录制，执行 5 项测试，借此模拟不法人士可能如何在公共场合拍摄他人使用手机，从中推敲出密码。以网路摄影机角度可以看出，所有测试完全挡住手机萤幕，其中 4 项测试中，Astra 在 10 次尝试内成功猜出测试者的 PIN 码。
-
-作为对比，Google 的 Gemini 4 Neon 在 5 项测试中成功猜出 PIN 码一次，Anthropic 的 Claude Opus 5.5 则因未取得「防御用途存取权」（Defense Access）而拒绝参与，因此未能猜出任何 PIN 码。
-
-这段在 12 月 15 日上传至 X 平台的影片，是研究人员 John Fish 为 Intelligence 进行的小型研究专案，贴文中未附上方法论的说明或研究论文，它所呈现的只是 Astra 猜出 4 位数手机 PIN 码的过程，并非英数字元混合的密码。
-
-GPT-6.3 Astra can guess your phone password from a video.
-
-In 4 out of 5 videos taken with the phone screen completely obscured, 6.3 Astra guessed the correct password within its first 10 tries. https://t.co/kRafretCTy
-
-— Intelligence (DesignArena) (@Intelligence_ai)December 16, 2026
-
-外媒 Android Authority 追踪报导指出，Astra 被要求猜测的所有数字，其实用了 Google 随机数字产生器，产生如同 4 位数 PIN 码。影片其实包含输入 PIN 码的声音，但 Astra 并没有利用声音来分析。每项测试都会产出 10 组最有可能的 PIN 码，猜测过程没有获得任何建议与回馈，因此模型无法从错误答案来学习。
-
-更出色的影像与音讯感知，是 Astra 的两项招牌能力。这款本身属于旗舰模型，目前在 Vals 与 BenchLM 等基准测试位居第一，研究人员以各种高难度的视觉任务来测试这款模型，不足以为奇。即便如此，Intelligence 这段影片引发外界对于 AI 时代个人隐私与资安保护的种种疑虑。
-
-接下来，研究人员可能试图对猜测按键输入、猜测密码、猜测笔迹、以及还原碎纸文件等测试加重深度与广度，探索更多可能性，以验证 Astra 的实际能力。]]></description>
   </item>
 </channel>
 </rss>
