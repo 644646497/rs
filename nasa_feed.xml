@@ -4,7 +4,28 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Wed, 16 Dec 2026 23:40:46 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 04:06:02 GMT</lastBuildDate>
+  <item>
+    <title>Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim</title>
+    <link>https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/</link>
+    <guid>https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/</guid>
+    <pubDate>Wed, 16 Dec 2026 23:03:19 +0000</pubDate>
+    <description><![CDATA[Written by Margaret Deahn, Ph.D. candidate at Purdue University
+
+In August of 2024, NASA’s Mars 2020 Perseverance rover began traversing the Jezero crater rim. But before the rover could begin its climb, the team needed a context map to help them identify targets of interest for investigation by the rover. About one year before the rover began its ascent, a group of Mars 2020 scientists worked together to map the rock units of the rim and place them in their regional context.
+
+How do over 30 scientists make a map together? First, we divide Jezero crater’s rim into 36 quadrangles or “quads.” To help keep us organized, we informally name each quad after an Earth-based national park or preserve. We assemble a team of mappers to draw contacts (or boundaries between different rock types) in the individual quads, and a group of three Mapping Specialists to compile the individual quads into one big file. The Mapping Lead then carefully edits the contacts to be consistent across all 36 quads, writes descriptions for each rock type, and finalizes the geologic map.
+
+Our geologic map represents the materials we are observing from orbit (Figure a, in the accompanying graphic). However, the rim of Jezero crater is very eroded, and scientists are interested in how different rock outcrops investigated by the rover may be connected to one another. Therefore, we created a more simplified “interpreted bedrock map” (Figure b in the above graphic), including nine rock units that recorded the formation of both Jezero crater itself and the Isidis basin, the last giant impact on Mars. We also find evidence of rock units that may be even older than the Isidis basin, which would make them the oldest in-place bedrock ever explored on any planet. The rover's science team is currently using these maps to locate regions of interest for in situ analysis and sampling for potential future return to Earth via Mars Sample Return.
+
+If you’re interested in learning more about the crater rim mapping effort and those who helped make it possible, please check out the recently published research article,“Mapping the Western Jezero Crater Rim From Orbit: Connections to Regional Geologic Units and Context for Exploration by the Mars 2020 Perseverance Rover.”
+
+Explore this collection of Mars images, videos, resources, PDFs, and toolkits. Discover valuable content designed to inform, educate, and inspire,…
+
+Each robotic explorer sent to the Red Planet has its own unique capabilities driven by science. Many attributes of a…
+
+The Mars Perseverance rover is the first leg the Mars Sample Return Campaign’s interplanetary relay team. Its job is to…]]></description>
+  </item>
   <item>
     <title>NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!</title>
     <link>https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/</link>
@@ -241,35 +262,6 @@ Moreland provided technical and organizational support for the ARC-ANGEL system,
 Mentors: Robert Southers and Hector Perez
 
 Gannon helped bridge gaps between Safety and Mission Assurance and Center Operations Directorates by developing a survey to improve the reporting of facility and hardware damage, mishaps, and close calls. She also supported ]]></description>
-  </item>
-  <item>
-    <title>NASA Sets Coverage for Crew-13 Dragon Space Station Relocation</title>
-    <link>https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/</link>
-    <guid>https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/</guid>
-    <pubDate>Tue, 15 Dec 2026 18:21:41 +0000</pubDate>
-    <description><![CDATA[Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.
-
-Four crew members aboard the International Space Station will relocate their Dragon spacecraft to a different docking port on Monday, Dec. 21, clearing the Harmony module’s forward port for upcoming spacecraft operations.
-
-Port relocation coverage will stream live beginning at 6 a.m. EST through a variety of platforms. Learn where to watch online:
-
-NASA astronautsJessica WatkinsandLuke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and Roscosmos cosmonaut Sergey Teteryatnikov will relocate their SpaceX Dragon spacecraft from the forward port to the space-facing port of the orbiting laboratory’s Harmony module. The spacecraft is scheduled to undock at 6:20 a.m. and redock at approximately 7 a.m. Flight controllers at NASA’s Johnson Space Center in Houston and SpaceX’s facility in Hawthorne, California, will monitor the operation. This will be the sixth port relocation of a crewed Dragon spacecraft.
-
-The opening of Harmony’s forward port supports the launch of NASA’s Boeing Starliner-1 mission to the orbital outpost. Starliner-1 will evaluate the system’s technical performance and validate planned spacecraft redesigns needed to support future crew rotations as early as 2028.
-
-NASA’s SpaceX Crew-13 missionlaunchedon Oct. 1 from Cape Canaveral Space Force Station in Florida and docked later that day, setting a record for the fastest launch-to-docking by a U.S. spacecraft in space station history.
-
-Crew-13 is scheduled to return to Earth in spring 2027 following a brief handover with the four crew members of NASA’s SpaceXCrew-14mission.
-
-Follow space station updates on the International Space Stationblog, on X at@NASASpaceOpsand@space_station, and on the International Space Station’sFacebookandInstagramaccounts.
-
-Learn more about NASA’s Crew-13 mission at:
-
-https://www.nasa.gov/mission/nasas-spacex-crew-13/
-
-Jimi RussellHeadquarters, Washington202-358-1100james.j.russell@nasa.gov
-
-Sandra JonesJohnson Space Center, Houston281-483-5111sandra.p.jones@nasa.gov]]></description>
   </item>
 </channel>
 </rss>
