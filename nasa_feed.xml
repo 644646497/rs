@@ -4,7 +4,53 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Thu, 17 Dec 2026 04:06:02 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 12:10:35 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 17 – Geminids Between Winter Walnut Trees</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/</guid>
+    <pubDate>Thu, 17 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:Do youmake a wishwhen you see a shooting star? You could have made about fiftywishesper hour when theGeminidsmeteor showerpeakedthis year on the night of December 13. This composite image was taken inTorraño,Spain, one day before the peak. It combines almost three hours of total exposure time and nearly one thousand frames. The walnut trees in the foreground are bare, as suits them approaching theNorthern Hemisphere'swinter. If you missed the peak, you may still be able to catch some stragglers tonight coming from the direction of the constellation ofGemini, the Twins, or you might look out for one of thenext opportunities. Unusually formeteor showers, the Geminids are caused by dust grains from anasteroid, not by acomet.Asteroid 3200 Phaethonwas named after theson of the sun godin Greek mythology, whose wish it was todrive the chariot of the sunfor one day, with ratherunfortunate results.Gallery:Geminids Meteor Shower of 2026Tomorrow's picture:what's next?]]></description>
+  </item>
+  <item>
+    <title>Terra’s Parting Shot</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/</guid>
+    <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
+    <description><![CDATA[The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.
+
+When NASA’sTerrasatellite captured its first images in February 2000, music came on CDs, the internet came through a phone line, and the International Space Station had yet to host its first crew. Almost 27 years later, the satellite has taken its last look at Earth.
+
+This image on the left, acquired by Terra’sMODIS(Moderate Resolution Imaging Spectroradiometer) on February 24, 2000, was among the instrument’s first scenes and its first view of the Gulf Coast, shown here from the Texas Coastal Bend to the Mississippi River Delta. The image on the right shows Terra’s final image of the same area, captured by MODIS on November 30, 2026. (Terrastopped collecting science dataon December 1, but it did not pass over this part of the planet on that day.)
+
+Cloud cover hides much of the change to the delta area’s land and water in this image pair. But Terra’s daily observations have filled in the gaps. For instance, MODIS data have helped scientists quantify changes in thedelta’s sediment concentrationover two decades, revealed flooding along the Gulf Coast afterHurricane Katrina in 2005andHurricane Harvey in 2017, and captured theoil slickthat lingered near the delta in 2010.
+
+Elsewhere, Terra’s MODIS has documented some of the planet’s most striking changes, such as the continuedshrinking of the Aral Seain Central Asia and thecollapse of the Larsen B Ice Shelfin Antarctica. Combined with observations from the MODIS on NASA’s Aqua satellite, its data have helped scientists mapglobal trends in greening.
+
+Terra launchedon December 18, 1999, as the first flagship satellite of NASA’s Earth Observing System (EOS), a fleet of satellites designed to study the planet as a connected system. Alongside MODIS, Terra carried four other instruments, which together have provided a broader and deeper understanding of our planet. Their contributions are too numerous to list here, but a few examples stand out.
+
+Terra’sASTER(Advanced Spaceborne Thermal Emission and Reflection Radiometer) collected stereo imagery that scientists used to produce aglobal digital elevation model, whileCERES(Clouds and the Earth’s Radiant Energy System) data allowed scientists to calculate how much energyEarth absorbs and radiatesback to space.MISR(Multi-angle Imaging SpectroRadiometer) viewed the planet from multiple angles, revealing the heights of smoke andvolcanic plumesand details about other airborne particles, whileMOPITT(Measurements of Pollution in the Troposphere)tracked carbon monoxidefrom fires and pollution.
+
+MODIS was the last of the satellite's instruments to be powered down, and Terra's remaining fuel will be used to lower the spacecraft's orbit before it is completely decommissioned. But Terra, designed as a six-year mission, leaves behind a nearly 27-year legacy of data that scientists can continue to access. NASA’sAquasatellite, another aging member of the EOS flagship fleet, still collects similar MODIS data, though it passes overhead in the afternoon rather than in the morning. The newer VIIRS instruments on the NOAA-20 and NOAA-21 satellites are carrying the record of daily observations forward.
+
+NASA Earth Observatory images by Lauren Dauphin, using MODIS data from NASA EOSDISLANCEandGIBS/Worldview. Story by Kathryn Hansen.
+
+Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
+
+The tilt in Earth's axis of rotation makes the apparent position of continents shift with the seasons in imagery from…
+
+New animations from NASA's PREFIRE mission reveal two years of seasonal temperature swings at the Arctic and Antarctic.
+
+A next-generation geodetic instrument developed by NASA, part of a network that helps measure satellites’ orbits and the planet’s shape,…
+
+Subscribe to the Earth Observatory and get the Earth in your inbox.
+
+NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
+
+Open access to NASA’s archive of Earth science data]]></description>
+  </item>
   <item>
     <title>Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim</title>
     <link>https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/</link>
@@ -174,94 +220,6 @@ Explore an assortment of galaxies with Hubble.]]></description>
     <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
 
 Explanation:From Baby Eagle to baby stars!Today’s imagerevealsLBN 777, also known as theBaby Eagle Nebula. Despite being relatively faint, this nebula is listed inBeverly Lynds’Catalogue of Bright Nebulas. Its yellow-brown glow is not produced by the cloud itself. Instead, starlight scatters off of tiny dust grains, turning an otherwise dark region of space into areflection nebula. It is fitting that the Baby Eagle is located in theTaurus Molecular Cloud, a network of cold clouds of dust and molecular hydrogen that clump together to formbaby stars. The Baby Eagle Nebula is also known as the Vulture Head Nebula. The habit of seeing familiar forms in the sky connects modern astrophotography with humanity’s oldest sky stories. TheOrion Nebula, for example, was seen bythe Mayansasa cosmic fire of creation. TheCoal Sack Nebulaforms the head of theCelestial Emuin some Aboriginal cultures.What creature do you see?Tomorrow's picture:Did you catch the Geminids?]]></description>
-  </item>
-  <item>
-    <title>Aqua Satellite Eyes Punjab Fires</title>
-    <link>https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/</link>
-    <guid>https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/</guid>
-    <pubDate>Wed, 16 Dec 2026 05:01:00 +0000</pubDate>
-    <description><![CDATA[The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.
-
-Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’sthe seasonwhen many farmers in Punjab and other states rush to burn off plant"stubble"after the rice harvest as they prepare to sow winter wheat. The practice contributes topollution surgesthat can pushparticulate matterconcentrations well above the amount considered safe, affecting hundreds of millions of people in the densely populatedIndo-Gangetic Plain.Remote-sensingscientists and other observers track the burning season every year using a range of satellites. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’sAquasatellite. For nearly two decades, the nearly 25-year-old satellite observed fire activity daily at 1:35 p.m. local time. But starting in 2022, dwindling fuel supplies prevented flight engineers from correcting for atmospheric drag, leading to slight shifts in its orbit that have pushed passes progressivelylater into the afternoon. By 2026, its afternoon passes over Punjab occurred about two and a half hours later.
-
-“The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” saidHiren Jethva, a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade.
-
-MODIS(Moderate Resolution Imaging Spectroradiometer), a sensor on Aqua, captured the images above and below at about 4 p.m. local time (10:30 Universal Time) on November 8, 2026. That date, which coincided with Diwali festivities, fell within the busiest week for crop burning in 2026, according to Jethva. The small, circular plumes topped with puffs of white smoke scattered throughout the image are signs of “fresh, undiluted and unmixed smoke,” he said.
-
-Jethva’s calculationsshow that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 forVIIRS(Visible Infrared Imaging Radiometer Suite), a similar sensor on theNOAA-20 satellitethat makes observations at about 1 p.m. The much higher counts from Aqua’s MODIS are the result of a trend toward later burning times by farmers in that state, Jethva said. (Owing to differences in the fire-detection capabilities ofMODIS and VIIRS, Jethva uses ascaling relationshipto convert MODIS observations to a VIIRS-likespatial resolution.)
-
-Jethva emphasized that context is required to properly interpret fire counts from MODIS and VIIRS because these sensors capture fire activity only during select times of the day and don’t detect every fire. For a more complete picture of fire activity, he recommends consideringa wide rangeof data sources. It’s important, for instance, to consider how fire activity varies hourly by using observations fromgeostationary satellites. And other satellites and sensors that track the area of farmland burned each season and how much smoke is in the air are important for assessing long-term trends in fire activity, he said.
-
-“We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said. “But fire counts from MODIS and VIIRS are just one piece of the puzzle.”
-
-NASA Earth Observatory images by Michala Garrison, using MODIS data from NASAEOSDIS LANCEandGIBS/Worldview.Story by Adam Voiland.
-
-Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
-
-During El Niño, a cascade of fires across the tropics begins in equatorial Asia and continues in the central and…
-
-With Indonesia gripped by drought, fires are smoldering on the surface and underground.
-
-NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler,…
-
-Subscribe to the Earth Observatory and get the Earth in your inbox.
-
-NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
-
-Open access to NASA’s archive of Earth science data]]></description>
-  </item>
-  <item>
-    <title>Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors</title>
-    <link>https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/</link>
-    <guid>https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/</guid>
-    <pubDate>Wed, 16 Dec 2026 00:30:35 +0000</pubDate>
-    <description><![CDATA[Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration.
-
-The JSC Intern Impact Award and Inspiring Mentor Award recognizes interns who demonstrate initiative, creativity, and technical expertise, as well as the mentors who dedicate their time to developing the next generation of NASA talent.
-
-Hatler led shock testing of Orion’s pilot mortar assemblies, which deploy the pilot parachutes that pull out the spacecraft’s main parachutes for a safe splashdown. He developed test plans and procedures, prepared test fixtures, led a team of technicians and a quality assurance inspector, and analyzed data to verify that the hardware could withstand forces expected during flight. He completed the project ahead of schedule while meeting all technical requirements, helping advance hardware toward flight certification for Artemis III and beyond.
-
-“This performance significantly exceeded expectations for an intern-level position, demonstrating technical competence, professional maturity, and ownership that directly supported Orion program critical path activities,” Hacker said.
-
-Britney Phan | Flight Mechanics and Trajectory Design
-
-Phan developed, implemented, and tested code and trajectory files used by the Artemis IV mission design team to assess an abort posture from a new lunar orbit. Her findings informed discussions across multiple Artemis program teams and working groups.
-
-“Her analysis has been presented at several forums leading to the top of the Artemis program, and her findings are shaping the mission design for Artemis IV and beyond,” Brown said.
-
-Reid supported critical thermal performance testing of the Spacesuit Water Membrane Evaporator and conducted market research to identify opportunities to improve cartridge manufacturing and mitigate risks. She researched materials, consulted manufacturers and a subject matter expert, and presented her findings to the team.
-
-“What stands out most about LaDonna is her initiative and willingness to take on new challenges,” Ho said. “She consistently goes out of her way to find additional tasks, takes the initiative to get the training she needs, and works independently to figure things out.”
-
-Bella Grayson | Flight Mechanics and Trajectory Design
-
-Grayson integrated a powered descent guidance algorithm for Blue Origin’s lunar lander into Copernicus, a software NASA uses to help with mission design, to improve the fidelity of trajectory simulations. She completed the project ahead of schedule while learning new software, programming, and optimization techniques. Her work is already supporting trajectory analyses for human landing systems.
-
-“Her enthusiasm and curiosity stood out; she studied the relevant literature and consistently asked insightful questions,” her nomination read. “Bella is a team player who welcomes feedback. She is exceptionally capable, and we expect her to have a very successful career.”
-
-Zhaohan Sun | Astronaut Health and Performance System Development
-
-Sun helped prepare a NASA technology known as the ARC-ANGEL system, which was developed to offload a space suited test subject’s arms for human-in-the-loop evaluations in Johnson’s Active Response Gravity Offload System (ARGOS) facility. His contributions included designing and installing motor covers, updating software and firmware, and conducting tests to assess system safety and performance.
-
-“Without his contributions, ARGOS evaluation would have been significantly delayed with a confidence level in system behavior much reduced,” Beck said.
-
-Issa Alkhoury | Astronaut Health and Performance System Development
-
-Alkhoury also supported preparations for ARC-ANGEL evaluations in ARGOS. His work included developing mechanical safety features, updating software, configuring computing hardware, modifying electronics enclosures, and conducting bench testing.
-
-“Issa has been instrumental in preparing our ARC-ANGEL system for human-in-the-loop evaluation in the ARGOS facility,” Beck said.
-
-Christina Moreland | Astronaut Health and Performance System Development
-
-Moreland provided technical and organizational support for the ARC-ANGEL system, coordinating activities among team members and external stakeholders. Her technical contributions included sensor coding updates, improvements to the system’s user interface, and feedback from laboratory evaluations.
-
-“Christina provided leadership in her de facto role of team coordinator, gently but effectively pushing priorities to the team,” Beck said.
-
-“Without Christina’s contributions, ARGOS evaluation would likely not have happened in 2027.”
-
-Mentors: Robert Southers and Hector Perez
-
-Gannon helped bridge gaps between Safety and Mission Assurance and Center Operations Directorates by developing a survey to improve the reporting of facility and hardware damage, mishaps, and close calls. She also supported ]]></description>
   </item>
 </channel>
 </rss>
