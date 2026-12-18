@@ -4,7 +4,115 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Fri, 18 Dec 2026 17:11:58 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 21:28:46 GMT</lastBuildDate>
+  <item>
+    <title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
+    <link>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/</link>
+    <guid>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/</guid>
+    <pubDate>Fri, 18 Dec 2026 20:21:49 +0000</pubDate>
+    <description><![CDATA[An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration.
+
+Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic, or super-cold, fluid management technologies in low Earth orbit over nine months. Developed by Eta Space in collaboration with NASA, the mission will demonstrate how liquid oxygen behaves in microgravity, how it can be controlled, and methods to reduce the amount that boils off. These advancements are crucial for creating in-space propellant depots that could refuel spacecraft before they travel to the Moon, Mars, and beyond.
+
+“Demonstrating cryogenic fluid management in orbit is a pivotal step enabling the next steps in space exploration,” said Sean Kenny, acting manager of NASA’s Cryogenic Fluid Management Portfolio Project at the agency’s Marshall Space Flight Center in Huntsville, Alabama. “What excites us about LOXSAT is that it gives us our first opportunity to observe multiple technologies working together in the environment where propellant depots will operate, rather than in a lab or in a simulation. The data we collect will help define how exploration vehicles refuel and extend their missions for decades to come.”
+
+The LOXSAT payload is integrated with a Rocket Lab Photon satellite bus spacecraft and will launch aboard the company’s Electron rocket. Launch is scheduled for late December from Rocket Lab’s Launch Complex 1 on New Zealand’s Mahia Peninsula.
+
+Cryogenic propellants present numerous challenges. They boil into a vapor if they are not kept extremely cold, about minus 300 degrees Fahrenheit minimum in the case of liquid oxygen. Eta Space engineers will use LOXSAT to evaluate several methods to reduce boiloff, including a refrigerator-like cryocooler and multiple layers of reflective insulation designed to shield the tank from solar and spacecraft heat.
+
+The demonstration also will address the difficulty of moving propellant in microgravity, where liquids float and cling to surfaces. It will test three methods for transferring propellant between two internal tanks, using a mechanical pump, pressurizing the tank with helium gas, and heating the tank to increase pressure and drive fluid transfer. A camera inside the tank will capture video and images of how the propellant behaves, which will help Eta Space and NASA validate design and analysis models.
+
+“Handling super‑cold propellants in space is fundamentally different from doing it on the ground,” said Travis Belcher, NASA project manager for LOXSAT at NASA Marshall. “Without gravity, fluids behave in ways that challenge every part of the system. What’s unique about LOXSAT is that it brings these systems together in a coordinated way so we can see how they interact. Those insights could guide development of the hardware we’ll use for full-scale orbital refueling.”
+
+Eta Space built LOXSAT as part of a NASATipping Pointopportunity, a mechanism designed to accelerate commercially promising space technology on the verge of maturity. Companies contribute a minimum percent of project costs based on company size.
+
+NASA’s LOXSAT team is comprised of members of the agency’s Cryogenic Fluid Management Portfolio Project from NASA Marshall, NASA’s Glenn Research Center in Cleveland, and NASA’s Kennedy Space Center in Florida. The portfolio is part of NASA’s Advanced Research and Technology Division within the agency’s Research and Technology Mission Directorate.
+
+To learn more about NASA’s advanced research, visit:
+
+Research and Technology Mission Directorate]]></description>
+  </item>
+  <item>
+    <title>NASA Takes Quantum Communications to Skies</title>
+    <link>https://www.nasa.gov/aeronautics/quantum-communications-first/</link>
+    <guid>https://www.nasa.gov/aeronautics/quantum-communications-first/</guid>
+    <pubDate>Fri, 18 Dec 2026 19:22:10 +0000</pubDate>
+    <description><![CDATA[In a first for U.S. researchers, NASA experts sent individual particles of light between an aircraft and a ground station, advancing research aimed to help create a future of secure, quantum communications.
+
+This research, recently conducted at NASA’s Glenn Research Center in Cleveland, marks an initial step toward incorporating existing airborne systems into nationwide quantum networks, which could transmit information more efficiently and securely, advancing aviation and space exploration.
+
+The research involved aNASA Pilatus PC-12 aircraftflying with laser communication equipment aboard. Engineers tracked it in real time using a rooftop telescope system at NASA Glenn’s Aerospace Communications Facility, which kept a precise line of sight to maintain the laser quantum link. Teams in the air and on the ground monitored the quantum signal, collected data, and adjusted the systems as conditions changed.
+
+“The test worked beautifully, performing close to expectations and delivering valuable data,” said Dr. John Lekki, lead engineer at NASA Glenn. “We could not have asked for better results on the path toward nationwide quantum networks.”
+
+NASA’s Quantum Aerospace Communications (QUARC) team designed the tests to potentially address a challenge for quantum communications: information loss in networks separated by long distances. Aircraft could help bridge those gaps, leading to stronger networks. The additional connections in the tests also gave researchers more opportunities to learn how quantum information could travel between aircraft, spacecraft, and ground stations.
+
+Quantum information can be stored in tiny particles of light called photons, allowing for highly secure connections. This technique uses the unique properties of quantum physics, which explains how matter and energy behave at very small scales. Quantum principles already support familiar technologies, such as lasers, smartphones, and GPS navigation.
+
+One important property in quantum physics is entanglement, a close connection between particles even when they are far apart. Researchers are exploring how it could enable new kinds of secure networks, powerful computers, and scientific tools.
+
+The challenge is distance. Today’s quantum networks often use fiber-optic cables and work best over shorter ranges. Quantum information can lose quality when sent over long distances.
+
+Airborne technology could complement fiber-optic cables by connecting networks across difficult terrain or it could facilitate connections when aircraft, spacecraft, or other moving platforms need to exchange information. Researchers are still studying how such a system could operate. Over time, airborne links might connect quantum sensors and computers across vast distances while helping protect the information that keeps technology running safely and reliably.
+
+The QUARC team brings together experts from aeronautics, space technology, and communications, drawing on insights from around the agency to strengthen mission safety and security.
+
+The team is supported by NASA’s Aeronautics Flight Accelerator, an initiative that makes flight tests a regular part of research. More frequent flights allow researchers to test ideas, learn faster, develop technology, and build critical skills.
+
+For QUARC, this means moving quickly from an idea to lab experiments and then flight tests. The team is using the PC‑12 aircraft to build a scalable testbed that combines laser communications with quantum channels.
+
+“The excitement is real – from tracking the plane, adjusting equipment, and celebrating each successful connection,” Lekki said. “This is how our team operates: testing, tweaking, and learning together.”
+
+The research includes three flight campaigns. The first, which concluded in December, proved a quantum signal could travel between an aircraft and the ground. Next, the team plans to distribute entanglement between distant locations. Finally, the team will explore linking connections through entanglement swapping, which joins separate networks. This is a key step toward building larger U.S. quantum networks which could protect systems that guide aircraft and missions.
+
+The benefits could extend beyond aviation and space exploration. Future quantum networks may support scientific research, strengthen communications systems, and create opportunities in the growing quantum economy.
+
+By taking quantum research out of the lab and into the sky, NASA is leading the way in quantum-secure aviation and building the foundation for the next era of connected technologies.
+
+This research is supported by multiple NASA centers and through NASA’s Integrated Methods and Research project within the Research Innovation and Technology Program. This program is a part of NASA’s Aeronautics Division under its Research and Technology Mission Directorate.
+
+NASA Glenn leads hardware development and flight-ready engineering for QUARC. The center’s Aerospace Communications Facility connects advanced labs to roo]]></description>
+  </item>
+  <item>
+    <title>Space Station Festivities</title>
+    <link>https://www.nasa.gov/image-article/space-station-festivities/</link>
+    <guid>https://www.nasa.gov/image-article/space-station-festivities/</guid>
+    <pubDate>Fri, 18 Dec 2026 17:10:13 +0000</pubDate>
+    <description><![CDATA[NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station’s Unity module on Dec. 14, 2026.]]></description>
+  </item>
+  <item>
+    <title>NASA’s Dragonfly Gears Up to Probe Titan, Element by Element</title>
+    <link>https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/</link>
+    <guid>https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/</guid>
+    <pubDate>Fri, 18 Dec 2026 16:56:28 +0000</pubDate>
+    <description><![CDATA[Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS), was integrated with the spacecraft in late November.
+
+Dragonfly is scheduled to launch in July 2028 and reach Titan in late 2034.
+
+From a mounting point on one of Dragonfly’s landing skids and exposed to Titan’s frigid atmosphere, the DraGNS gamma-ray spectrometer uses gamma rays to characterize the ground beneath the rotorcraft each time it lands on Titan’s surface. The DraGNS neutron spectrometer is mounted in Dragonfly’s comparatively cozy interior, where it will measure neutrons reflected from Titan’s surface. Both neutrons and gamma rays allow scientists to assess the surface’s elemental composition and evaluate the best sites for more detailed chemical analyses.
+
+“The DraGNS instrument gives us a way to study the composition and layering of Titan’s surface materials,” said Jack Wilson, the DraGNS instrument scientist at APL. “We know Titan has complex organic molecules on its surface, but DraGNS can measure the depth of an underlying near-surface water-ice layer, for example. And DraGNS will tell us whether each site is different from what we’ve seen before.”
+
+Titan’s chemical and geological processes present a picture that is in many ways like a photo negative of those on Earth. Methane and ethane, which exist as lighter-than-air gases on our planet, exist in liquid form on Titan and behave much like water does here – falling as rain, running in rivers, pooling in lakes and seas, and evaporating to form clouds. Over untold millennia these forces have carved Titan’s cryogenic landscape of water ice and organic sediments into its present geological configuration. Scientists suspect Titan’s processes may have even formed prebiotic chemistry, the precursors for life, and DraGNS could provide the first clues to the available elemental building blocks.
+
+A collaboration between APL and Lawrence Livermore National Laboratory (LLNL), DraGNS builds on a long line of similar APL-developed sensors, including instruments launched on NASA’s MESSENGER mission to Mercury in 2004, NASA’s Psyche mission to explore a metal-rich asteroid in 2023, and the MEGANE instrument aboard JAXA’s (Japan Aerospace Exploration Agency’s) Martian Moons Exploration (MMX) mission that launched in October.
+
+“Even in such a distinguished collection of similar instruments, DraGNS stands out,” said APL’s David Lawrence, science lead on DraGNS, noting that its gamma-ray sensor is equipped with custom electronics capable of operating in Titan’s ultra-cold climate, which hovers around minus 290 degrees Fahrenheit (minus 179 degrees Celsius).
+
+Those chilly temperatures are also key to DraGNS’ unique cooling system.
+
+“Most gamma-ray instruments have required a cryocooler to operate, but Titan is cold enough that DraGNS can be chilled simply by convection,” said Morgan Burks, a nuclear physicist at Lawrence Livermore National Laboratory, and leader of DraGNS’s gamma-ray sensor development. “The DraGNS instrument builds upon the use of high-purity germanium detectors, which achieve great resolution at the extremely cold temperatures Dragonfly will encounter on Titan. Relying on passive cooling allowed us to eliminate the need for an electromechanical cryocooler and reduce the size, weight, and power of the instrument.”
+
+In addition, DraGNS will be carrying its own source of neutrons to make its measurements. “Titan’s thick atmosphere prevents cosmic rays from reaching the surface, so we have to bring our own neutrons to produce gamma rays and reflected neutrons,” Lawrence said.
+
+To make that possible, DraGNS has an additional component called the Field Illumination with Radioactive Elements, or FIRE. It’s a shielded piece of americium-beryllium, which produces a steady stream of neutrons as it radioactively decays. The team plans to install the FIRE subsystem on Dragonfly in spring 2027.
+
+Dragonfly is being designed and built under the direction of the Johns Hopkins Applied Physics Laboratory in Laurel, Maryland, which manages the mission for NASA. Elizabeth Turtle of APL is the principal investigator. Dragonfly is the fourth mission in NASA’s New Frontiers Program, managed by NASA’s Marshall Space Flight Center in Huntsville, Alabama, for the agency’s Science Mission Directorate in Washington.
+
+For more information on NASA’s Dragonfly mission, visit:
+
+Karen Fox / Molly WasserHeadquarters, Washington240-285-5155 / 240-419-1732karen.c.fox@nasa.gov/molly.l.wasser@nasa.govMike BuckleyJohns Hopkins Applied Physics Laboratory443-567-3145michael.buckley@jhuapl.edu]]></description>
+  </item>
   <item>
     <title>EIC: Earth Science Technology Office</title>
     <link>https://science.nasa.gov/svs/eic-earth-science-technology-office/</link>
@@ -102,80 +210,6 @@ The representative mission for MAGGIE will conduct four atmospheric and geophysi
 This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing and operating a jumping robot for cryogenic conditions; and developed and tested a robot prototype demonstrating aimed jumping in granular media simulants, in-flight orientation control, soft landing, rolling, and transitioning between rolling and jumping.
 
 Building on phase I results, we plan to conduct additional studies to demonstrate feasibility and improve capability for reliable autonomous operation. In phase II, we will develop candidate plans for scientific data collection and interfacing with a lander like Enceladus Orbilander, improve thermal models for operating in extreme cold, refine the design of the jumping mechanism, develop sensing and processing for autonomous jump mapping and planning, and test the system in representative granular simulants. If successful, this work advances the concept for a team of jumping robots to efficiently travel large distances over Enceladus’ surface while clearing obstacles to directly sample ocean-derived material ejected from jets near the south pole. Such measurements can improve understanding of the spatial and compositional variability of Enceladus’ plume and the mechanics of its jets. More broadly, small jumping robots could serve as partners to larger landers and rovers like Perseverance’s Ingenuity Helicopter, scouting and capturing imagery but operating in non-atmospheric environments where aerial vehicles cannot fly.]]></description>
-  </item>
-  <item>
-    <title>A Revolutionary Approach to Interplanetary Space Travel: A Multi-use Physiologic Suite for Studying Torpor in Animals for Space-health in Humans [STASH]</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/a-revolutionary-approach-to-interplanetary-space-travel-a-multi-use-physiologic-suite-for-studying-torpor-in-animals-for-space-health-in-humans-stash/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:22:33 +0000</pubDate>
-    <description><![CDATA[The overall purpose of this program is to apply hibernation in space travel while concurrently enhancing real-time physiological recording capabilities in space. The necessity of whole-organism, physiological recording for countermeasure development remains despite advances in cell and tissue techniques that do not recapitulate true system physiology where complex, multi-organ communication occurs. Vascular physiology is one such example of this complexity, and thrombosis risk remains unmitigated.
-
-Project STASH aims to advance the concept of utilizing hibernation in space to expand countermeasure options for pathologies such as thrombosis and enhance general physiological capabilities in space. Hibernation is defined by an energy-conserving state called torpor, which involves an active and often deep reduction in metabolic rate, with a concomitant decrease in awareness of the external environment. Torpor offers a promising approach to mitigating both the psychological and physiological stresses of space travel including muscle and bone atrophy and radiation injury. The space-based infrastructure needed to study torpor does not currently exist nor has it been studied in space, both of which are necessary for its potential application to human spaceflight.
-
-We propose to address this critical need through STASH, a long-term research initiative with a series of increasingly ambitious goals. The initial phase of STASH involves the construction of a REal-time Space PhYsiological Recording Suite (RESPYRS) for use on the ISS, commercial, and lunar stations which provides critical data needed to advance the concept of hibernation in space travel.
-
-RESPYRS would allow for temperature control as low as 5°C, adjustable air recirculation to enable real-time measurement of metabolism via oxygen consumption and total ventilation, body temperature, and heart rate. RESPYRS incorporates adjustable animal chamber sizes to accommodate a variety of hibernating and non-hibernating species enhancing its applicability. Development of this unit includes increasing autonomous function making it an attractive option for experimentation in the space environment beyond the ISS. RESPYRS is being developed in collaboration with BioServe Space Technologies, with significant design simplification achieved through integration with their Space Automated Biological Laboratory (SABL) unit, an existing resource on the ISS and future commercial stations.
-
-The short-term objectives of project STASH involve utilizing RESPYRS to conduct novel investigations into the fundamental science of hibernation within a microgravity environment. A key initial objective of this research will be to determine whether hibernation 1) occurs in the space environment and 2) provides the anticipated protection against thrombosis and bone and muscle loss. This determination will establish an undefined foundation for utilizing and translating hibernation’s potential benefits to human health.
-
-A medium-term goal of STASH is to determine the comparability of protective effects provided by hibernation-mimicking bioactive molecules and synthetic torpor induction methods relative to natural hibernation. As a longterm goal, during a crewed mission to Mars, human synthetic torpor could act as a relevant countermeasure that would change everything for space exploration, mitigating or eliminating every hazard included in NASA’s RIDGE acronym: Space Radiation, Isolation and Confinement, Distance from Earth, Gravity Fields, and Hostile/Closed Environments.
-
-STASH research will be essential to understanding how hibernation can mitigate space health risks, informing both biomimetic drug development and future space infrastructure to support interplanetary human torpor. The interest in hibernation use in space travel is growing, yet we still do not understand hibernation physiology in space. We feel that STASH is the epitome of the high-risk, high-reward projects for which NIAC was established.]]></description>
-  </item>
-  <item>
-    <title>Agnostic Life Finder: Autonomous Extraction, Concentration, and Analysis of Polyelectrolytes from Mars Ice</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/agnostic-life-finder-autonomous-extraction-concentration-and-analysis-of-polyelectrolytes-from-mars-ice/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:22:12 +0000</pubDate>
-    <description><![CDATA[Jan SpacekFoundation for Applied Molecular Evolution
-
-The Agnostic Life Finder, or ALF, provides a new way to search for life in Martian ice by including unknown life forms in the search and improving detection sensitivity by orders of magnitude. ALF is based on the Polyelectrolyte Theory of the Gene, which proposes that Darwinian evolution universally requires a linear polymer with a repeating charge to manage genetic information. On Earth, life relies on DNA and RNA, but other polyelectrolytes are possible elsewhere. ALF searches for any polyelectrolyte. Phase I showed extraction and concentration of DNA as a natural polyanion and synthetic polycationic polymers as alien-genetic-polymer analogs. Beyond Phase I, FfAME demonstrated higher-throughput concentration from liter-scale samples to ~10 mL, reproducible operation, long-term durability over 10 months of use, and cleaning protocols that remove detectable DNA carryover. Phase II builds on this combined body of results.
-
-Most life-detection instruments are limited to <1 mL sample sizes. In contrast, ALF will take large, silty, salty meltwater samples from Mars, release possible biological polyelectrolytes from cells and mineral particles, purify and concentrate those polymers 3000x or more, and provide analytical readout with proportionally increased sensitivity. Phase II will convert the existing TRL 4 ALF laboratory breadboard into a more compact TRL 5 semi-autonomous wet sample-processing prototype with an integrated analyzer. The target is to process 3 L of Mars-analog meltwater into ~1 mL polyanion fraction and ~1 mL polycation fraction.
-
-The proposed work will integrate working subsystems into one semi-automated sample-to-data chain. Melted sample water will pass first through a coarse particle exclusion step. Its salinity and pH will be adjusted as needed, including electrodialysis desalination for high-salt samples. A continuous flow-through sonicator will disrupt cells and help release polymers from mineral particles. The ALF electrodialysis stack will isolate polyanions and polycations from the sample stream, ensuring its agnosticity. Two pressure-driven ultrafiltration concentrators will reduce the analyte streams to <1 mL. The fractions will be routed to capillary electrophoresis with absorbance and fluorescence detection with or without prior digestion and fluorescent labeling. Electrochemical analysis will be a fallback option.
-
-The representative mission is a Mars Life Explorer-class ice-access lander. In that mission, a lander would acquire subsurface ice, melt a sample, and provide liquid water to ALF inside a thermally controlled payload environment. ALF will semi-autonomously perform all steps between sample acquisition and data output. The Phase II demonstration scale is one 3 L sample. Development beyond Phase II targets integration with more powerful analyzers (e.g. LC-MS).
-
-The main engineering risk is flow control through multiple liquid streams, pressures, salts, particles, bubbles, and analyzer interfaces. This risk is addressed by teaming with University of Florida microfluidics experts for wet-flow architecture and Stone Aerospace for automation and packaging. The main science risk is adsorption of charged genetic polymer candidates to fine mineral particles. This will be addressed by testing desalination and pH control, sonication, heating, and, if needed, surfactants.
-
-As major gaps for future life-detection missions, NASA’s latest search-for-life report identifies automated sample handling, purification, concentration from liters to milliliters, and delivery of analytes to instruments. ALF directly addresses all of these. If successful, Phase II will provide NASA with a prototype that concentrates genetic polymers, the least ambiguous class of biosignature, from Mars-relevant water samples. The result would strengthen in situ life detection, support planetary protection by monitoring forward contamination, and create a flexible sample-processing platform for future Mars ice mission.]]></description>
-  </item>
-  <item>
-    <title>Hybrid Observatory for Earthlike Exoplanets (HOEE)</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/hybrid-observatory-for-earthlike-exoplanets-hoee/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:21:17 +0000</pubDate>
-    <description><![CDATA[John MatherNASA Goddard Space Flight Center
-
-The objective of this Phase II study is to advance the mission architecture for the Hybrid Observatory for Earthlike Exoplanets (HOEE). HOEE combines a 100-meter-diameter deployable starshade in space with the world’s largest upcoming ground-based telescopes, the European Extremely Large Telescope (EELT) and the Giant Magellan Telescope (GMT), to image and characterize Earth-like planets around Sun-like stars. Positioned 170,000 km from Earth in a highly elliptical orbit, the starshade casts a precision shadow of a target star onto the telescope, suppressing its immense glare while leaving orbiting exoplanets unblocked. This enables an un-attenuated, high-contrast visible-light view of an exo-Earth 16 light-years away in an exposure time of one minute. Despite atmospheric interference, our cover feature in Nature Astronomy (March 2026) proved that utilizing visible-band single-conjugate adaptive optics allows HOEE to confidently detect and characterize temperate plants around sunlike stars. Having established baseline feasibility, this Phase II study answers the core questions required for programmatic infusion: What is the mission point design: can we build it, how will we build it, what is the roadmap to flight, and what are the costs and schedules?  Methods and Technical Techniques: This study executes a logical, multi-disciplinary work plan to transition the architectural concept from basic validation to a matured baseline engineering model:
-
-Building on our Phase I findings, we will down select from two ultralight, low-mass starshade mechanical concepts to a single baseline. We will perform detailed mass, structural, and mechanical property analyses.
-
-We will design subscale deployment system tests and larger-scale test mechanisms to validate the manufacturing and deployment of individual starshade petals.
-
-We will formulate a stepwise development roadmap, including a detailed design for a full-scale ground test of a sample petal.
-
-In partnership with the European Southern Observatory (ESO), we will model telescope instrument designs (similar to the Planetary Camera and Spectrograph) and design end-to-end optics tests alongside orbit-alignment control via an orbiting laser beacon.
-
-We will update the comprehensive mission concept to incorporate point design architectures, precise observational alignment methods, commercial solar-electric propulsion performance metrics, a definitive parts list, and an improved usage scenario using simulated observations.
-
-HOEE directly supports NASA RTMD’s objective to innovate and advance transformational space technologies. It addresses the fundamental question: Are we alone? And could help NASA find signs of life elsewhere. Programmatically, this study addresses the single largest technology barrier, the reliable deployment of lowmass, immense mechanical structures in space. The resulting technology roadmap could provide a rigorous, peer-reviewed engineering baseline for subsequent external commercial or governmental mission infusion.]]></description>
-  </item>
-  <item>
-    <title>ThinkPlatform: An Autonomous Orbital Megastructure Architecture for Construction, Reuse, and Logistics Beyond LaunchVehicle Constraints</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/thinkplatform-an-autonomous-orbital-megastructure-architecture-for-construction-reuse-and-logistics-beyond-launchvehicle-constraints/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:20:37 +0000</pubDate>
-    <description><![CDATA[ThinkOrbital proposes continuing feasibility development of ThinkPlatform, a Space DryDock concept for constructing very large spacecraft and orbital infrastructure in space. The Phase I study found that in-space welded construction is not always superior to terrestrial manufacturing, but becomes compelling when mission volume exceeds practical launch-vehicle constraints. For largevolume mission cases, welded in-space vehicles averaged approximately 20 to 40 percent lower cost per kilogram delivered, and nonwelded approaches became economically impractical above roughly 500 metric tonnes of payload delivery to Mars. Phase I also showed that reuse strengthens the value case, with reused 200-tonne and 2,000-tonne payload-class welded architectures showing approximately 30 percent savings relative to modular alternatives.
-
-The objective of the Phase II study is to determine how the ThinkPlatform Space DryDock concept can mature from first-order feasibility analysis into a scalable, autonomous orbital construction architecture. The representative mission is the in-orbit construction of a 2,000-tonne-class reusable Mars transport vehicle in low Earth orbit. This mission provides a concrete case for evaluating whether large vehicles that exceed launch fairing constraints can be built, protected, operated, repaired, and reused through in-space construction.
-
-Phase II will assess the major remaining unknowns that determine whether the concept can scale. These include construction scaling, construction-agent architecture, assembly sequencing, material flow, power and thermal management, fault tolerance, repairability, survivability, and comparison to alternative mission approaches. The study will examine how structure size affects panel count, weld length, material thickness, construction duration, inspection demand, number of autonomous agents, power demand, thermal constraints, and logistics burden. It will also compare a few high-capability robotic welding systems against distributed autonomous construction agents to identify when each architecture is more practical, resilient, or cost-effective.
-
-The proposed methods include mission architecture definition, first-order scaling analysis, construction-agent trade studies, concept of operations development, survivability assessment, and comparison against alternatives such as launch-and-dock assembly, deployable structures, inflatable structures, monolithic launch concepts, and in-space assembly without a protected DryDock. Phase II will also produce a technology roadmap identifying the enabling capabilities needed for continued maturation, including autonomous construction agents, electron beam welding for large orbital structures, robotic manipulation and precision alignment, multi-agent coordination software, power and thermal management, material staging, orbital logistics, survivability systems, and structural verification.
-
-The significance of this work is that it could shift future mission design away from spacecraft constrained by Earth launch packaging and toward reusable in-space construction, repair, and logistics infrastructure. When successful, ThinkPlatform could enable interplanetary vehicles, commercial low Earth orbit platforms, cislunar infrastructure, logistics nodes, and future deep-space systems that are too large to launch as integrated structures.]]></description>
   </item>
 </channel>
 </rss>
