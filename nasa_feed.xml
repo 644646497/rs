@@ -4,7 +4,28 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Fri, 18 Dec 2026 21:28:46 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 03:23:03 GMT</lastBuildDate>
+  <item>
+    <title>Space Technology Early Stage Innovations Smallsat Technology Partnerships Released</title>
+    <link>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/</link>
+    <guid>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/</guid>
+    <pubDate>Fri, 18 Dec 2026 23:22:21 +0000</pubDate>
+    <description><![CDATA[Mandatory Preliminary Proposal Due:January 19, 2027 at 5:00pm ETInvited Full Proposal Due:April 29, 2027 at 5:00pm ET
+
+Description:The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella NASA Research Announcement (NRA) titled “Space Technology Research, Development, Demonstration, and Infusion 2026 (SpaceTech REDDI 2026).” The solicitation is available by opening the NSPIRES homepage athttps://nspires.nasaprs.com/, selecting “Open” under “Solicitations,” and searching ” Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP)” under Keywords, or directly viahttps://solicitation.nasaprs.com/NNH26ZTR001N-26ESI_B8.
+
+Through ESI, Space Technology Research Grants (STRG) Program within RTMD solicits proposals from U.S. institutions of higher education (IHEs) for innovative, early-stage space technology research of high priority to NASA. Proposals are sought on specific space technologies that are currently at low Technology Readiness Levels (TRLs).
+
+The solicitation exclusively seeks proposals that are responsive to the following topic: Distributed Autonomous Fault Detection, Isolation, and Recovery for Small Spacecraft Swarms in Cislunar Space and Beyond.
+
+Only U.S. IHEs are eligible to submit proposals to this Appendix. The Principal Investigator (PI) must be either a tenured faculty member or an untenured faculty member on the tenure track from the proposing IHE. This solicitation requires partnering between the IHE and a NASA Center or Jet Propulsion Laboratory. Additional teaming and collaboration are permitted, subject to the restrictions described in the solicitation.
+
+Awards are planned to start in September 2027. NASA plans to make approximately three awards as a result of this solicitation, subject to the receipt of meritorious proposals and the availability of funds.
+
+All proposals must be submitted electronically through NSPIRES by an authorized organizational representative. Proposals are being solicited via a two-step process where preliminary proposals are mandatory and only those invited may submit a full proposal. Mandatory preliminary proposals are due on or before January 19, 2027, 5 pm Eastern, and the target deadline for invited full proposals is April 29, 2027, 5 pm Eastern. Detailed submission instructions and due dates are provided in the solicitation.
+
+Technical and programmatic comments and questions may be addressed by email to the Space Technology Research Grants Portfolio Manager, Matthew Deans, athq-esi-call@mail.nasa.gov. Responses to inquiries will be answered by email and may also be included in the Frequently Asked Questions (FAQ) documents located on the NSPIRES page associated with the solicitation; anonymity of persons/institutions who submit questions will be preserved.]]></description>
+  </item>
   <item>
     <title>NASA-Supported Mission to Test Cryogenic Propellant Technologies</title>
     <link>https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/</link>
@@ -199,17 +220,6 @@ Near term technology infusion and commercialization is expected.]]></description
 The objective of the proposed Phase II work is to demonstrate the feasibility of the fully integrated MAGGIE system for conducting the representative science mission by executing the following three tasks: 1) Conduct a detailed feasibility study of the MAGGIE system with integrated individual propellers and micro-compressors for flight performance and control, including: i) detailed aerodynamic and structural design of MAGGIE components; ii) full 3D aircraft cruise performance and stall margin with an integrated system; iii) full 3D aircraft hover-cruise transition with automatic flight control and fully coupled fluid-body interaction. 2) refine the representative science mission and operations integration with MAGGIE. 3) provide a sound foundation and technology roadmap for NASA to consider further development of the MAGGIE concept for future missions beyond the NIAC Phase II research. Our NIAC Phase I research has increased the technology readiness level (TRL) of the MAGGIE concept from 1 to 2. The Phase II will advance the TRL from 2 to 3 as a necessary continuation of the feasibility study.
 
 The representative mission for MAGGIE will conduct four atmospheric and geophysical investigations, all supporting different timescales of the Dynamic Mars science theme established by the Mars Exploration Program. These include 1) studying the origin and timing of the Martian core dynamo from the weak magnetic fields found in the large impact basins, 2) investigating the source of methane signals detected in Gale crater by the Tunable Laser Spectrometer on the Mars Science Laboratory, 3) mapping of subsurface water ice at high resolution in the mid-latitudes where it has been observed from orbit to support future human activity, and 4) continuous monitoring of lower atmosphere meteorology, including altitudes never before observed. MAGGIE would be the first mission to enable widespread exploration of the ancient Southern Highlands of Mars and would provide a substantial leap in capability for NASA’s exploration of the Red Planet. The attractiveness of airborne missions on Mars has been amply demonstrated by the Ingenuity helicopter. MAGGIE would be similarly engaging to the public, both in its audacity, and in the variety of environments it could explore, study, and image. The technology would also enhance VTOL aircraft technology on Earth and other planets.]]></description>
-  </item>
-  <item>
-    <title>LEAP: Legged Exploration Across the Plume</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/leap-legged-exploration-across-the-plume-2/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:22:51 +0000</pubDate>
-    <description><![CDATA[Justin YimUniversity of Illinois, Urbana-Champaign
-
-This project aims to refine the concept for small jumping and rolling robots to explore the surface of small bodies like Saturn’s icy moon Enceladus. In phase I of this work, we identified scientific objectives for studying Enceladus’ jets and candidate instruments for doing so; studied the feasibility of designing and operating a jumping robot for cryogenic conditions; and developed and tested a robot prototype demonstrating aimed jumping in granular media simulants, in-flight orientation control, soft landing, rolling, and transitioning between rolling and jumping.
-
-Building on phase I results, we plan to conduct additional studies to demonstrate feasibility and improve capability for reliable autonomous operation. In phase II, we will develop candidate plans for scientific data collection and interfacing with a lander like Enceladus Orbilander, improve thermal models for operating in extreme cold, refine the design of the jumping mechanism, develop sensing and processing for autonomous jump mapping and planning, and test the system in representative granular simulants. If successful, this work advances the concept for a team of jumping robots to efficiently travel large distances over Enceladus’ surface while clearing obstacles to directly sample ocean-derived material ejected from jets near the south pole. Such measurements can improve understanding of the spatial and compositional variability of Enceladus’ plume and the mechanics of its jets. More broadly, small jumping robots could serve as partners to larger landers and rovers like Perseverance’s Ingenuity Helicopter, scouting and capturing imagery but operating in non-atmospheric environments where aerial vehicles cannot fly.]]></description>
   </item>
 </channel>
 </rss>
