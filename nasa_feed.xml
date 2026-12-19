@@ -4,7 +4,29 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Sat, 19 Dec 2026 03:23:03 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 19 Dec 2026 11:17:51 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 19 – Pinhole Panorama Solargraph</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/</guid>
+    <pubDate>Sat, 19 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:The annual driftof the Sun'sdaily arcthrough planet Earth's sky is captured in this remarkable fisheye solargraph. The result of an ambitious all-sky panorama project, it compresses 354 days of the Sun's journey above the horizon at Saint Petersburg, Russia into a single frame. A metal can divided into four sections, each section consisting of a pinholeprojecting an imageon photographic paper, was used to make the 354 day long continuous exposure, running from 2025 February 2 through 2026 January 22. Of course, the Sun's track closest to the zenith, centered in the digitized frame, corresponds to the northern summer solstice.  The track closest to the horizon isat the solsticethat marks the beginning of northern winter. In 2025 and again In 2026 the northern winter solstice willfall on December 21.Tomorrow's picture:a year of sunsets]]></description>
+  </item>
+  <item>
+    <title>Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data</title>
+    <link>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/</link>
+    <guid>https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/</guid>
+    <pubDate>Sat, 19 Dec 2026 03:21:02 +0000</pubDate>
+    <description><![CDATA[Technical Lead for Validation Test Campaigns
+
+The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully validated for multi-rotor vertical takeoff and landing aircraft, particularly tilt-wing and blown-wing configurations, due to a lack of publicly available data to validate against. To address this need, a new test rig, the Tilt-Wing Test Rig (TWTR), was developed to provide insight into the tilt-wing configuration.
+
+This purpose of this site is to release some of the data that were acquired during the first wind tunnel entry (TWTR1) of the Tilt-Wing Test Rig, which was conducted at the 14- by 22-Foot Subsonic Wind Tunnel at NASA Langley Research Center in 2025. Linked below is a data report, NASA/TM–20260011439, which contains an overview of the model and its design, test conditions, instrumentation, and sample data from the six configurations that the model was tested in. The six configurations tested were the clean wing with stowed flap; wing with flap stowed and nacelles installed; wing with flap stowed, nacelles, and blades; wing with flap deployed 60°; wing with flap deployed 60° and nacelles installed; and wing with flap deployed 60°, nacelles, and blades. Additionally, the performance of an isolated prop, from testing of an isolated Motor-Propeller Assembly (MPA) from the TWTR, is documented in this data report. The isolated prop work was conducted in the Low-Speed Aeroacoustics Wind Tunnel at NASA Langley Research Center in 2026.
+
+Data Report:Litherland, B. L.; Schaeffler, N. W.; Monnier, B. P.; Pokela, R. C.; and Sells, B. E.; Tilt-Wing Test Rig First Wind Tunnel Entry Data Report, NASA/TM–20260011439, NASA Langley Research Center, Hampton, VA, December 2026. URL:https://ntrs.nasa.gov/citations/20260011439]]></description>
+  </item>
   <item>
     <title>Space Technology Early Stage Innovations Smallsat Technology Partnerships Released</title>
     <link>https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/</link>
@@ -190,36 +212,6 @@ This Phase II study extends and matures the Phase I concept toward a credible, e
 The work is organized around a systematic, holistic mission design that explores the full trade space rather than point solutions, supported by agentic (SI-assisted) design methods, building on demonstrated autonomous-research capabilities, that we will document and release publicly as a reusable systems-engineering tool. Tasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned. A U.S. subawardee leads inflation modeling and analysis, and a vendor provides balloon test articles and conducts an inflation test at its facility. Results feed the integrated mission design and technology roadmap.
 
 The concept directly supports NASA’s vision of exploring the unknown for the benefit of all, advancing astrobiology and planetary-science priorities. A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability. The architecture and methods (balloon operations, launch from within an atmosphere, autonomous rendezvous, and entry, descent, and return systems) extend broadly to other atmosphere bearing bodies, while solutions specific to the sulfuric-acid environment are identified as such. Wider benefits include an openly released mission-design system, workforce development through student participation, and strong potential to inspire the public and build advocacy for a bold new mission.]]></description>
-  </item>
-  <item>
-    <title>The Ribbon: Structure Free Sail for Solar Polar Observation</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/niac-studies/the-ribbon-structure-free-sail-for-solar-polar-observation-2/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:26:35 +0000</pubDate>
-    <description><![CDATA[The diffractive ribbon sail concept which breaks free from the engineering constraints of all other sail paradigms is advanced on two major fronts, and hardware engineering progress towards its application is also made.
-
-On the first front of concept advancement, the key questions remaining after Phase I (in which a practical construction has been defined, operational stability bas been verified, performance and mission characteristics have been summarily probed, simulation tool development has begun, and new capabilities potentially enabled by advanced optics have been discovered) are addressed, with the underlying assumptions and associated risks thoroughly evaluated. The development of rigorous modeling capabilities for the newly proposed design is completed and applied to assess optical responses, to test the nature of system dynamics and viability of navigation, and, finally, to a Solar Polar Observation mission design. This mission design is also compared with alternative approaches, with benefits, trades, and risks illuminated.
-
-On the second front, the applicability to the ribbon of some very recent optical advances (to boost thrust performance with an additional factor of two and to greatly enhance navigability) is examined. If practicable, than modeling, simulation, and mission design are extended and refined to also cover this expanded design space.
-
-Beyond concept development, hardware engineering advances are also made to pioneer workshop procedures and to define an explicit roadmap for ribbon sail implementation on an accelerated yet affordable schedule. The latter is made uniquely possible by the ribbon which, unlike other sails, lends itself to small scale, low risk, yet representative space testing on a shoestring budget. Accordingly, recommendations for early in-space technology demonstration and testing are also made and development steps are defined.
-
-The effort mostly relies on theoretical, analytical, software engineering, and simulations, augmented with hardware procedural exploration in its final phase. Throughout the work, key enabling technologies are mapped, risks and benefits are assessed, and trades are evaluated.
-
-The research aims to firmly establish the technology basis for the revolutionary ribbon sail which will make an array of highly anticipated NASA missions easily engineered with utmost elegance, simplicity, low cost, and improved thrust. Primarily targeted are missions that need a significant thrust component lateral to the sun line, such as solar polar observation and interplanetary transfer within the inner solar system. Broad commercialization is also possible, in the form of a modular subsystem package that may be added to any mission to assist flight in certain trajectory regions.
-
-Near term technology infusion and commercialization is expected.]]></description>
-  </item>
-  <item>
-    <title>Mars Aerial and Ground Global Intelligent Explorer (MAGGIE)</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/mars-aerial-and-ground-global-intelligent-explorer-maggie/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:23:15 +0000</pubDate>
-    <description><![CDATA[The MAGGIE concept, a compact, fixed-wing, solar-powered, electric, vertical takeoff/landing aircraft with a wing span of 14 m and a mass of 153 kg, is demonstrated to be feasible in the Phase I study to fly and land on most any location on Mars and perform unprecedented science with a global scale mobility exceeding 40,000 km for a one-Martian-year mission, based on validated CFD simulations and mission analysis/design. CoFlow Jet technology enables a very thick-flapped airfoil of 21% thickness to be used in Mars’ low Reynolds number conditions for high lift and high aerodynamic efficiency. The Phase I research demonstrated the feasibility of the MAGGIE system and its components at a conceptual level, meeting the flight mission requirements dictated by the science mission. While each component was individually designed to satisfy these requirements, the system lacks integration and coupling as a cohesive whole.
-
-The objective of the proposed Phase II work is to demonstrate the feasibility of the fully integrated MAGGIE system for conducting the representative science mission by executing the following three tasks: 1) Conduct a detailed feasibility study of the MAGGIE system with integrated individual propellers and micro-compressors for flight performance and control, including: i) detailed aerodynamic and structural design of MAGGIE components; ii) full 3D aircraft cruise performance and stall margin with an integrated system; iii) full 3D aircraft hover-cruise transition with automatic flight control and fully coupled fluid-body interaction. 2) refine the representative science mission and operations integration with MAGGIE. 3) provide a sound foundation and technology roadmap for NASA to consider further development of the MAGGIE concept for future missions beyond the NIAC Phase II research. Our NIAC Phase I research has increased the technology readiness level (TRL) of the MAGGIE concept from 1 to 2. The Phase II will advance the TRL from 2 to 3 as a necessary continuation of the feasibility study.
-
-The representative mission for MAGGIE will conduct four atmospheric and geophysical investigations, all supporting different timescales of the Dynamic Mars science theme established by the Mars Exploration Program. These include 1) studying the origin and timing of the Martian core dynamo from the weak magnetic fields found in the large impact basins, 2) investigating the source of methane signals detected in Gale crater by the Tunable Laser Spectrometer on the Mars Science Laboratory, 3) mapping of subsurface water ice at high resolution in the mid-latitudes where it has been observed from orbit to support future human activity, and 4) continuous monitoring of lower atmosphere meteorology, including altitudes never before observed. MAGGIE would be the first mission to enable widespread exploration of the ancient Southern Highlands of Mars and would provide a substantial leap in capability for NASA’s exploration of the Red Planet. The attractiveness of airborne missions on Mars has been amply demonstrated by the Ingenuity helicopter. MAGGIE would be similarly engaging to the public, both in its audacity, and in the variety of environments it could explore, study, and image. The technology would also enhance VTOL aircraft technology on Earth and other planets.]]></description>
   </item>
 </channel>
 </rss>
