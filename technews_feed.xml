@@ -4,7 +4,101 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Sun, 20 Dec 2026 09:47:34 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 16:24:53 GMT</lastBuildDate>
+  <item>
+    <title>施崇棠为黄仁勋抱屈：水能载舟，也能覆舟</title>
+    <link>https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/</link>
+    <guid>https://finance.technews.tw/2026/12/20/asus-jonney-shih-jensen/</guid>
+    <pubDate>Sun, 20 Dec 2026 10:20:08 +0000</pubDate>
+    <description><![CDATA[近期 Nvidia 深陷 AI 晶片出口管制及商业模式转型等争议，华硕董事长施崇棠受访时，罕见公开谈及对 Nvidia 执行长黄仁勋的看法，直言自己对黄仁勋近期的遭遇「非常抱屈」，但也强调，随著 AI 技术影响力扩大，产业参与者必须共同承担科技发展所衍生的责任。
+
+施崇棠表示，黄仁勋是全球 AI 产业的关键领袖，其前瞻性策略，以及多年来对产业生态系的投入与建立，对整体 AI 产业有相当大的贡献。
+
+不过当突破性科技的影响力扩大到一定程度后，资源限制、法规遵循，乃至于科技发展与社会价值之间的平衡，都将成为产业必须面对的课题，这也是 AI 要对人类社会做出长远贡献之前的必经过程。
+
+施崇棠以「水能载舟，也能覆舟」形容 AI 快速发展所带来的挑战，强调产业参与者必须正视并共同承担责任，确保科技发展不会对社会造成负面冲击。他也相信，凭借 Nvidia 深厚的技术底蕴及黄仁勋的智慧，将能在这些考验中持续改善营运流程及经营模式。
+
+针对黄仁勋先前提出考虑以租赁模式取代部分 AI 伺服器销售的构想，施崇棠认为，这是企业为强化法规遵循所提出的务实做法，但商业模式转变也将带来新的挑战。
+
+施崇棠分析，过去 Nvidia 扮演 AI 产业中「卖铲子」的角色，GPU 出售后即完成交易；若改采租赁模式，Nvidia 则必须自行承担设备折旧及投资回报等风险，最终能否取得相应收益，也将取决于终端客户的实际算力需求。
+
+至于商业模式转变是否会对台湾供应链造成冲击，施崇棠指出，目前相关构想尚未扩及全球市场，加上 Nvidia 原本就有直接采购后再转售的模式，因此对供应链的实际影响仍有待观察。]]></description>
+  </item>
+  <item>
+    <title>告别如厕尴尬？GPT‑6.3 Astra 出奇招挑战厕所难题</title>
+    <link>https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/</link>
+    <guid>https://ccc.technews.tw/2026/12/20/gpt-6-3-astra-takes-on-two-bathroom-challenges/</guid>
+    <pubDate>Sun, 20 Dec 2026 10:04:05 +0000</pubDate>
+    <description><![CDATA[OpenAI 旗舰模型 GPT‑6.3 Astra 在程式码编写、视觉设计及专业工作等领域开创新的境界，不少使用者用于模拟日常事务的可能性，屡屡在社群平台掀起话题。
+
+Astra 可能帮助解决了「波赛顿之吻」（Poseidon’s Kiss）这个难题。所谓波赛顿之吻是一个典型的网路迷因，用来形容大便掉入马桶水中溅起的水花，刚好喷到臀部或私密处的尴尬瞬间。
+
+推友 @noclipepe 利用 Astra，为 6 种马桶本体内部建立了模型，以研究马桶内部几何结构如何影响溅水高度。
+
+这次探索对马桶本体内部设计出 48 种新结构，并进行 888 次流体模拟，衡量指标则是流体标记点高于初始水线的峰值高度。而胜出的那款设计，在 120 组配对测试中将溅起的水花高度减少 53%，@noclipepe 更在 GitHub 公开其方法论。
+
+GPT-6.3 Astra may have just solved Poseidon’s Kiss.
+
+It modeled 6 toilet bowl geometries, designed 48 new ones, and ran 888 fluid simulations.
+
+The winning design reduced high splashes by 53% in 120 paired tests.
+
+we’ve been sitting on a design flaw this whole time https://t.co/QB63JKucs1
+
+— noclipepe (@noclipepe)December 19, 2026
+
+受到上述「波赛顿之吻」的启发，电子报《SatPost》作者 Trung Phan 利用 Astra 解决另一道存在已久的流体力学难题：卡其裤小便斗测试（Khaki Urinal Test）。
+
+由于卡其裤多是介于米色与浅褐之间的颜色，即使沾到微小水滴也会出现明显的水渍。设计人员因此穿著卡其裤或使用模拟布料站在小便斗前，测试排尿时液体反弹喷溅的程度，希望能使反弹情况越少越好。
+
+Astra 提出 48 种小便斗防溅设计，并执行 43,440 次模拟。最终的设计方案使喷溅动能减少 97%，水滴数量则减少 95%。当然，Trung Phan 没有做实体测试，仅以 Astra 模拟，并公开方法论进一步说明。
+
+Inspired by the Poseidon’s Kiss breakthrough, asked Astra 6.3 to solve another longstanding fluid dynamics problem: Khaki Urinal Test.
+
+Astra designed 48 urinals and ran 43,440 simulations. Final design had 97% less splashback and 95% fewer droplets.
+
+Truly an age of miracles. https://t.co/1xmAFe6nyp
+
+— Trung Phan (@TrungTPhan)December 20, 2026
+
+这些看似无厘头的研究，可反映出 AI 在工程与结构设计等应用潜力。过去需要仰赖专业知识、模拟工具及大量时间进行的测试与验证。如今一般使用者也能借助 AI，从提出假设、探索设计方案再到执行大量模拟，降低了探索门槛。]]></description>
+  </item>
+  <item>
+    <title>AI 趋势不可逆，施崇棠揭华硕两大因应策略</title>
+    <link>https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/</link>
+    <guid>https://finance.technews.tw/2026/12/20/asus-jonney-shih-ai/</guid>
+    <pubDate>Sun, 20 Dec 2026 10:01:29 +0000</pubDate>
+    <description><![CDATA[尽管近期 AI 产业面临投资回报、融资循环、地缘政治及零组件价格波动等多重挑战，华硕董事长施崇棠受访时仍强调，AI 是真实且不可逆转的结构性变革。面对产业短期波动，华硕将以产品创新及多元扩张两大策略因应，并同步布局云端 AI 与边缘 AI 市场。
+
+施崇棠指出，AI 正在重塑既有软体架构，以及个人与企业的生产力，并有望在医疗、材料、能源等领域带来技术突破。即使短期内云端服务巨头的资本支出可能有所起伏，随著代理式 AI（Agentic AI）崛起，边缘 AI（Edge AI）也正处于萌芽及爆发前夕。
+
+尤其随著 AI Token 使用成本及资料隐私问题受到重视，加上小型 AI 模型的推理能力及上下文视窗持续提升，未来 AI 应用不必完全仰赖大型模型及云端算力，混合式 AI（Hybrid AI）的发展也将带来更多产品创新机会。
+
+不过施崇棠坦言，近期产业逆风已使供应链供需结构出现变化，库存风险也随之提高。由于华硕高阶 AI 伺服器营收快速成长，加上为因应关键零组件缺货及涨价而提前备货，目前华硕存货金额确实创下新高，该公司也持续对库存风险保持警觉。
+
+针对现在 PC 市场面临的挑战，施崇棠提出产品创新及多元扩张两大策略。产品方面将持续投入新一代 Agentic AI PC、ROG 电竞 PC 及商用 PC；另一方面，则借由跨晶片平台布局及销售通路拓展，满足不同市场需求。
+
+施崇棠认为，华硕的优势之一在于跨平台产品开发能力，目前已布局 Intel、AMD、Nvidia 及高通等不同晶片平台，并涵盖消费、电竞及商用市场。随著 AI 软体与硬体进一步整合，产品创新的空间也将较过去更大。
+
+他也强调华硕长期重视的「From paper to product」，亦即从技术论文到实际产品的研发能力，认为唯有深入理解底层技术原理，才能在快速变动的 AI 产业中掌握创新机会。]]></description>
+  </item>
+  <item>
+    <title>AI 伺服器走私疑云延烧，施崇棠：主动暂停东南亚部分出货</title>
+    <link>https://finance.technews.tw/2026/12/20/asus-jonney-shih/</link>
+    <guid>https://finance.technews.tw/2026/12/20/asus-jonney-shih/</guid>
+    <pubDate>Sun, 20 Dec 2026 09:48:41 +0000</pubDate>
+    <description><![CDATA[近期 AI 伺服器流入中国的疑云持续延烧，台湾供应链的出口管控措施也受到外界关注。华硕董事长施崇棠于该公司尾牙前受访时透露，华硕已主动暂停东南亚部分专案出货，并进行相关核准申请，同时将供货优先顺序转向欧美云端算力客户。
+
+针对先前外媒报导 Nvidia 要求华硕及仁宝暂停 AI 伺服器出货一事，施崇棠也亲自澄清，Nvidia 并未要求华硕暂停出货，目前华硕伺服器业务及出货作业在遵循相关法规的前提下正常进行。
+
+施崇棠强调，华硕一向重视出口管制规范，并已建立内部合规审查及客户尽职调查机制。现阶段针对东南亚特定专案，该公司已主动暂停出货并进行核准申请，但由于整体客户需求仍相当强劲，华硕已调整供货优先顺序，以满足欧美云端算力客户需求。
+
+除了出口管制风险，近期新兴云端服务业者（Neocloud）的财务状况及 AI 投资回报问题也受到市场关注。对此，施崇棠认为，重大科技变革在基础设施建置初期，往往伴随投资规模过大、投资回报及泡沫化等疑虑，但并不代表技术本身不具备长期价值。
+
+施崇棠指出，Neocloud 业者之间的技术能力及营运实力存在差异，因此华硕相当重视客户筛选。他透露，华硕的主要 Neocloud 客户已取得与 CoreWeave 同属白金级的地位，但并未进一步透露客户名称。
+
+尽管近期 AI 产业受到多项不确定因素干扰，施崇棠表示，在完整遵循美国商务部工业与安全局（BIS）监管措施的前提下，华硕 AI 伺服器订单及客户数量仍在快速扩展，公司对未来营运成长依然具备信心。]]></description>
+  </item>
   <item>
     <title>美团队开发不到 15 克 AI 生物贴片，即时预警户外工作者高温肾损伤</title>
     <link>https://technews.tw/2026/12/20/ai-patch-warns-outdoor-workers-kidney-injury-heat/</link>
@@ -273,130 +367,6 @@ Meta 指出，「兴趣」的摘要内容不会纳入高度私密的资讯，例
 Meta AI 产品负责人 Vishal Shah 告诉外媒 Axios，「兴趣」连接器虽使 Muse 停止分享来自对话的相关资讯，倘若你曾经开启这项功能，Meta 仍会使用那些已经分享出去的摘要资讯。他同时表示，Meta 目前没有在 Muse 置入广告的计划，但他没有完全排除这个可能性，仅表示正在探索各种从 Muse 获利的方式，研议推出更多的订阅方案与商务服务。
 
 从 Meta 推出「兴趣」连接器不难看出，个人 AI Agent 不仅是协助使用者处理日常事务的好帮手，也逐渐成为科技巨头掌握使用者偏好、拓展广告商机的新管道。但当 AI Agent 渐渐变成个人生活的一部分，使用者能否在不受广告追踪的情况下，安心与 AI Agent 分享自己的想法与需求，是科技巨头必须正视的隐私课题。]]></description>
-  </item>
-  <item>
-    <title>替 AI 打造一个 Google，新创 Exa 靠「不卖广告、预测下一个连结」抢占搜寻新战场</title>
-    <link>https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/</link>
-    <guid>https://technews.tw/2026/12/20/exa-valuation-7-billion-google-for-ai/</guid>
-    <pubDate>Sun, 20 Dec 2026 03:00:07 +0000</pubDate>
-    <description><![CDATA[AI 搜寻新创 Exa Labs（以下简称 Exa）在 12 月 9 日宣布完成 5 亿美元（约新台币 165 亿元）D 轮募资，由 Menlo Ventures 领投，估值来到 70 亿美元。距离上一轮由 a16z 领投、估值 22 亿美元的 C 轮，只隔了 7 个月的时间而已。
-
-Exa是一家替AI打造一个Google的新创，这是什么意思？简单来说，Google服务的对象是人，Exa服务的对象则是AI代理人（AI agent）本身，让模型在回答问题、执行任务时，能即时从网路上找到正确的资料。
-
-Exa的成长速度相当惊人。Menlo在投资说明中透露，Exa连续3年每年成长超过10倍，年度经常性收入（ARR）最近突破1亿美元。Exa表示，目前有100万名开发者、8,000家企业在使用，包括Cursor、Cognition、Lovable等当红AI新创，以及数家未具名的AI实验室。
-
-一个专门给AI用的搜寻引擎，为什么能在一年多内让创投一路追价？
-
-Exa由两位在哈佛大学大一就认识的好友Will Bryk与Jeff Wang共同创办，Bryk担任执行长。两人在ChatGPT问世前约1年开始创业，并在2021年加入Y Combinator夏季梯次。
-
-Bryk表示，创业前他利用课余时间撰写一本世界史，做研究时发现Google只适合浅层查询，一旦想深入某个主题就不灵了，例如想找所有关于古罗马贫穷问题的论文，很多论文内文根本没出现「贫穷」（poverty）这个字，用关键字比对就找不到。
-
-同一时间，OpenAI推出了GPT-3。Bryk发现这个模型能深入理解他说的任何事，于是开始思考：能不能把同样的技术用在搜寻上，做出真正理解使用者意图的搜寻引擎？
-
-这个想法花了一年半才做出成果。团队不断尝试各种模型和资料集，「我们整整一年半都在撞墙，」Bryk说，如果半年就放弃，就不会有今天的Exa。
-
-2022年11月初，Exa推出第一版搜寻引擎，使用者在网站上输入问题，Exa用AI理解语意后给出结果。共同创办人Jeff Wang坦言，公司最初的目标完全不是服务AI，而是用AI做出更好的搜寻。
-
-几周后ChatGPT问世了，情况开始有些改变。陆续有人来问Exa有没有应用程式介面（API），让他们写的程式可以直接把查询送进Exa、拿回搜寻结果，不必透过人在网页上打字。
-
-Exa团队一开始的回答都是「没有」，然而后来询问越来越多，他们才发现，大家都在用ChatGPT这类模型打造AI应用，而这些AI在回答问题时需要即时上网查资料，最缺的就是一个能让程式直接呼叫的搜寻引擎。
-
-Bryk形容，AI系统拥有大量智力，却缺乏知识，需要知识时就向Exa发出查询。Exa因此转向，把AI应用当成主要客户。他从这段经历得到的教训是：仔细听市场一再提出的需求，即使和你原本打算卖的东西不同。
-
-2024年7月，Exa完成Lightspeed领投的1,700万美元A轮募资，NVIDIA旗下创投NVentures与Y Combinator跟投，加上先前500万美元的种子轮，总募资额达2,200万美元。Lightspeed合伙人Guru Chahal当时说：「Google之于人类，就是他们要为AI打造的东西。」
-
-2025年9月，Exa的B轮迎来一位重量级投资人：Benchmark合伙人Peter Fenton，他是Twitter与Yelp的早期投资人。根据彭博报导，Benchmark在A轮通常只投约1,500万美元，这次却破例在B轮开出5,000万美元的支票，Fenton也加入Exa董事会。
-
-Fenton的理由是，AI正在重塑整个软体堆叠，而搜寻是所有软体的基本元件之一。他不认为那些沿用旧方式索引网页内容的老牌业者，能顺利转型成最好的AI搜寻引擎，并预期这个领域会诞生至少数百亿美元市值的公司。
-
-最新一轮领投的Menlo Ventures则认为，知识工作本质上是资料与搜寻问题。Exa也估计，到明年底，AI代理人上网搜寻的次数就会超过人类。
-
-第一是理解语意，不比对关键字。Bryk举例，如果想找「湾区做未来硬体的新创」，一家旧金山火箭公司的官网很可能完全没出现「新创」「硬体」「湾区」这些字，传统搜寻引擎就找不到，Exa则能理解火箭公司符合这个描述。早期团队花了100万美元购买GPU，用嵌入向量（embeddings）技术训练模型。「Transformer通常是预测下一个字，我们训练搜寻引擎预测下一个连结。」Bryk说。
-
-第二是相信搜寻也有规模化效应。Bryk读大学时，曾在OpenAI举办的影集《西方极乐园》观赏派对上，和OpenAI共同创办人暨总裁葛雷格·布罗克曼（Greg Brockman）坐在懒骨头上争论「规模化假说」（scaling hypothesis），也就是持续投入算力，模型就会越来越强。当时Bryk并不相信，直到看著GPT一代代进步才改变想法。如今Exa把同样的逻辑套用在搜寻上：资料与算力投入越多，搜寻品质越好。Exa自建爬虫、索引、嵌入向量与重新排序（reranking）技术，还有一座价值500万美元（约新台币1.65亿元）、以希腊锻造之神命名为「Hephaestus」的GPU丛集。
-
-第三是按查询次数收费，不靠广告。Bryk认为，Google的广告模式让它有动机让使用者不断点击，Exa按每次查询收费，才有动机给出最好的结果。「我想真正把全世界的资讯组织起来，」Bryk对彭博说，「那也是Google的使命，但他们没有动机去做到」。
-
-这套模式让Exa几乎靠产品自己长大。Menlo Ventures指出，Exa主要靠产品驱动成长（product-led growth），完全上手的业务人员不到10位，却已拿下约一半的《财星》百大企业当客户，名单包括Databricks、AWS、Vercel，以及开发Cursor的Anysphere。
-
-不过，OpenAI、Anthropic这些模型大厂，会不会自己把搜寻做起来？
-
-事实上，它们已经在做了。OpenAI在2025年3月推出Responses API时，就提供网页搜寻工具，背后用的是和ChatGPT搜寻相同的模型；Anthropic也在2025年5月开放Claude的网页搜寻API，每1,000次搜寻收费10美元。
-
-此外，搜寻巨头们也开始布局这个领域。微软在2025年8月11日停止提供Bing搜寻API，替代方案只能在自家AI代理人服务中使用；Google的Custom Search JSON API也已不再接受新客户，既有客户必须在2027年1月1日前移转。
-
-这对Exa是威胁也是机会。模型大厂的搜寻绑在自家模型与平台上，使用开源模型或同时串接多家模型的开发团队，仍需要独立的搜寻供应商。Menlo Ventures在投资说明中直言，相较于前沿模型内建的搜寻，Exa的结果品质更好、速度更快、价格更低，而开源模型没有自己的搜寻，必须仰赖外部供应商。
-
-第二个挑战来自新创对手。Twitter前执行长Parag Agrawal创办的Parallel Web Systems，同样为AI代理人提供网页搜寻与研究API，2026年4月完成红杉资本领投的1亿美元B轮募资，估值20亿美元，距上一轮估值7.4亿美元只隔5个月。Parallel的客户包括Clay、Harvey、Notion与Opendoor，使用其产品的开发者超过10万人。
-
-面对竞争，Exa选择把范围扩大到网路以外。这次募资后，Exa把使命改为「组织全世界的资讯」，让AI代理人透过API取得更多种类的资料：Exa Flights可查询超过3,700万个定期航班与即时动态，Exa for Finance收录超过20亿份财务文件，Exa Library则涵盖主要城市的大众运输时刻、数百万家在地商家、全球天气与即时运动比分。另一项服务Connect，让客户透过Exa的API直接向资料供应商购买付费资料。
-
-对Bryk来说，AI变化快到很难做长期规画。「一年计划现在还有意义，三年计划非常难，五年计划是不可能的。」他在访谈中说。他确定的是，未来网路上会到处都是AI代理人，而它们全都需要搜寻。]]></description>
-  </item>
-  <item>
-    <title>担心 AI 失控也要先有退路？湾区 AI 从业者抢购高隐私「避难所」豪宅</title>
-    <link>https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/</link>
-    <guid>https://finance.technews.tw/2026/12/20/bay-area-ai-professionals-buy-high-privacy-shelter-mansions/</guid>
-    <pubDate>Sun, 20 Dec 2026 02:30:07 +0000</pubDate>
-    <description><![CDATA[旧金山湾区正出现一波由 AI 财富推动的豪宅与家族宅邸热潮。当地房地产业者表示，Anthropic 与 OpenAI 的员工在近期累积了可观财富后，开始寻找拥有大面积土地、门禁严密、且可供多代同住的高隐私住宅，预算多落在 1,000 万至 2,000 万美元之间。
-
-房仲指出，这类买家不再仅追求单纯的豪宅，而是希望拥有能容纳父母、子女与家务人员的复合式住宅，甚至包含多栋建物与附属住宅单元。Compass 旗下 Straser Silicon Valley Team 创办人 Katy Thielke Straser 表示，这类「家族宅邸」比过去更为常见，且不少买家希望房产能长期留在家族内，成为可世代传承的资产。
-
-这股需求背后也带有明显的安全焦虑。Straser 表示，部分 AI 从业者担心技术带来的社会冲击，包括自动化、财富不均扩大以及模型失控等风险，因此倾向将资金停泊在「安全的地方」。她形容这种心态有点像富豪建造避难所，买家希望在不确定的未来中，能与家人一起退守。
-
-Anthropic 的员工尤其受到关注。据估计，该公司在 2026 年 11 月 19 日上市后，平均每位员工获利超过 4,000 万美元，早期员工中更有超过 400 人净资产突破 1 亿美元。Straser 表示，她现在每周会接到好几通询问 1,000 万至 2,000 万美元住宅的电话，这在过去并不常见。她也提到，许多买家年龄介于 20 多岁到 40 岁出头，这可能是他们人生中的第一笔房地产交易。
-
-在需求偏好上，AI 买家重视的是实用与隐私，而非张扬。健身房、家庭办公室、三温暖、匹克球场，以及强调室内外生活品质的健康设施，都是热门条件；优质学区同样重要。房仲 Dana Carmel 表示，这些客户多半工作投入、社交时间较少，偏好可直接入住、无需大幅整修的「交屋即住」物件。
-
-随著隐私意识提升，部分买家还要求在成交后撤下房屋内部照片，以避免个资外流或遭窃。业者也观察到，高资产交易愈来愈常透过匿名有限责任公司进行。在旧金山以南约 45 分钟车程的阿瑟顿（Atherton），甚至出现不公开挂牌、邻居之间直接买卖土地的情况；当地部分街区也有不少大型住宅长期空置，估计在某些「黄金地段」上，约有 15% 的大宅处于闲置状态。
-
-与此同时，旧金山仍面临严峻的住宅危机，供给短缺与房价飙升持续挤压一般买家，租客遭驱逐的情况也创下高点。AI 财富正在改写湾区的高档房市，但也让这座城市的居住失衡问题变得更加显著。]]></description>
-  </item>
-  <item>
-    <title>Meta AI 代理 Muse 登台、同业抢入局独缺酷澎是为何？学亚马逊封锁 AI 代购</title>
-    <link>https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/</link>
-    <guid>https://finance.technews.tw/2026/12/20/meta-ai-muse-coupang-amazon-ai-shopping-agents/</guid>
-    <pubDate>Sun, 20 Dec 2026 02:00:48 +0000</pubDate>
-    <description><![CDATA[社群龙头 Meta 的 AI 代理服务 Muse 10 日登陆台湾，一上线就获得多个重要合作伙伴支持。从服务上线还不满一天，社群就出现许多消费者交办 Muse 帮忙餐厅订位、购买门票等使用案例来看，反应相当热烈。
-
-不过以线上购物这个使用场景来说，首波合作平台包括虾皮、momo、PChome都入局，唯独在台湾市场也有相当影响力的酷澎却不在其中。
-
-对Meta来说，Muse的任务场景涵盖范围越广，对消费者的吸引力也会越高。以酷澎在台湾市场的知名度和交易量来看，没有不合作的理由；但之于电商平台，要考虑的面向却复杂许多。最直接的挑战是，如果消费者只要说一句话，Muse就能自己完成商品探索、比价和购买，那电商平台的流量何来？如果没有流量，平台上的广告又能曝光给谁看？
-
-这被市场认为是先前Muse在美国上线，很快遭到亚马逊封锁的关键原因。毕竟对亚马逊来说，广告已经是一年近700亿美元（约合新台币2.3兆元）的大生意。
-
-除此之外，AI代理购买会断开消费者与电商平台之间的直接连结，这不仅让平台难以取得第一手使用者行为数据，品牌印象也可能逐渐淡化，最终电商平台出现在消费者眼前的，就只剩下同类型商品的价格比较数字。
-
-但阻挡Muse的损失也很明显。AI代理代表的是来自Facebook、IG的庞大社群流量，除非像亚马逊，对自家电商平台取得流量有高度自信，多数电商业者不敢轻易错过。
-
-而目前看来，向来以亚马逊为学习目标的酷澎，似乎也打算走自己的路。
-
-实际上，酷澎在新兴AI代理服务Pickle韩国市场暴红后不久，快速修订了平台的AI使用政策，明文强调，除非事先获得酷澎明确「书面许可」，或以官方允许的特定方式，否则严禁任何人使用AI代理存取或使用酷澎及关联企业的服务。这项修订清楚展现出酷澎对AI代理购物的态度。
-
-虽然截至目前，由AI代理自主完成从商品挑选到下单流程的比重仍低，但从刚结束的美国感恩节购物季表现来看，AI对线上购物的导购影响力已相当可观。Adobe Analytics统计，感恩节当天，由AI工具导流到美国零售网站的流量年增162%，且这些访客完成购买的机率，比非AI流量高七成。
-
-知名科技电子报Stratechery分析师汤普森（Ben Thompson）认为，相较把焦点放在「谁按下结帐键」，AI代理更大的价值其实是帮消费者厘清需求、组织购物车。
-
-这意味著，即使AI代理亲自完成下单流程的比重不高，光是能够左右消费者购买决策这一点，就足以撼动既有电商竞争格局。
-
-或许也正因如此，亚马逊虽然迄今仍未解除Muse封锁，态度却已经出现松动。市场消息指出，双方已经就广告、搜寻主导权等议题展开协商。
-
-从亚马逊的例子来看，封锁未必是终点，也可能是谈判的筹码。后续酷澎能否也争取到相同空间，目前还未可知，但可以肯定的是，AI代理对线上购物的市场版图有多大影响，最终决定权还是落在消费者手上。]]></description>
-  </item>
-  <item>
-    <title>Anthropic 发布受 Rust 启发的程式语言 Rattle，可形式化验证程式码直到机器码层级</title>
-    <link>https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/</link>
-    <guid>https://technews.tw/2026/12/20/anthropic-rust-inspired-programming-language-rattle-formal-verification/</guid>
-    <pubDate>Sun, 20 Dec 2026 01:53:19 +0000</pubDate>
-    <description><![CDATA[Anthropic 以研究预览形式在 GitHub 公开程式语言 Rattle，让开发者或 AI 模型以数学方式证明程式码正确，验证范围延伸到实际执行的机器码（Machine Code），但官方明言不适用于正式环境。
-
-Anthropic 发布 Rattle，一款受 Rust 启发的程式语言，让开发者能以数学方式证明程式码正确，验证范围一路延伸到实际执行的机器码（Machine Code）。这款语言以研究预览（research preview）形式在 GitHub 上公开。Anthropic 表示，Rattle 的目的是展示在 AI 模型撰写大部分程式码的情况下，软体如何维持安全。
-
-Rattle 与一般程式语言最大的不同在于名为 AnTT 的系统：开发者或替开发者工作的 AI 模型在撰写程式码的同时写下规格与证明，由 Rattle 自动检查。Anthropic 也追求速度，目标是小幅修改后只重建受影响的部分，在 100 毫秒内完成重新编译；除错版本（debug build）的编译速度则要比 Rust 快 10 倍。
-
-为展示语言能力，Anthropic 附上两个示范：一套高速资料压缩工具，以及一个可开机执行 Linux、也能执行《毁灭战士》（Doom）的 CPU 形式化模型。专案另含 Agent Skills，也就是协助能力日增的 AI 模型将复杂证明形式化的专门指南。
-
-不过 Rattle 并不适合用于正式环境。Anthropic 表示，它未经安全稽核、存在已知问题，且假设 CPU 与 Linux 核心没有错误；建构 Rattle 本身也仍需要未经验证的 Rust 工具链。Anthropic 指出 Rattle 未必会继续开发，但认为这个专案为后续工作打下有用的基础。（首图图片来源：shutterstock）]]></description>
   </item>
 </channel>
 </rss>
