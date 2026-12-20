@@ -4,7 +4,16 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Sun, 20 Dec 2026 03:02:42 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 11:27:07 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 20 – Solstice: A Year of California Sunsets</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/</guid>
+    <pubDate>Sun, 20 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:Does the Sun always set in the same direction? No. As the months change, thedirection towardthe setting Sun changes, too. Thefeatured imageshows the direction of sunset every month from December 2024 to December 2025 as seen fromSanta Monica,California,USA. The camera is always facing west, with north toward the right and south toward the left. Although theSun always sets in the westin general, it sets furthest to the south of west on theDecember solstice, and furthest north of west on theJune solstice. Tomorrow is theDecember solstice, the day of least sunlight in theNorthern Hemisphereand of most sunlight in theSouthern Hemisphere.Solar heatingand stored energy in the Earth's surface and atmosphere arenear their lowestduring winter, making the winter months usually the coldest of the year. On the brighter side, in the north,daylight hours will now increaseevery day until June.Tomorrow's picture:galaxy barred]]></description>
+  </item>
   <item>
     <title>APOD: 2026 December 19 – Pinhole Panorama Solargraph</title>
     <link>https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/</link>
@@ -197,21 +206,6 @@ After Phase II, these concepts could advance to the final NIAC phase, earning ad
 The 11 concepts chosen for 2026 NIAC Phase II awards are:
 
 The Advanced Research and Technology Division within NASA’s Research and Technology Mission Directorate funds the NIAC program. To learn more about NIAC and the 2026 Phase II studies, visit:]]></description>
-  </item>
-  <item>
-    <title>Venus Atmosphere and Cloud Particle Sample Return for Astrobiology</title>
-    <link>https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/</link>
-    <guid>https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/</guid>
-    <pubDate>Fri, 18 Dec 2026 15:27:54 +0000</pubDate>
-    <description><![CDATA[Christopher CarrGeorgia Tech Research Corporation
-
-Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid, a solvent that may be more common than liquid water around Sun-like stars, yet no other Solar System environment is known to host concentrated sulfuric acid in nature. Longstanding puzzles remain (an unidentified ultraviolet absorber that takes up roughly half the incident solar energy, a lower haze recently attributed to infalling cosmic dust, and laboratory evidence that organic molecules can persist in concentrated sulfuric acid), raising open questions about whether a carbon cycle operates in Venus’ clouds and what limit of chemical complexity is achievable in concentrated sulfuric acid. Establishing the abiotic chemical background of the clouds is therefore essential for any astrobiology interpretation; detecting life would be a low-probability but transformational outcome. A NIAC Phase I study established the basic feasibility of returning Venus atmosphere and cloud-particle samples to Earth, where state-of-the-art instruments can analyze them far beyond what is possible in situ. Since Phase I, the team has demonstrated an aerosol collector in the laboratory and field, built and tested a concentrated-sulfuric-acid sample-handling system, and fabricated and flight-tested balloon and parachute prototypes for a precursor habitability mission.
-
-This Phase II study extends and matures the Phase I concept toward a credible, end-to-end mission and resolves the key remaining unknowns: rapid balloon inflation and aerial-platform operations; Venus Ascent Vehicle (VAV) mass, launch dynamics, and navigation without a planetary magnetic field; Venus orbit rendezvous with an uncertain insertion location and the ascent-vehicle-to-orbiter communications link; power and energy management across the day-night cycle; the sample-return capsule and Earth reentry; and planetary protection and contamination control designed in from the start. We will advance the readiness of enabling technologies and deliver a technology roadmap and infusion path for development beyond NIAC.
-
-The work is organized around a systematic, holistic mission design that explores the full trade space rather than point solutions, supported by agentic (SI-assisted) design methods, building on demonstrated autonomous-research capabilities, that we will document and release publicly as a reusable systems-engineering tool. Tasks address: (1) holistic mission design; (2) balloon inflation modeling and test; (3) the Venus Ascent Vehicle; (4) Venus orbit rendezvous and relay communications; (5) the sample-return capsule and Earth reentry; and (6) engagement of the sample-curation and planetary-protection community, definition of in-situ context measurements, and application of Mars Sample Return lessons learned. A U.S. subawardee leads inflation modeling and analysis, and a vendor provides balloon test articles and conducts an inflation test at its facility. Results feed the integrated mission design and technology roadmap.
-
-The concept directly supports NASA’s vision of exploring the unknown for the benefit of all, advancing astrobiology and planetary-science priorities. A returned Venus cloud sample would provide the first definitive, Earth-laboratory characterization of the cloud environment and its potential habitability. The architecture and methods (balloon operations, launch from within an atmosphere, autonomous rendezvous, and entry, descent, and return systems) extend broadly to other atmosphere bearing bodies, while solutions specific to the sulfuric-acid environment are identified as such. Wider benefits include an openly released mission-design system, workforce development through student participation, and strong potential to inspire the public and build advocacy for a bold new mission.]]></description>
   </item>
 </channel>
 </rss>
