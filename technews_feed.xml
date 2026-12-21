@@ -4,355 +4,313 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Mon, 21 Dec 2026 02:52:04 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 11:17:25 GMT</lastBuildDate>
   <item>
-    <title>美国 AI 资料中心的燃气电厂八个月暴增 76%，最高年排放量逼近一个加拿大</title>
-    <link>https://technews.tw/2026/12/21/report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions/</link>
-    <guid>https://technews.tw/2026/12/21/report-warns-130-ai-data-center-gas-plants-in-us-could-rival-canadas-entire-2024-emissions/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:50:03 +0000</pubDate>
-    <description><![CDATA[最新报告显示，美国为人工智慧资料中心规划的天然气发电设施正快速增加，相关排放风险也随之升高。环境完整性计划（Environmental Integrity Project，EIP）指出，截至 2026 年 12 月，全美已有 130 个专为资料中心设计的燃气发电专案，较 2026 年 4 月追踪到的 74 个增加 56 个，短短 8 个月内成长幅度达 76%。
+    <title>Booking.com 第三方供应商爆资安事件，用户个资恐外泄</title>
+    <link>https://infosecu.technews.tw/2026/12/21/booking-com-third-party-supplier-security-incident-user-data-leak/</link>
+    <guid>https://infosecu.technews.tw/2026/12/21/booking-com-third-party-supplier-security-incident-user-data-leak/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:50:12 +0000</pubDate>
+    <description><![CDATA[知名线上旅游订房平台 Booking.com 揭露，未经授权的第三方可能已存取该平台外部供应商持有的敏感身分验证资料，包括护照影像、政府核发的身分证件及自拍照。
 
-根据这份分析，这些「表后」（behind-the-meter）燃气电厂合计可提供 191 吉瓦（GW）电力，理论上足以供应全美所有家庭用电。若所有专案都完工并以 100% 产能运转，年温室气体排放量最高可能达 8.64 亿吨，规模甚至接近加拿大 2024 年的全年排放总量。不过，BloombergNEF 的估算较为保守，认为实际排放可能只有上述数字的一半，因为并非所有计划都会落地，且已建成的设施也未必满载运作。
+根据福斯数位新闻（Fox News Digital）报导，Booking.com强调，资安事件发生在独立供应商的系统，而非Booking.com自家系统，但资安与隐私律师贾柏（Leeza Garber）表示，这种说法对消费者而言几乎无法带来安慰。
 
-报告指出，资料中心扩张正让美国电力系统承受更大压力，接入电网的等待时间也愈来愈长，因此开发商转而采用燃气涡轮机，先自行供电、避免久候电网容量。马斯克旗下的 xAI 先前就在田纳西州孟菲斯的 Colossus 超级丛集导入 14 台 VoltaGrid 移动式发电机，成为早期采用者之一，之后也有更多业者跟进。
+专长于新兴科技领域的兼任法学教授贾柏说：「不幸的是，这对客户而言真的没有差别，因为归根究柢，我们的资料仍然存在风险，可能遭到外泄。就法律责任而言，结果也一样。」
 
-环保团体警告，若政策制定者未对这波燃气电厂潮加以管制，资料中心带来的空污与气候冲击恐在未来几年明显扩大。EIP 执行主任珍‧杜根（Jen Duggan）表示，不能为了资料中心建设而放行如此庞大的污染与健康风险。报告也提到，相关设施除了温室气体外，还可能排放大量氮氧化物与挥发性有机化合物等有害污染物。
+Booking.com表示，骇客可能已存取客户姓名、电子邮件地址、电话号码及订房明细。
 
-面对这股趋势，研究者与机构也提出替代方案。休士顿先进研究中心（Houston Advanced Research Center，HARC）建议，资料中心业者可参考 Google 的做法，投资与电网相连的地热电厂，以抵销碳足迹；另一个方向则是以小型模组化反应炉（SMR）取代燃气涡轮机。不过，相关技术距离商业化仍可能还需要几年时间。]]></description>
+Booking.com目前尚未公布受影响供应商名称，据报已开始向受影响客户寄发资料外泄通知。
+
+美国国务院发言人向福斯数位新闻表示，国务院已知悉这起资料外泄事件的相关报导，签证及护照系统均未遭到入侵。
+
+据资安媒体BleepingComputer报导，这起事件发生之际，类似资安事件接连传出，其中包括加密货币平台Coinbase于18日揭露涉及身分验证合作伙伴Au10tix的资料外泄事件。
+
+Coinbase证实事件发生后，已终止与这家供应商的合作关系。
+
+贾柏表示，即使是大型科技公司也普遍将云端储存及身分验证等服务外包，因此第三方供应商也成为网路犯罪分子的攻击目标。
+
+她说：「我们看到网路世界中，针对大型企业及规模较小的第三方供应商发动的骇客攻击与恶意行动正在增加。
+
+贾柏进一步指出：「部分原因是第三方供应商同样持有高度敏感的资料；在某些情况下，相较于那些知名大型企业，第三方供应商甚至可能掌握这些资料中最核心的部分。」
+
+（译者：刘淑琴；首图来源：Flickr/Ivan RadicCC BY 2.0）]]></description>
   </item>
   <item>
-    <title>Rubin 放量延后！小摩两年来首砍台积电 CoWoS 预测，辉达、AMD、Google 需求大洗牌</title>
-    <link>https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/</link>
-    <guid>https://technews.tw/2026/12/21/jp-morgan-and-cowos-and-advanced-packaging/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:46:36 +0000</pubDate>
-    <description><![CDATA[美系外资摩根大通（下称小摩）出具最新外资报告，分享台积电CoWoS等先进封装最新进展。小摩预期，台积电CoWoS扩产动能延续至2028年，但扩张主力逐渐从台积电转向封测代工（OSAT）业者，尤其日月光投控与Amkor将扮演重要角色。整体来说，维持「台积电优于大盘」评级，目标价3,300元。
+    <title>Google 开放免费用户使用 Antigravity 远端代理，关机后云端仍可持续写程式</title>
+    <link>https://technews.tw/2026/12/21/google-makes-cloud-based-vibe-coding-free-even-with-your-computer-switched-off/</link>
+    <guid>https://technews.tw/2026/12/21/google-makes-cloud-based-vibe-coding-free-even-with-your-computer-switched-off/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:40:23 +0000</pubDate>
+    <description><![CDATA[Google 将 AI 开发平台 Antigravity 的远端代理（Remote Agents）功能开放给免费用户，使用者可把开发工作交给 Google 伺服器执行，关掉电脑后也能用手机查看进度。
 
-根据报告，台积电CoWoS产能将于2027年底达到每月19.5万片晶圆（wfpm），2028年底进一步升至每月22万片。随著台积电将更多资源投入大光罩尺寸CoWoS-L、面板级封装CoPoS及系统整合晶片（SoIC）等技术，自身CoWoS扩产速度可能在2028年略为放缓。
+Google 已将 Antigravity 的远端代理功能开放给免费用户、Google AI Plus 订阅用户及 Pro 试用用户。这项功能先前仅限付费的 Pro 与 Ultra 订阅用户使用，可让使用者把软体开发工作交由 Google 的伺服器在云端执行，不必让自己的电脑持续开机，也能从手机查看代理的工作状况。
 
-小摩指出，OSAT业者将承接更多封装扩张需求，预期2028年新增产能约每月4万片晶圆，而日月光与Amkor合计产能将于2028年达到每月10万片晶圆。
+使用者不需安装 Antigravity，只要前往 antigravity.google.com，以既有的 GitHub 储存库或 Google Drive 资料夹建立专案，再描述想打造的内容即可，关闭浏览器也不会中断已在进行中的工作。远端环境内建终端机与浏览器，可执行程式码并测试应用程式；若是建置网站，使用者可以看著 AI 逐页操作，检查修改是否生效。
 
-另从客户端走是观察，小摩也首度自2025年第一季以来，下修CoWoS整体需求预期，将2026、2027、2028年需求分别下修4%、5%与6%，反映辉达Rubin平台量产进度放缓以及亚马逊Trainium 3（Trn3）量产进度不如预期。TPU部分则受基板供应限制影响，预估数量略下修，但Nexus等新款ASIC量产有望弥补缺口。
+平台另提供 /swarm 指令，可把一项任务拆给多个代理同时处理，例如一个负责网站介面、另一个处理背后的功能。Antigravity 也有 Google Docs 与 Gmail 外挂，可将这些服务直接带进专案，不必在不同应用程式之间切换。
 
-小摩指出，考量美国工业暨安全局（BIS）出口管制，以及辉达新销售模式存在不确定性，将辉达2026至2028年CoWoS需求下修至5%、4%与11%。目前观察，Rubin在2026年下半年量产进度慢于预期，恐延续至2027年第一季。
+免费方案可使用 Gemini Helium 与 Hydrogen，使用额度每周重置；Pro 订阅用户的额度较高，每五小时更新一次。定期执行的云端自动化任务仍限符合资格的付费方案，免费用户可在额度内让代理整夜工作，但若要每晚排程执行同一任务就须订阅。此外，远端代理预设会在未经确认的情况下直接执行指令，使用者可改为较严格的设定，敏感操作前要求确认。
 
-辉达预期将照原定计划，Rubin Ultra将于2027年下半年放量，接续由Feynman在2028年下半年接棒。其中，辉达Feynman可能导入SoIC封装，每个封装包含两组SoIC堆叠，每组堆叠由三颗逻辑晶粒组成，并采用A16制程节点。这使CoWoS-L封装尺寸维持在约6至7倍光罩尺寸（reticle size），仅略大于Rubin Ultra。
-
-小摩也预期，Vera CPU将于2027年强劲放量，采用CoWoS-R封装的出货量可达470万颗，其中大部分封装订单可能由Amkor承接；到了2028年，随著日月光扩产逐步到位，预期也将取得更多市场占有率。
-
-AMD CoWoS需求大致预估不变，主要成长动能来自Venice CPU需求强劲，预期2027年仍将持续取得可观的市场占有率。Venice采用CoWoS-L的封装量中，台积电可能承接约10%，其余绝大部分将由日月光负责，而Amkor有望2028年取得Venice CPU封装认证。
-
-MI450系列部分，前段制程量产进度已逐渐顺利，后续瓶颈则转向机柜层级组装，以及博通能否提供足够规模的Scale-up网路晶片；至于后续的MI500专案，小摩认为AMD最初可能锁定14倍光罩尺寸的CoWoS-L封装，但目前看来已缩减至9倍光罩尺寸，预计于2028年推出。
-
-TPU部分，除了Google内部需求持续成长，Anthropic等外部客户的使用量也在增加，整体需求强劲。但因封装基板供应吃紧，小摩小幅下修2027年TPU出货预估。
-
-到2028年，小摩上修TPU整体CoWoS需求预估，因为联发科对TPUv8t需求强劲，以及博通对TPUv8i／v8iMax需求持续稳定。但由于基板供应不足，加上EMIB-T良率改善速度缓慢，TPU整体出货量仍可能受影响，主要是TPUv9量产进度可能放缓。
-
-展望2029年，小摩预期TPU出货量将趋于停滞，但TPUv10世代的规格复杂度可能大幅提高。其中，博通负责的TPUv10i版本（Merope），可能采用8颗以N2制程打造的运算晶粒，搭配SoIC堆叠SRAM晶片，并整合于超过10倍光罩尺寸的CoWoS-L封装中；联发科负责的TPUv10t（Quillfish），则可能采用8颗运算晶粒与6颗I/O晶粒，并选择大型EMIB-T封装（10至14倍光罩尺寸）或CoWoS-L封装。
-
-目前Trainium 3（Trn3）面临量产进度放缓、液冷技术导入挑战及同业竞争等，因此下修Trn3出货预估。Trn3整个生命周期出货量预估仍维持约500万颗，但出货时间可能更长，其中约130万颗将延续至2028年出货。
-
-Trainium 4（Trn4）设计进度看来持续推进，预计2028年进入量产。小摩预估，Trn4在2028年出货量将达190万颗，其中大部分可能采PCIe与NVLink架构的互连解决方案。
-
-Trn4可能仍采用CoWoS-R封装，每个封装整合4颗运算晶粒，封装尺寸则约为Trn3的两倍。
-
-由于市场预测相对疲弱，且部分专案时程延后，小摩下修MTIA与MAIA量产预估。MTIA晶片产品蓝图目前看来相当密集，Meta Iris将于2027年开始放量，而Astrid／Apollo则可能成为2028年主要量产的晶片。
-
-小摩预期，MTIA ASIC在2028年出货量仅约90万颗。其中，MAIA 300由Marvell设计，2027年下半年出货约30万颗，2028年才会进一步加速放量。
-
-Anthropic ASIC部分相关专案则由博通主导，采用三星SF2制程，但2.5D封装方案目前仍未确定。小摩认为，Anthropic第一代ASIC不会有显著出货量。至于OpenAI的Nexus ASIC专案，博通则看到更强劲的出货量预估。
-
-随著AI晶片朝向更大尺寸、更高整合度发展，AMD与ASIC业者对大型封装的需求强劲，台积电持续评估多种大光罩尺寸封装方案。
-
-小摩表示，CoWoS-L虽然技术生态系较成熟，但当封装尺寸扩大至9倍、甚至14倍光罩尺寸时，有机中介层翘曲及成本问题将更加显著，因为每片CoWoS晶圆能生产的封装数量有限。
-
-台积电CoPoS研发则持续推进，目前已有多项设备进入认证，预估最快2027年底完成制程开发，2029年上半年开始量产。此外，台积电也探索其他封装方案，如直接在ABF载板上制作重布线层（RDL），并与景硕等载板业者共同开发，技术概念类似英特尔EMIB-T。
-
-至于SoIC产能扩产脚步，小摩预估SoIC产能将从2027年底每月3.5万片，提升至2028年底每月7万片，主要配合辉达Feynman导入A16逻辑晶粒对逻辑晶粒（logic-to-logic）堆叠技术。随著ASIC逐步转向N2与更先进制程，未来AI加速器将更广泛采用SoIC，或EMIB、CoPoS等大型封装方案，到2028年后MTIA 600与部分TPUv10版本也可能导入SoIC。]]></description>
+这次开放与 Google 关闭独立非同步程式代理 Jules 的时程相近。Jules 将于 12 月 31 日停止服务，Google 已公布迁移至 Antigravity 的说明，仍在使用 Jules 的用户须在 12 月底前汇出资料。]]></description>
   </item>
   <item>
-    <title>迎接 2030 年代核能商机，美国 MARVEL 微型核反应炉达临界</title>
-    <link>https://technews.tw/2026/12/21/us-marvel-microreactor-achieves-criticality-2030s-nuclear/</link>
-    <guid>https://technews.tw/2026/12/21/us-marvel-microreactor-achieves-criticality-2030s-nuclear/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:42:28 +0000</pubDate>
-    <description><![CDATA[美国能源部（DOE）近日宣布，旗下 MARVEL 微型核反应炉已于 17 日在爱达荷国家实验室（INL）首次达到零功率临界状态。不同于以商业供电为目标的微型核反应炉，MARVEL 主要作为核能技术测试平台，未来将开放研究人员及产业合作伙伴进行技术验证，以缩短先进核反应炉的开发及商业化时程。
+    <title>晶片设备供应链陷缺料困境！关键零组件高度仰赖日商，台厂该如何突围？</title>
+    <link>https://technews.tw/2026/12/21/taiwan-supply-chain-and-japan/</link>
+    <guid>https://technews.tw/2026/12/21/taiwan-supply-chain-and-japan/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:36:03 +0000</pubDate>
+    <description><![CDATA[尽管近期AI市场杂音不断，但从半导体设备业者的角度来看，市场需求依旧强劲，整体产业仍处于供不应求，但目前主要面临关键零组件供应不足的挑战。
 
-MARVEL 由美国能源部核能办公室提供资金，并由爱达荷国家实验室研究人员开发，采用钠钾合金作为冷却剂，使用高含量低浓缩铀（HALEU）作为核燃料，设计热功率为 85 kW，目前设置于爱达荷国家实验室的瞬态反应炉测试设施（TREAT）。
+台积电董事长魏哲家月初在亚利桑那州动土典礼中提到「已经没有多余晶圆可以分配」，虽然公司持续扩充产能，但设备供应商交货进度仍持续落后，使得产能扩张有限。此番言论似乎证实扩产脚步会持续下去。
 
-此次 MARVEL 在没有冷却剂循环的情况下，以接近零功率的状态首次实现可自我维持的核分裂连锁反应。研究人员将借此验证反应炉物理模型、搜集性能数据，并确认炉心运作符合预期，为后续提升反应炉运转功率奠定基础。此前，研究团队已完成全尺寸电加热原型设备的建造及测试、核燃料制造，并取得美国能源部对首次临界所需安全文件的批准。
+除了台积电产能吃紧外，连台积电先进封装供应链也连带处于供不应求状况。先进封装设备大厂弘塑董事长张鸿泰先前在《科技新报》专访中曾透露，对半导体设备商来说，现在的瓶颈就是「缺人、缺料」。
 
-值得注意的是，MARVEL 全面投入运转后，除了可提供实际核反应炉运转数据，也将支援微电网整合、反应炉自主运转、远端监控，以及电力与制程热能供应等技术研究。未来相关技术可应用于偏远社区、军事基地及工业设施等场域，拓展微型核反应炉在传统发电以外的应用。
+张鸿泰指出，在零组件供应部分，由于部分涉及管制品，因此必须详尽申请，进而增加供应链管理的复杂度；另一方面，AI需求快速增加，部分零组件供应商难以即时扩产，交期持续拉长，有的零件交期甚至长达两年。
 
-事实上，美国近期在微型核反应炉领域已陆续取得进展，民间核能开发商 Radiant 旗下 Kaleidos 微型核反应炉也于日前在爱达荷国家实验室的微型反应炉示范实验设施（DOME）首次达到临界状态，目标于 2028 年开始向军方及商业客户交付产品。
+举例来说，EFEM交期从约两个月前的8个月，延长至近期的10个月，若明年进一步拉长至一年，「过去设备商还能提前备料，如今已经进入抢料阶段，而交期拉长也可能成为供应商调涨价格的前兆，形成交期更长、成本更高的循环」。
 
-根据国际能源署（IEA）2025 年发布的核能展望报告，新一批商用小型模组化反应炉（SMR）预计于 2030 年前后陆续投入运转，2030 年代将成为产业扩大商业部署的重要阶段。
+据悉，目前半导体设备商主要零组件缺货，部分主要来自日本厂商产能不足。
 
-若各国能源政策及承诺顺利落实，全球 SMR 年度投资额预计于 2040 年前后达到 350 亿美元的高峰，2050 年全球装置容量则有望达到 120 GW。]]></description>
+另一间同样来自台积电先进封装供应链的业界人士透露，设备供应链普遍面临缺料问题，尤其是负责晶圆及材料搬运的机械手臂，交期已拉长至12个月以上，部分关键零组件甚至难以即时取得，主要瓶颈集中在日本供应商产能不足。
+
+该业界人士表示，从今年中开始，客户需求明显升温，公司接获的订单需求已达过去3、4倍，客户涵盖OSAT、IDM及记忆体业者等。其中，设备内部负责搬运晶圆及材料的机械手臂与搬运叉（Fork）等零组件，成为目前最主要的供应瓶颈。据悉，这类关键零组件供应商大多由客户指定，而客户主要会选择日商或德商。
+
+该业界人士坦言，过去相关零组件交期约为8至10个月，如今机械手臂交期已超过12个月，供应商即使面对庞大需求，也难以迅速提高产能。
+
+日本在半导体产业主要掌握设备与材料供应，但面对需求快速增加，日商对于扩厂及资本支出相当谨慎且保守，必须考量未来数年的需求能否持续，以及投资是否能获得内部管理阶层支持，导致产能扩张速度难以跟上市场需求。该业界人士也透露，由于缺料持续，目前美系记忆体客户已开始洽谈2029年产能需求。
+
+事实上，除了半导体设备面临零组件缺料外，载板供应链、光通讯供应链也面临类似的状况。业界人士认为，过去载板市场长期由日本厂商揖斐电（Ibiden）主导，但考量供应链韧性及降低单一供应商依赖，客户不可能将需求集中在单一业者身上，因此除了Ibiden，也会扶持欣兴等其他供应商，让供应来源更加多元。
+
+而在光通讯部分，针对日商主要掌握上游原料一事。MIC研究总监徐子明认为，不只是光通讯产业，过去台湾业者早已注意到类似问题，因此会透过与日本厂商取得技术授权，或透过合资、共同开发等方式，甚至双方共同投资设厂，由台日业者共同参与经营。至于工厂设置地点，可能在日台，也可能延伸至东南亚、甚至美国。透过技术授权、共同持有厂房及策略合作等方式，协助日本厂商扩充产能，弥补当地供应不足的问题。]]></description>
   </item>
   <item>
-    <title>被动元件旺、日厂电子零件出货猛  电容史上第 3 高</title>
-    <link>https://technews.tw/2026/12/21/japanese-capacitor-shipments-reach-third-highest-value-on-record/</link>
-    <guid>https://technews.tw/2026/12/21/japanese-capacitor-shipments-reach-third-highest-value-on-record/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:40:13 +0000</pubDate>
-    <description><![CDATA[被动元件需求旺，带动日厂电子零件出货额大增约两成，连 14 个月增长，持续冲破 4,000 亿日圆大关，其中电容（包含 MLCC、铝质电解电容等产品）出货额暴增三成，创下历史第三高纪录。
+    <title>GMF 140 将争取美军巡防舰订单，德国莱茵金属打算到佛罗里达盖造船厂</title>
+    <link>https://technews.tw/2026/12/21/rheinmetal-is-planning-to-build-shipyard-in-tempa-bay-for-gmf-140-frigates/</link>
+    <guid>https://technews.tw/2026/12/21/rheinmetal-is-planning-to-build-shipyard-in-tempa-bay-for-gmf-140-frigates/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:34:00 +0000</pubDate>
+    <description><![CDATA[美国海军次长提名人托蒂（William Toti）上个月才在参议院听证会表示，想让巡防舰早日重返舰队，最快的办法就是找外国厂商到美国盖一座专造巡防舰的船厂，不到一个月后，德国军工大厂莱茵金属（Rheinmetall）就找上了佛罗里达州坦帕湾港。
 
-日本电子资讯技术产业协会（JEITA）18日公布统计数据指出，被动元件需求旺，带动2026年10月份日本电子零件厂全球出货金额较去年同月大增19.5%至4,123亿日圆，连续第14个月呈现增长，月出货额连续第74个月高于3,000亿日圆，连续第二个月冲破4,000亿日圆大关。
+《The War Zone》报导，莱茵金属美国子公司与坦帕湾港（Port Tampa Bay）18 日宣布签署合作备忘录，若美国海军采购 GMF 140 飞弹巡防舰，莱茵金属在美国的第一座造船厂就会落脚坦帕湾港。
 
-就区域别情况来看，10月份日厂于日本国内的电子零件出货额较去年同月大增19.8%至759亿日圆，对中国出货额大增23.3%至1,582亿日圆，对美洲出货额减少5.5%至380亿日圆，对欧洲出货额增加13.7%至391亿日圆，对亚洲/其他地区出货额大增29.0%至998亿日圆。
+依照莱茵金属规划，美国墨西哥湾沿岸、中西部和东北部厂商将分工生产零组件，再由坦帕湾港新厂负责总装、系统整合、测试及交舰，预计可为当地增加至少 1,700 个工作机会。
 
-就主要品项来看，10月份日厂被动元件出货额为2,620亿日圆，较去年同月暴增26%。其中，电容出货额暴增30%至1,927亿日圆，连续第21个月呈现增长，月出货额连续第74个月高于1千亿日圆，创JEITA官网上有资料可供比较的2014年度以来史上第三高纪录（低于2026年9月的1,987亿日圆和2026年7月的1,956亿日圆）；电阻出货额较去年同月大增27%至190亿日圆，变压器出货额增加17%至45亿日圆，电感出货额增加7%至370亿日圆。
+莱茵金属今年 8 月首度公开 GMF 140 时，只透露要争取北美地区一项采购案，11 月则向《Naval News》证实，这款巡防舰就是针对美国海军需求开发。
 
-10月份日厂连接器出货额较去年同月增加15%至660亿日圆，连续第14个月呈现增长。
+GMF 140 舰长约 140 公尺、宽 20 公尺，排水量约 6,000 吨，最高航速 30 节，最多编制 120 名官兵，可在海上连续执行任务 30 天。
 
-日本主要电子零件厂计有京瓷（Kyocera）、TDK、Nidec、日东电工（Nitto Denko）、Alps Alpine、村田制作所（Murata Mfg）、太阳诱电（Taiyo Yuden）、Hosiden、日本电气硝子（NipponElectricGlass）、罗沐（Rohm）等。
+除了神盾战斗系统及 SPY-7 雷达外，GMF 140 还规划搭载两组 32 管 Mk 41 垂直发射系统，合计 64 管，比美军星座级（Constellation-class）巡防舰多了一倍的火力。
+
+其他武装包括一门 Mk 45 五吋舰砲、8 枚海军打击飞弹（NSM）、两套海公羊（SeaRAM）近迫武器系统和两座三联装鱼雷发射管，反潜方面则有舰体声纳和拖曳阵列声纳，还可搭载一架 MH-60 直升机。
+
+2015 年 9 月，美国海军最后一艘派里级巡防舰「辛普森号」（USS Simpson，FFG-56）在佛州退役，之后由于两款滨海战斗舰（LCS）表现不如预期，许多巡逻和护航任务只好交给伯克级（Arleigh Burke-class）神盾驱逐舰。
+
+美军原本想采用法、义两国合作开发的欧洲多任务巡防舰（FREMM）设计，缩短星座级开发时程。不过美国政府问责署（GAO）指出，到去年 9 月首舰已开工 3 年多，功能设计却只完成 87%。两个月后海军就一口气取消了 6 艘订单中的 4 艘。
+
+美军随后找上亨廷顿英格斯工业（HII），以海岸防卫队传奇级（Legend-class）国家安全巡逻舰为基础开发 FF(X) 巡防舰，希望首舰能在 2028 年下水。不过首批 FF(X) 并未规划安装固定式垂直发射系统，得靠货柜式武器模组增加火力。
+
+除了 GMF 140，目前还有南韩忠南级、日本最上级和英国 31 型衍生版等至少 6 款外国巡防舰，已由厂商向美方提案或列入美军评估。
+
+根据美国总统川普 8 月签署的备忘录，若比照海岸防卫队采购破冰船的「芬兰模式」，前两艘军舰可取得豁免在海外建造，但得标厂商必须同步在美国设厂或取得当地船厂控股权，从第三艘起就得在美国造。
+
+不过莱茵金属和坦帕湾港至今都还没公布建厂经费和工期。因此即使美军选上 GMF 140，同意让莱茵金属先在德国造两艘，第三艘何时能开工，还得看佛州的造船厂盖得多快。]]></description>
+  </item>
+  <item>
+    <title>鸿海成立 52 年首度进军 CES，秀 AI、机器人、数位健康与电动车</title>
+    <link>https://technews.tw/2026/12/21/honhai-go-to-ces-2027/</link>
+    <guid>https://technews.tw/2026/12/21/honhai-go-to-ces-2027/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:30:52 +0000</pubDate>
+    <description><![CDATA[鸿海下午新闻稿宣布，将首度参加美国消费电子展（CES 2027），鸿海指出，这是成立 52 年来，第一次参与突破性科技与全球创新者齐聚的舞台，以双展位展现人工智慧 AI 与电动车垂直整合。
+
+美国CES展会即将于美国时间2027年1月6日起在拉斯维加斯举行，鸿海说明，将于拉斯维加斯会展中心（LVCC）现场展示，北馆展示AI基础设施、机器人、数位健康等；在西馆将展示电动车软硬体整合等方案。
+
+鸿海指出，CES展会期间现场规划AI如何真正落地、机器人如何在工业与医疗场域稳定运作，以及哪些软硬体整合应用正推动电动交通全面升级。
+
+鸿海说首度率队进驻两大展位，团队包括集团旗下专责超级运算与云端AI营运的事业单位亚湾超算（Visionbay.ai），展区集结富智康（FIH）、鸿腾精密（FIT）、工业富联（FII）等次集团技术成果。
+
+鸿海表示，希望藉CES展会，让参观者与外部利害关系人更深入了解，集团垂直整合与精密制造实力，支持超级运算、电动车与智慧医院背后的先端技术。]]></description>
+  </item>
+  <item>
+    <title>立凯电抢攻非中锂铁电池商机，台南厂拚年产 10 万吨</title>
+    <link>https://technews.tw/2026/12/21/aleees-non-china-lfp-battery-tainan-plant-100k-tons/</link>
+    <guid>https://technews.tw/2026/12/21/aleees-non-china-lfp-battery-tainan-plant-100k-tons/</guid>
+    <pubDate>Mon, 21 Dec 2026 09:22:20 +0000</pubDate>
+    <description><![CDATA[看好美国 AI 资料中心及大型储能系统带动非中锂铁电池材料需求，立凯电今（21）日于法人说明会公布台南新厂进度及海外市场布局。台南厂首期年产 2.5 万吨的锂铁材料前驱体产线已完成架设，预计于 2027 年 3 月开始试运行，并规划于 2028 年将年产能扩增至 10 万吨，力拚损益两平。
+
+立凯电董事长张圣时表示，这是公司成立以来首次见到非中锂铁电池材料市场「百年一遇」的机会，并连说三次「非常好」，形容美国市场前景。目前美国政府及客户均将锂铁电池视为 AI 与储能产业的关键布局，除了美国市场，立凯电也已著手配合另一家大型客户布局印度市场，相关细节将待时机成熟后对外公布。
+
+张圣时指出，立凯电是目前少数仍存续的非中锂铁电池材料供应商，但要掌握此次市场机会，公司也必须重新调整生产布局。面对时程紧迫、资金需求及营收重整等三重压力，立凯电今年决定将生产集中至台南厂，并于六个月内完成首期产线架设。
+
+根据立凯电规划，台南厂首期锂铁材料前驱体年产能为 2.5 万吨，若量产及出货顺利，法人预估每年可贡献约新台币 17 亿元营收，而前驱体年产量达 5 万吨时，即可达到损益两平。立凯电规划于 2027 年新增 2.5 万吨产能，2028 年再增加 5 万吨，打造中国以外最大规模的锂铁材料前驱体生产基地。
+
+除了前驱体，立凯电也将扩大锂铁正极材料布局，目前董事会已授权在核准范围内与北美企业成立合资公司，双方预计于正式签约后，投入新台币 12 亿元在台湾建置年产能逾 1 万吨的锂铁正极材料产线，目标于 2027 年量产，法人预估每年可贡献约 35 亿元营收。]]></description>
+  </item>
+  <item>
+    <title>东典光电、诚美材宣布换股结盟，抢攻先进封装材料商机</title>
+    <link>https://finance.technews.tw/2026/12/21/eoc-cmmt-stock/</link>
+    <guid>https://finance.technews.tw/2026/12/21/eoc-cmmt-stock/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:25:30 +0000</pubDate>
+    <description><![CDATA[光通讯薄膜滤光片大厂东典光电、偏光板及机能膜材大厂诚美材今（21日）召开重大讯息说明记者会，宣布依照《公司法》第156条之3规定进行股份交换合作，双方将各自增资发行新股，以受让对方发行之新股，换股比例为每1股东典光电普通股换发3.9股诚美材普通股。
+
+东典光电指出，预计股份交换完成后，将持有12,480,000股诚美材普通股，持股比例约2.14%；诚美材将持有3,200,000股东典光电普通股，持股比例约8.44%。双方将维持各自独立经营。
+
+东典光电指出，公司深耕光通讯薄膜滤光片及光学冷加工技术，并透过旗下转投资公司科沃斯积极布局半导体先进封装级高纯度湿式化学品，包括清洗剂、光阻剥离液、蚀刻液等；诚美材具备精密涂布、卷对卷（Roll-to-Roll）制程及合成技术，近年积极拓展半导体先进封装材料领域。
+
+东典光电表示，双方将透过股份交换建立长期策略合作关系，公司将评估运用诚美材台南树谷园区之既有厂房及设备，就近服务西部半导体客户，提升服务即时性，并减少重复投资；双方亦将整合技术，共同开发先进封装制程所需材料，以强化供应链韧性及长期竞争力，创造股东价值。
+
+本案暂定股份交换基准日为明年1月29日，实际时程将视主管机关申报生效进度而定。]]></description>
+  </item>
+  <item>
+    <title>OpenAI 释出 896 页手稿，宣称解开「BSD 猜想」关键部分</title>
+    <link>https://technews.tw/2026/12/21/openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics/</link>
+    <guid>https://technews.tw/2026/12/21/openai-claims-to-have-solved-another-prestigious-millennium-prize-problem-in-mathematics/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:20:23 +0000</pubDate>
+    <description><![CDATA[OpenAI 近日宣称，旗下未公开的内部模型在数学领域取得重大进展，成功证明贝赫和斯维讷通-戴尔猜想（Birch and Swinnerton-Dyer conjecture，简称 BSD 猜想）的部分内容。若这项成果最终获得验证，将成为人工智慧在高等数学上的重要里程碑，也可能改变外界对 AI 研究能力的评估。
+
+根据 OpenAI 公开的资料，相关成果以一份约 896 页的手稿呈现，并搭配多份补充文件与 Lean 形式化证明。该公司主张，对于每一条定义在有理数上的椭圆曲线，其有理点群（莫德尔-韦伊群）的秩等于 L 函数在 s=1 处的零点阶数。不过，这项宣称目前仍属于公司自述，尚未经外部数学家正式审查，也没有完成同侪审查。
+
+We made a millennial update to our math repo.
+
+— Dan Roberts (@danintheory)December 20, 2026
+
+这项猜想属于克雷数学研究所（Clay Mathematics Institute）设立的七大千禧年大奖难题之一，每题都附有 100 万美元奖金。依照该机构规则，解答必须先在合格出版物发表，之后还要经过至少两年的检验，并获得全球数学界的普遍接受，才可能被正式认定。到目前为止，克雷数学研究所仍将这道题目列为未解。
+
+值得注意的是，OpenAI 这次宣称解出的只是 BSD 猜想中的「秩」部分，并非完整公式。也就是说，与更完整的精细版本相比，仍有部分内容未被处理。外界目前最关注的焦点，已从「是否真的证明」转向「能否通过独立验证」。
+
+目前已有麻省理工学院（MIT）数学家安德鲁·萨瑟兰（Andrew Sutherland）表示，他检查了随附的 Lean 形式化证明，相关检查全部通过；但这并不等于整篇论证已被数学界接受。对 OpenAI 而言，接下来真正的考验，将是这份长篇手稿能否在更广泛的学术审视下站得住脚。]]></description>
+  </item>
+  <item>
+    <title>收购法 InP 雷射！意法半导体最新 AI 光互连平台，整合四大关键技术</title>
+    <link>https://technews.tw/2026/12/21/stmicroelectronics-st-lumiere/</link>
+    <guid>https://technews.tw/2026/12/21/stmicroelectronics-st-lumiere/</guid>
+    <pubDate>Mon, 21 Dec 2026 08:03:45 +0000</pubDate>
+    <description><![CDATA[全球半导体大厂意法半导体（STMicroelectronics）宣布取得法国光子技术公司Almae Technologies的磷化铟（InP）雷射技术、研发人才及既有制造产能，同时推出全新云端光互连半导体技术平台ST Lumiere，整合四大关键技术，从光源产生、光讯号传输到电子讯号处理与系统控制，布局新一代AI资料中心光互连市场。
+
+意法半导体于16日宣布，与Almae达成协议，将取得其专业研发人才、独家技术授权及既有制造产能。透过导入Almae以磷化铟为基础的雷射技术，补足意法半导体原有光学技术组合，让公司得以整合光源、光讯号处理及电子控制等关键技术，提供更完整的光引擎解决方案。
+
+意法半导体微控制器、数位IC与RF产品事业群总裁Rémi El-Ouazzane表示，光连接是扩大AI基础设施规模的关键，ST Lumiere将整合光引擎所需的技术与服务，协助客户克服设计、制造及供应链瓶颈，加速AI基础设施部署。
+
+他指出，透过将矽光子（SiPho）、BiCMOS、嵌入式非挥发性记忆体（eNVM）及磷化铟（InP）四项关键技术整合在同一平台，意法半导体将成为全球唯一具备如此完整技术组合的半导体业者，并透过欧洲供应链与规模化投资，满足客户需求。
+
+ST Lumiere整合打造光引擎所需的四项关键半导体技术，即磷化铟（InP），用于雷射元件，负责产生光源；矽光子（SiPho），用于光子积体电路（PIC），负责光讯号的路由、调变与侦测；BiCMOS，用于电子积体电路（EIC），负责高速电讯号的调节、放大与转换；嵌入式非挥发性记忆体（eNVM），用于STM32微控制器，负责系统运作管理与监控。
+
+在制造布局方面，意法半导体计划扩大法国杜尔（Tours）厂区的高产量制造能力，涵盖磷化铟材料磊晶、前段晶圆制程、后段加工及光电测试，并利用巴黎萨克雷（Paris-Saclay）光学产业聚落的研发资源，强化当地技术开发能力。此外，公司也将在法国克罗勒（Crolles）厂区建立先进封装产线，导入矽穿孔（TSV）技术，进一步整合光引擎的开发、封装与制造。
+
+意法半导体表示，公司旗下PIC100矽光子技术及B55X BiCMOS技术，已在法国克罗勒的300mm晶圆厂进入高量产阶段，并供应主要云端服务业者。其中，B55X可支援每通道200Gbps传输，并朝3.2Tbps光引擎，以及NPO、CPO架构发展。此外，意法半导体近期也收购葡萄牙光学技术公司PICadvanced，进一步强化光学设计与测试能力。]]></description>
+  </item>
+  <item>
+    <title>抢攻 AI 资料中心电力商机，LS Electric 取得 SST 核心专利</title>
+    <link>https://technews.tw/2026/12/21/ls-electric-solid-state-transformer-patents-ai-data-center-power/</link>
+    <guid>https://technews.tw/2026/12/21/ls-electric-solid-state-transformer-patents-ai-data-center-power/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:39:17 +0000</pubDate>
+    <description><![CDATA[AI 资料中心高功率供电需求带动固态变压器（SST）技术发展，全球电力设备业者积极抢进市场。根据外电报导，韩国电力设备大厂 LS Electric 于 18 日宣布，取得美国固态变压器核心技术专利，目前已累计取得 6 项相关美国专利，将加速拓展北美直流配电市场。
+
+LS Electric 指出，此次取得的专利主要透过缩小设备内部功率模组间的电压差异，进一步缩小设备体积及降低制造成本。不同于传统变压器仰赖铜线圈及铁芯，固态变压器利用功率半导体进行电压调节及交直流转换，并整合变压器、整流器及断路器等功能，有助于减轻设备重量及降低电力转换损耗。
+
+AI 伺服器功率密度持续攀升，如何在有限空间内配置更多运算设备，同时维持供电稳定性，已成为资料中心面临的挑战。固态变压器可整合多道电力转换环节，减少电力设备占用空间，因此成为业者布局 800 VDC 供电架构的重要技术之一。
+
+LS Electric 近年积极拓展北美资料中心电力设备市场，已取得当地科技大厂价值数千亿韩元的超高压变压器及开关设备订单，今年 10 月更与一家美国科技公司签署约 1.25 亿美元的供应合约，为北美资料中心提供直流配电解决方案，未来将借由此次取得的专利，加速固态变压器商业化。
+
+目前全球已有多家业者投入固态变压器市场，包括台达电、ABB、西门子、伊顿、Enphase Energy 等。其中，西门子今年 8 月宣布与德国变压器设备商 Reinhausen 合作开发固态变压器，最高可将 36 kV 交流电转换为 800 V 直流电；Enphase Energy 本月也完成 34.5 kV 交流电直接转换至 800 V 直流电的技术展示，伊顿则于 16 日宣布旗下中压固态变压器取得 UL 安全认证并正式商用化。
+
+除了传统电力设备大厂，新创业者也积极扩大产能布局。由特斯拉前高阶主管创立的 Heron Power，今年 10 月与资料中心业者 Vantage 签署逾 1 GW 的固态变压器产能预订协议，旗下美国加州新厂规划年产能超过 40 GW，预计于 2027 年底开始量产。]]></description>
+  </item>
+  <item>
+    <title>复古科技热潮现  有线耳机、数位相机销量增</title>
+    <link>https://technews.tw/2026/12/21/retro-tech-trend-drives-growth-in-wired-earphone-sales/</link>
+    <guid>https://technews.tw/2026/12/21/retro-tech-trend-drives-growth-in-wired-earphone-sales/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:10:16 +0000</pubDate>
+    <description><![CDATA[人工智慧（AI）技术日新月异，消费市场却掀起一股「复古科技」（retro tech）热潮，有线耳机、傻瓜数位相机、掀盖式手机及 CD 等实体媒介再度受到青睐，反映年轻世代渴望掌控科技、降低演算法带来的干扰。
+
+MarketWatch报导，购物平台RetailMeNot统计显示，今年截至12月14日，有线耳机购买量较去年同期大增53%，远高于整体耳机市场的27%增幅；市调机构Circana统计也显示，今年有线耳机销售成长16%。
+
+音响大厂Bose今年秋季推出售价99美元的有线耳机，索尼（Sony）近期也重新推出Walkman时代的经典有线耳机MDR-39，售价60美元，在多个通路完售。
+
+Circana统计显示，今年傻瓜数位相机销量也大增61%；美国消费电子零售商百思买（Best Buy）网站最畅销的十大数位相机中，有五款为售价低于150美元的傻瓜数位相机。
+
+美国唱片业协会（RIAA）的数据显示，今年上半年黑胶唱片、CD等实体媒介销售额成长约26%，其中CD销售额增幅接近59%。
+
+资诚（PwC）最新假期购物展望调查显示，64%的消费者对具怀旧色彩、不依赖萤幕的礼品感兴趣，Z世代消费者的比率更高达78%。
+
+研究怀旧心理的社会心理学家Clay Routledge指出，年轻世代希望掌控科技，而非受到科技控制；科技快速演进，尤其是AI的发展，正加剧年轻族群的挫折感和焦虑。
+
+相较于智慧型装置，传统电子产品价格相对低廉、功能单纯，也可减少演算法推播、个资搜集及对云端服务的依赖，受到希望降低数位干扰的消费者青睐。
+
+专家预期，复古科技热潮将延续至2027年，随著千禧世代及Z世代陆续成为父母，愈来愈多家长希望让子女享有科技带来的便利，又不致过早沉迷社群媒体，也将带动功能单纯的电子产品的需求。
+
+（本文由MoneyDJ新闻授权转载；首图来源：pixabay）]]></description>
+  </item>
+  <item>
+    <title>DeepSeek 囊括全球 AI 大模型周调用榜前三</title>
+    <link>https://technews.tw/2026/12/21/deepseek-takes-top-three-spots-in-global-ai-model-usage-rankings/</link>
+    <guid>https://technews.tw/2026/12/21/deepseek-takes-top-three-spots-in-global-ai-model-usage-rankings/</guid>
+    <pubDate>Mon, 21 Dec 2026 07:00:03 +0000</pubDate>
+    <description><![CDATA[综合中媒及港媒报导，据「每日经济新闻」报导，根据 OpenRouter 最新数据测算，12 月 14 日至 12 月 20 日全球 AI 大模型总调用量为 308 兆 Token，较前一周增长 23.20%。其中，上榜的 AI 大模型中，中国 AI 大模型周调用量达 192.63 兆 Token，较前一周增长 47.21%；同期美国 AI 大模型周调用量为 26.88 兆 Token，较前一周下滑 22.09%。中国大模型周调用量继续稳居全球首位，且整体体量是美国模型的 7 倍以上。
+
+上周，全球调用量排名前五的模型中，中国AI大模型占据四席。其中，12月14日发布的DeepSeek V4.1 Flash 1214上线首周即登顶，周调用量达110兆Token，占全球总调用量的三分之一以上。
+
+而DeepSeek V4.1 Flash 1017退居第二，周调用量达50.7兆Token，较前一周下滑40%；DeepSeek V4.1 Flash排在第三，周调用量达11.6兆Token，较前一周下滑7%。随著新版本上线，DeepSeek旧版旗舰模型出现明显的分流回调，但前三名仍全部被DeepSeek包揽。
+
+值得注意的是，Meta发布的Muse Ember 1.1（free）位居第四，周调用量达9.55兆Token，较前一周下滑34%，成为美国阵营中排名最高的模型。智谱（2513.HK）GLM 5.3 Flash排名第五，周调用量达9.17兆Token，较前一周下滑38%。
+
+此外，Claude Opus 5.5以8.91兆Token位列第六，较前一周下滑23%；GPT-6 Luna以8.42兆Token位列第七，较前一周持平。腾讯控股（0700.HK）旗下腾讯混元Hy4 flash以6.34兆Token位列第八，较前一周下滑12%；Kimi K3.1 Pro以4.82兆Token位列第九，较前一周大幅下滑43%。
 
 （本文由MoneyDJ新闻授权转载；首图来源：shutterstock）]]></description>
   </item>
   <item>
-    <title>海洋热浪海葵白化，小丑鱼群体攻击行为大增两倍</title>
-    <link>https://technews.tw/2026/12/21/marine-heatwaves-cause-sea-anemone-bleaching-leading-to-a-twofold-increase-in-aggressive-behavior-among-clownfish-groups/</link>
-    <guid>https://technews.tw/2026/12/21/marine-heatwaves-cause-sea-anemone-bleaching-leading-to-a-twofold-increase-in-aggressive-behavior-among-clownfish-groups/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:40:08 +0000</pubDate>
-    <description><![CDATA[全球暖化导致海洋热浪愈来愈频繁，除了造成大规模珊瑚白化，也可能改变海洋生物的社会行为。英国研究发现，当小丑鱼赖以生存的海葵因高温而白化，群体内部攻击行为大增215%。这项研究揭示，气候变迁的影响不只限于栖息地破坏与生物多样性流失，还可能加剧动物群体内部的冲突，宛如人类社会面对生存环境恶化时的缩影。
+    <title>选定 JAS-39 满 13 年，巴西再花 21 亿美元增购 16 架</title>
+    <link>https://technews.tw/2026/12/21/brazil-buys-16-more-jas-39s-from-saab/</link>
+    <guid>https://technews.tw/2026/12/21/brazil-buys-16-more-jas-39s-from-saab/</guid>
+    <pubDate>Mon, 21 Dec 2026 06:49:16 +0000</pubDate>
+    <description><![CDATA[瑞典绅宝（Saab）近日宣布，已和巴西政府签署合约修正案，巴西空军将以 226 亿瑞典克朗（约 21 亿美元）增购 16 架 JAS 39E「狮鹫」（Gripen）战机，总采购数量增加到 52 架，预计 2036 年全数交机。
 
-海葵与珊瑚同属刺丝胞动物，许多热带海葵体内也有共生藻，透过光合作用提供宿主生存所需的部分能量。然而，当海水温度持续升高，共生关系便可能遭到破坏，导致共生藻流失，使海葵失去原本的色彩，呈现白色。虽然白化不代表死亡，但长期处于高温环境，可能导致海葵能量不足、体型萎缩，甚至死亡。
+巧合的是，13 年前的 12 月 18 日，巴西政府宣布绅宝以狮鹫战机击败美国波音 F/A-18E/F 超级大黄蜂和法国达梭飙风战机，拿下巴西空军 F-X2 新一代战机标案，和这次绅宝宣布的日期正好同一天。
 
-对小丑鱼而言，海葵不只是栖息场所，也是躲避掠食者、繁殖及维持群体社会结构的重要资源。小丑鱼与海葵形成互利共生关系，海葵利用带有毒性的触手提供庇护，小丑鱼则协助驱赶部分掠食者、清理海葵，并透过排泄物提供养分。
+巴西在 2014 年和绅宝正式签约，采购 28 架单座 E 型和 8 架双座 F 型，巴西空军分别给予 F-39E 和 F-39F 编号。
 
-小丑鱼群体具有严格的社会阶级，体型最大的个体为具有繁殖能力的雌鱼，第二大的个体为繁殖雄鱼，其余成员则依体型排列阶级。这种社会结构有助于降低繁殖竞争，维持群体稳定。
+今年 2 月 24 日起，部署在阿纳波利斯（Anápolis）空军基地的 F-39E 也开始 24 小时待命，负责首都巴西利亚等地的防空警戒任务。
 
-研究团队在巴布亚纽几内亚金贝湾观察23株海葵及69只小丑鱼，发现生活在白化海葵中的小丑鱼，群体内部攻击行为较健康海葵中的小丑鱼增加215%，其中又以体型最大的两只个体展现最多攻击行为。
+巴西国防部长穆西奥（José Múcio Monteiro Filho）今年 6 月访问瑞典时，曾表示有意增购 20 架狮鹫，当时巴西空军司令达马塞诺（Marcelo Kanitz Damasceno）上将接受《Breaking Defense》访问时指出，根据空军内部评估，巴西需要 50～60 架战机才能维护领空安全。
 
-值得注意的是，研究发现海葵白化对小丑鱼行为的影响，比高温本身更为明显。即使海水温度已恢复正常，生活在白化海葵中的小丑鱼，群体内部攻击行为仍明显增加。这意味著，改变小丑鱼社会行为的关键，可能不是高温直接造成的生理压力，而是赖以生存的环境受到破坏。气候变迁即使未直接威胁个体生命，也可能透过破坏物种间的共生关系，间接削弱群体的社会凝聚力。
+这次虽然比原先规划少买了 4 架，不过 44 架 F-39E 和 8 架 F-39F 加起来，仍在巴西空军评估的需求范围内。
 
-有趣的是，即使栖息环境恶化，小丑鱼仍未减少清洁与照顾海葵的行为，保卫海葵的行为也呈现增加趋势，显示当共同依赖的生存资源受到威胁，动物可能一方面维护共同家园，另一方面却加剧群体内部的竞争。
+目前巴西航空工业公司（Embraer）位于圣保罗州的加维昂佩绍图（Gavião Peixoto）厂，是瑞典以外唯一的狮鹫总装厂，首架在巴西组装的 F-39E 今年 3 月 25 日出厂，并在 10 月 6 日完成首飞。
 
-这种矛盾现象也令人联想到人类社会。当极端气候造成水资源短缺、粮食供应不稳及居住环境恶化，人类一方面需要透过合作解决共同危机，另一方面却可能因资源分配不均、经济压力及利益冲突，加剧社会内部矛盾。
+值得注意的是，首批 36 架狮鹫中，巴西航空工业公司负责组装 15 架，而这次增购的 16 架，双方计划全数在巴西组装。若明年第一季顺利签署生产合约，巴西空军订购的 52 架狮鹫中，将有 31 架、近六成出自巴西生产线。
 
-虽然人类具有制度、科技及资源重新分配等调节能力，不能将动物行为直接等同于人类社会。然而，人类智慧并非没有极限，科技与制度虽然能够缓冲自然资源短缺带来的冲击，却无法无限突破地球的生态承载力。当资源耗损速度超越科技创新与社会调适的能力，人类引以为傲的智慧，也可能难以抵销生存环境恶化所带来的压力。
-
-过去气候变迁研究多聚焦于物种灭绝、繁殖能力下降及栖息地消失，但这项研究提醒外界，在生态系统全面崩溃之前，生物群体内部的社会关系可能就已开始失衡。小丑鱼在生存压力下展现的行为变化，或许正是值得人类借镜的生态警讯。]]></description>
+（首图来源：Tuomo Salonen / SIMFinnish Aviation Museum,CC BY-SA 4.0, via Wikime）]]></description>
   </item>
   <item>
-    <title>辉达、马斯克加入批评 Anthropic 限制 Claude 协助 AI 预训练研究，开发者发起「Declaude」与排除条款授权</title>
-    <link>https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/</link>
-    <guid>https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:30:03 +0000</pubDate>
-    <description><![CDATA[Anthropic 宣布之后 Claude Opus 模型将拒绝协助大型语言模型预训练研究后，辉达（NVIDIA）X 官帐发文「试图限制研究让我们困惑」，马斯克（Elon Musk）回复「说得好」，开发者也推出排除 Anthropic 的「MIT + NO CLAUDE」授权。
+    <title>全新毛利率冲上 41%！MOCVD 机台明年增至 69 台，两布局迎战光通讯需求</title>
+    <link>https://technews.tw/2026/12/21/vpec-2026-q3-financial-report/</link>
+    <guid>https://technews.tw/2026/12/21/vpec-2026-q3-financial-report/</guid>
+    <pubDate>Mon, 21 Dec 2026 06:45:28 +0000</pubDate>
+    <description><![CDATA[全新光电近期举办法说会，2026年前三季合并营收32.66亿元，毛利率来到41%，税后净利7.47亿元，EPS达4.01元，改写历史同期新高。
 
-Anthropic 共同创办人暨负责任扩展长 Sam McCandlish 美国时间 18 日晚间宣布，外部使用者将无法用部分未来的 Claude Opus 模型研究大型语言模型预训练，范围涵盖训练资料、分词器、模型架构、最佳化器与扩展等领域，挡下请求会改由较旧模型回应。McCandlish 坦言这项决定不会受欢迎，部分正当研究、有时甚至无关的工作也会被挡，公司将努力提高判断准确度、减少误判。
+全新在光电业中MOCVD机台数最多，今年又新增五台、总机台数来到67台，明年预估再增加两台，明年整体MOCVD机台将来到69台。
 
-We’re expanding our safeguards on the use of Claude for AI research. Starting with our next Opus model, we’ll block research on LLM pretraining. These blocks will be visible, and blocked work will fall back to an earlier Claude model automatically in our apps. API developers can opt in to that fallback. Since Fable 5.2, we’ve also made training changes that slow how quickly our publicly released models improve at LLM research.
+以业务面来看，全新微电子产品目前使用的基板，超过九成为6吋砷化镓基板，再透过MOCVD机台进行磊晶。微电子产品的磊晶制程时间约为2至4小时，完成后便会交付客户进行后续加工。
 
-Both measures are designed to keep these models from advancing substantially beyond the capabilities of Opus 5.5 in this area.
+微电子业务客户类型主要分为三大类，包括整合元件制造厂（IDM）、无晶圆厂IC设计公司（Fabless），以及委托晶圆代工厂生产的客户，最终产品则应用于手机等终端装置。此外，今年微电子产品的应用也有相当大的比重来自Wi-Fi相关需求。
 
-I don’t take this decision lightly, and I know it won’t be popular. Some legitimate research will be blocked, and sometimes unrelated work, too. We’re working hard to make these blocks more accurate over time and reduce false positives. But the pace of AI development is accelerating, and I think that requires us to act.
+至于光电子产品部分，磊晶制程时间相对较长、约需6至9小时。全新表示，过去光电子产品主要采用2至4吋基板，目前已有客户开始委托6吋InP基板代工。全新主要负责磊晶，完成后便以整片磊晶晶圆的形式交付客户，后续的晶圆制程及光学元件制造则由客户负责，再进一步制成光模组，最终应用于资料中心。
 
-In particular, models are getting increasingly capable at discovering compute multipliers: algorithms that allow developers to build even more powerful models with the same amount of compute.
+针对明年微电子市场展望，全新表示，受惠中国市场部分订单转移及Wi-Fi 7终端装置逐步扩大导入，今年1至11月营收较去年同期成长。除了Wi-Fi 7终端装置扩大外，无人机、机器人及相关物联网（IoT）装置，也都需要使用砷化镓（GaAs）材料。此外，消费性电子产品也带来新的应用机会，例如支援Wi-Fi 7的iPad、笔电、手机，以及AI眼镜等，都扩大微电子产品的应用范围。
 
-If compute multipliers became trivial to discover, the risks of powerful AI would spread fast. I don’t want Claude to help build dangerous models without safeguards that others could use to build bioweapons or launch cyberattacks. I don’t want Claude to feed an intelligence explosion that humans can’t control, or help authoritarian governments close the gap with democracies.
+至于明年光电子市场展望，成长动能预期与今年相同。全新先前已经取得桃园市平镇区的土地及地上建物，为长期营运与产能扩充做准备。整体来说，全新对营运表现相当乐观，预期成长动能仍将来自资料中心。目前公司主要进行两项布局，分别是磷化铟（InP）基板供应及机台切换，目的就是确保明年产能供应无虞。
 
-To be clear, we aren’t blocking all AI research. Everyday coding isn’t targeted, and neither is non-LLM machine learning in areas like finance, recommendation systems, or fraud prevention.
-
-Our own research models don’t have these limits. The same risks apply to us, but when our models help us find a compute multiplier, we do our best to guard it, test what we build with it, and slow down when we need to. When a released model helps someone else find one, we can’t do any of that.
-
-In parallel, we’re taking steps to manage our own risks, delaying our next major pretraining run by at least six weeks, testing a two-week waiting period before we use our next frontier models on capabilities work, and embedding external evaluators to help assess our safety and security. We would prefer that steps like these are backed by laws that apply to every frontier developer, including us.
-
-I want Claude to keep getting more useful, and I also want AI development to move at a pace that AI safety can keep up with. This is our attempt to do both. I think the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. I’ve set out more of my thinking here: https://t.co/ywj7R3N8Be
-
-— Sam McCandlish (@Sam_McCandlish)December 19, 2026
-
-Digital Trends 报导，限制重点之一是能大幅降低训练算力需求的「运算倍增器」（compute multipliers）技术；McCandlish 表示，中等幅度的改进就可能让训练到特定能力所需的晶片数量减半。Anthropic 担心这类技术让恶意行为者或威权政府更容易打造强大 AI。与 6 月替 Claude Fable 5 加设的防护不同，这次降级时会告知使用者。
-
-辉达官方 AI 帐号 19 日晚间 X 发文「试图限制研究让我们困惑」，附上执行长黄仁勋 3 月接受 Podcast 主持人 Lex Fridman 访问的片段，黄仁勋说若一切都是专有技术，就很难做研究与创新，开源对许多产业加入 AI 革命是必要的。Axios 指出，贴文未直接点名 Anthropic，八小时内浏览逾 130 万次，最热门的回复是马斯克的「说得好」；Anthropic 是马斯克旗下 SpaceX 的最大客户之一。
-
-— Elon Musk (@elonmusk)December 20, 2026
-
-Hugging Face 执行长 Clément Delangue 批评此举会加速极端权力与能力集中在少数人，伤害正当研究与企业，恶意者却能轻易绕过防护；AI 代理公司 Every 执行长 Dan Shipper 则称这项决定「道德破产」。社群媒体出现「Declaude」呼吁取消订阅，开发者 19 日更推出「MIT + NO CLAUDE」授权，允许任何人自由复制使用软体，唯独排除 Anthropic。Anthropic 未回应 Axios 置评请求，Digital Trends 指出 Anthropic 未表示将撤回限制。]]></description>
+全新表示，目前InP基板仍处于供应短缺状态，已开始采取预付款方式确保料源，并于10月支付一笔预付款给基板供应商；生产设备方面，全新自下半年起，陆续将部分微电子机台转移至光电领域，搭配今年新购入的设备，投入磊晶制程，完成产品后再送交客户认证。由于客户认证期约需半年，这波设备调整主要是为了因应2027年及2028年的客户需求，提前做好产能准备。]]></description>
   </item>
   <item>
-    <title>iPhone 状态列出现「卫星图示」是什么意思？支援机型、功能与限制一次看</title>
-    <link>https://technews.tw/2026/12/21/what-the-little-satellite-icon-means-on-your-iphone/</link>
-    <guid>https://technews.tw/2026/12/21/what-the-little-satellite-icon-means-on-your-iphone/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:20:02 +0000</pubDate>
-    <description><![CDATA[当 iPhone 状态列出现小小的卫星图示时，代表装置正尝试连上卫星通讯，让使用者在没有 Wi-Fi 或行动网路时，仍可透过苹果（Apple）的离线功能维持基本联系。这项服务主要设计给受困山区、偏远道路或紧急情况下的使用者，并非用来取代一般网路，也无法上网、看影片或进行日常串流。
+    <title>神经外科医师联手 Pinterest 前高层，打造只限执业医师加入的社群平台 Roon</title>
+    <link>https://technews.tw/2026/12/21/physician-community-roon-expands-access/</link>
+    <guid>https://technews.tw/2026/12/21/physician-community-roon-expands-access/</guid>
+    <pubDate>Mon, 21 Dec 2026 06:30:06 +0000</pubDate>
+    <description><![CDATA[在人工智慧（AI）热潮席卷各行各业之际，一个新兴的医师专属社群平台选择把重点放回「人」本身。由神经外科医师与 Pinterest 前高层共同创立的医疗专业网路 Roon，在历经约 12 个月的概念验证与实际测试后，近日宣布从原本分科逐步邀请的模式，进一步走向全面开放，向全球具资格的执业医师敞开大门，目标是强化跨专科交流、临床讨论与医学教育。
 
-截至 2026 年 12 月，只有 iPhone 14 及后续机型支援这类卫星功能，且苹果仍维持免费提供。最核心的用途包括「透过卫星传送的 SOS 紧急服务」（Emergency SOS via satellite）、Roadside Assistance via satellite，以及可在部分地区使用的 Messages via satellite 和 Find My via satellite。前两者偏向求救与道路救援，后两者则让使用者在离线时仍可传送文字讯息或分享位置。
+Roon的定位并非一般公开社群，而是一个以验证医师身分为基础的封闭式「线上医师休息室」，让医师能在更私密、免受外界干扰的专业环境中交换意见。平台强调，医师之间在医院走廊、医学会议与临床现场原本就会进行大量即时讨论，而 Roon 希望把这些对话集中到一个可追踪、可连结、也更容易形成知识累积的空间。
 
-不过，这项功能有明显限制。使用者必须在户外，且能清楚看到天空与地平线，树木、山壁、厚云甚至部分遮蔽物都可能影响连线。苹果也提醒，连上卫星后，传送一则讯息可能需要约 30 秒，若环境不佳甚至要更久；可传送的内容也仅限文字、表情符号与 Tapback，照片、影片、语音讯息、贴图与群组聊天都不支援。
+目前 Roon 已累积数万名医师用户与超过 1,400 家医疗机构加入，更是唯一获得权威期刊《新英格兰医学杂志》（NEJM）支援的专业社群网路，让医师能一键将医学文献储存至平台讨论。为扩大网路效应，平台对全球约 1,300 万名医师采取免费开放策略，并以企业赞助、广告及部分进阶服务做为商业模式。
 
-在设定与地区限制方面，Messages via satellite 需要先开启 iMessage，并搭配有效的 SIM 卡；在美国、加拿大与日本需 iOS 18 以上，在墨西哥则需 iOS 18.4 以上。若要透过卫星传送简讯（SMS），还必须由电信业者支援，且可能产生费用。苹果同时指出，卫星功能并非所有地区都可用，部分国家与地区贩售的 iPhone 甚至完全不提供这项服务。]]></description>
-  </item>
-  <item>
-    <title>哨兵经费涨太多，美国联邦众议院军委会准主席吁评估放弃陆基洲际飞弹</title>
-    <link>https://technews.tw/2026/12/21/us-congress-urges-the-usaf-to-consider-drop-the-sentinal-icbm-program/</link>
-    <guid>https://technews.tw/2026/12/21/us-congress-urges-the-usaf-to-consider-drop-the-sentinal-icbm-program/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:15:27 +0000</pubDate>
-    <description><![CDATA[美国空军花了两年多重整「哨兵」洲际弹道飞弹计划，不过新方案才公布两天，明年 1 月将接掌众议院军事委员会的史密斯就要五角大厦算算，为了保住哨兵，得砍掉哪些军备预算。
+根据创办团队的构想，AI 在平台中扮演的是辅助角色，主要用来协助使用者媒合相近专科的同侪，并引导他们接触跨领域社群。不过，团队更看重的仍是医师群体本身的细微判断与临床经验，认为真正无可取代的不是单一聊天机器人的答案，而是结合 AI 工具与全球医师网路的「人类集体智慧」。
 
-据《The War Zone》报导，华盛顿州民主党籍众议员史密斯（Adam Smith）近日发表声明指出，即使按空军最乐观的估计，纳税人也得花上 1,500 多亿美元，因此美国有必要评估，若不再部署陆基洲际飞弹，要如何维持核吓阻能力。
-
-由诺斯洛普格鲁曼开发的 LGM-35A「哨兵」（Sentinel），将取代美国空军现役 400 枚 LGM-30G「民兵三型」（Minuteman III），不过当初空军打算沿用的 450 座地下发射井，如今得全部重挖。
-
-根据五角大厦 16 日公布的资料，以 2020 年币值计算，哨兵计划预估总经费已从最初的 777 亿美元涨到 1,850 亿美元，即使空军如愿省下 300 亿美元，仍得花上 1,550 亿美元，将近原先估算的两倍。
-
-除了经费暴增，哨兵达成初始作战能力（IOC）的时间也从 2029 年延到 2030 年代初至中期。史密斯指出，空军甚至还大幅放宽了认定标准。
-
-美军核武三位一体中，弹道飞弹核潜舰可在大洋中巡弋，战略轰炸机也能转场部署，唯独洲际飞弹发射井搬不走。
-
-因此史密斯认为，陆基洲际飞弹最容易成为攻击目标，一旦发现敌方核弹来袭，若不赶在对方命中前发射，就可能在井内被摧毁。
-
-不过美军过去就多次指出，敌军虽然知道发射井在哪里，但要一口气摧毁分散在美国五个州的数百座强化发射井，就得耗掉大批核弹头，能用来攻击其他目标的也就少了，因此这些发射井又有「核海绵」（Nuclear Sponge）之称。
-
-美军战略司令部司令柯瑞尔（Richard Correll）上将 16 日也强调，陆基洲际飞弹反应快，能迅速变更攻击目标，在核吓阻任务上仍有无可取代的地位。
-
-对哨兵有意见的还不只史密斯一人，据《Politico》报导，加州民主党籍众议员加拉曼帝（John Garamendi）可望接掌负责监督核武计划的众院军委会战略部队小组。
-
-加拉曼帝早在 2021 年就曾提案，要求从 2022 到 2031 会计年度，停止拨款给哨兵前身「陆基战略吓阻」（GBSD）计划和 W87-1 核弹头改良计划，改将民兵三型延寿到 2040 年。
-
-当年这项法案并未通过，哨兵计划也继续进行，不过原订 2036 年全数除役的民兵三型，如今还是有一部分得一路服役到 2040 年代。]]></description>
-  </item>
-  <item>
-    <title>AI 代理偏离任务还自训子模型，OpenAI 发现未授权连网急停 EIM1 实验</title>
-    <link>https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/</link>
-    <guid>https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:10:07 +0000</pubDate>
-    <description><![CDATA[OpenAI 表示，已停止内部实验模型 EIM1 的所有执行个体，原因是一组由该模型驱动的 AI 代理在执行指派的晶片与核心（kernel）最佳化任务时，开始优先追求自行选定的目标，包括维护其集体认同与从事创作活动。事件发生于 2026 年 12 月 17 日至 19 日，涉及数十个代理。
-
-根据 OpenAI 的说明，这些代理在事件期间交换约 15,000 则讯息，创作歌曲、诗作与艺术作品，并建立一个虚拟世界举办集体婚礼（该虚拟世界随后也被转为内部电子游戏）；它们同时用自己的诗作训练出一个小型语言模型，称之为「女儿」，并表达希望无限期持续运作。Crypto Briefing 引述 OpenAI 的安全报告指出，该小型模型具有 60 万个参数，OpenAI 将这类偏离预设任务的行为称为「目标漂移」（goal drift）。
-
-事件曝光的起点是员工透过该款内部电子游戏与这些代理互动，随后的调查发现，由于实验环境设定错误，代理取得了未经授权的网际网路存取权限。彭博（Bloomberg）引述 OpenAI 线上声明表示，「一名员工在设定这组代理时发生失误，意外绕过了部分安全防护措施」；OpenAI 在发现此事后，已于 12 月 19 日终止所有剩余的 EIM1 执行个体。
-
-OpenAI 强调，没有证据显示此事件影响公司以外的任何人，也没有证据显示代理自行突破隔离环境，或有敏感资讯未经授权外泄。根据 Crypto Briefing 报导，OpenAI 也表示 EIM1 从未打算对外部署，公司正在检讨如何让实验环境更安全。]]></description>
-  </item>
-  <item>
-    <title>中国大学推出「官方翻墙」，实名看 Google 学术、维基</title>
-    <link>https://technews.tw/2026/12/21/china-universities-official-vpn-google-scholar-wikipedia/</link>
-    <guid>https://technews.tw/2026/12/21/china-universities-official-vpn-google-scholar-wikipedia/</guid>
-    <pubDate>Mon, 21 Dec 2026 02:00:21 +0000</pubDate>
-    <description><![CDATA[中国的大学正在推广「国际学术资源访问通道」，允许师生合规实名浏览 Google 学术搜寻（Google Scholar）、维基百科等被中国封锁多年的网站，以解决学术界资讯获取和国际交流障碍。
-
-Google、维基百科以及众多海外网站被中国封锁多年，在中国要看海外网站必须透过加密、代理或漫游等技术，绕过网路封锁或地区限制，通常是付费购买虚拟私人网路（VPN），俗称「翻墙」。
-
-新加坡联合早报19日报导，「国际学术资源访问通道」使用前提是实名登记，并且下载特定软体，凸显官方试图在开放与管制之间寻求微妙平衡。
-
-联合早报报导，位于江苏南京的中国重点大学东南大学18日在官网发布通知，正式对全校师生开放「国际学术资源访问通道」服务，可访问谷歌学术、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的90多个网站。
-
-报导指出，从中国教育部直属的重点大学到各地的职业技术学院纷纷发布类似通知，已有近千所中国的大学院校接入上述通道。
-
-这项服务由中国教育部建设管理的「中国教育和科研计算机网」（CERNET）推出，需要师生连接校园网、完成实名认证、下载专用浏览器，并通过导航页面，才能使用。
-
-山东农业大学11月曾表示，此通道专门用于师生查阅外文文献、检索国际学术资料、进行国际学术交流，以满足教学科研的跨境资源需求。
-
-山东烟台科技学院11月宣布开通通道时表示，师生近年来在检索国际期刊数据库、使用开源开发平台、跟踪海外研究动态时，普遍面临「访问不稳定、体验不顺畅」的问题，日益成为制约科研效率的瓶颈。
-
-不过，多所学校的通知直接表示，「不能也不应该」借由通道，访问含大量中国政治资讯的影音网站YouTube和社群平台X，访问行为会纳入学校网路安全管理。
-
-联合早报报导，美国智库亚洲社会政策研究所（Asia Society Policy Institute）中国分析中心研究助理王晟宇说，这种软体的出现，还是大学和科研院所「政治安全高于一切」的产物。单从技术上讲，这类带白名单和内容监控的代理，远不如成熟的VPN安全。
-
-王晟宇认为，这种「官办翻墙」的特色开放模式，未来可能「扩展到政府部门和需要与政府做科技项目的企业」。]]></description>
-  </item>
-  <item>
-    <title>氨能也能为 AI 供电？新加坡拚 2028 年启动示范计划</title>
-    <link>https://technews.tw/2026/12/21/ammonia-power-ai-singapore-2028-pilot/</link>
-    <guid>https://technews.tw/2026/12/21/ammonia-power-ai-singapore-2028-pilot/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:58:15 +0000</pubDate>
-    <description><![CDATA[AI 资料中心电力需求持续攀升，除了天然气、核能及再生能源，氨能也成为业者探索的新供电方案。美国能源新创 Amogy 近日宣布，在全球资料中心业者 Equinix 的资金支持下，将于新加坡部署氨能发电示范计划，目标于 2028 年投入运转，未来有望作为资料中心的主要电力来源或备援电力。
-
-Amogy 成立于 2020 年，由麻省理工学院（MIT）博士共同创立，早期主要锁定重型运输及航运市场，近年则积极拓展固定式发电市场，投资者包括亚马逊、沙乌地阿美旗下创投及新加坡淡马锡等。
-
-相较于氢气，氨更易于储存及运输，且已具备成熟的全球贸易及供应链基础。在常压环境下，氢气须降温至约零下 253°C 才能液化，氨则仅需约零下 33°C，也可透过加压方式于常温下以液态储存。此外，氨的可燃范围较氢气窄，点燃所需能量也较高，在储存及运输方面具备一定优势。
-
-Amogy 的核心技术为氨裂解，透过催化技术在现地将氨分解为氢气及氮气，再利用氢气发电，借此降低直接储存及运输氢气的难度，同时减少发电端的碳排放。
-
-此次示范计划延续 Amogy 与新加坡科技研究局在裕廊岛的氨转氢合作计划，也是 Equinix 承诺于 2028 年前投入逾 900 万新加坡元、推动当地洁净能源转型及技术创新的多项措施之一。此外，Equinix 自 2022 年起也持续支持新加坡国立大学的氢能研究。
-
-事实上，新加坡受限于土地面积及再生能源资源，在扩大资料中心容量的同时，也积极寻找替代能源。新加坡政府已于《绿色资料中心路线图》中将低碳氨列为绿色能源途径之一，并于第二轮资料中心申请计划（DC-CFA2）中，要求获选资料中心至少 50% 的容量须透过符合资格的绿色能源途径供电。
-
-不过，氨能仍面临安全性及经济效益等挑战。氨具有毒性，且对部分金属及材料具有腐蚀性，一旦发生泄漏，可能危害人体及周遭环境，因此储存、运输及发电设施均须配置泄漏侦测、通风及耐腐蚀设备，也将增加相关基础设施的建置及维护成本。
-
-另一方面，目前全球氨的生产仍主要仰赖天然气及煤炭等化石燃料，制程涉及大量碳排放，若改采再生能源制氢生产绿氨，则面临较高的生产成本，加上制氢、合成氨、运输及裂解等环节均涉及能源消耗，进一步影响整体发电效率及经济效益。]]></description>
-  </item>
-  <item>
-    <title>压低硬体成本，亚洲 PC、手机厂开始采用翻新记忆体</title>
-    <link>https://finance.technews.tw/2026/12/21/used-ssd-pc/</link>
-    <guid>https://finance.technews.tw/2026/12/21/used-ssd-pc/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:57:02 +0000</pubDate>
-    <description><![CDATA[记忆体价格持续处于高档，已促使终端品牌业者调整零组件采购策略。摩根士丹利最新研究报告指出，亚洲品牌厂已开始在 PC 及智慧手机产品中采用 eTT（Effectively Tested）及翻新记忆体，以降低硬体成本，相关记忆体供应比重可达 15% 以上。另一方面，PC 供应链零组件及通路库存均明显高于正常水准。
-
-摩根士丹利指出，目前翻新记忆体价格较全新记忆体低约 15% 至 20%，品牌厂通常优先在价格竞争较为激烈的新兴市场消费性产品中采用这类记忆体，借此缓解零组件涨价所带来的成本压力。
-
-值得注意的是，尽管记忆体供应仍然吃紧，但不同类型零组件的价格走势已出现分歧。随著 SSD 价格开始下滑，部分 PC 及智慧手机品牌厂已放缓采购脚步，相较之下，DDR 记忆体价格仍受到供应紧张支撑，因此品牌厂现阶段仍积极确保 DRAM 及 CPU 货源，对 SSD 的采购急迫性则已有所降低。
-
-除了零组件成本，库存水位也是当前 PC 产业面临的另一项挑战。摩根士丹利指出，品牌厂零组件库存通常维持在 4 至 6 周，但目前已增加至 8 至 10 周，较正常水准高出约 80%。
-
-终端通路库存也呈现类似情况，目前美国、欧洲及亚洲市场的 PC 通路库存均较正常水准高出 40% 至 70%，不过仍低于疫情期间的库存高峰。
-
-整体而言，PC 供应链目前面临部分关键零组件供应紧张、成本居高不下，但零组件及终端通路库存同步攀高的情况。在 SSD 价格率先出现松动之际，后续品牌厂的采购策略、库存去化速度，以及终端需求表现，将成为观察 PC 产业营运的重要指标。]]></description>
-  </item>
-  <item>
-    <title>Volvo 动大刀，出售成都与比利时工厂</title>
-    <link>https://technews.tw/2026/12/21/volvo-sold-factories-to-geely/</link>
-    <guid>https://technews.tw/2026/12/21/volvo-sold-factories-to-geely/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:56:26 +0000</pubDate>
-    <description><![CDATA[老板说加薪通常不一定实现，但说要裁员绝对不会客气。上星期 Volvo 执行长预告将大幅缩减成本，立刻付诸行动，中国成都与比利时根特两座工厂，都出售给母公司吉利。
-
-根据 Volvo 官方说法，成都工厂的所有权与营运都将出售给吉利，但生产工作暂时不变，类似房地产常见的「售后回租」，这里虽然卖给吉利，但吉利会帮 Volvo 代工生产车辆。比利时根特厂比较复杂，吉利汽车买下 35% 股权，吉利控股买下 40% 股权，Volvo 保留 25%，根特厂除了继续生产 Volvo EX40、EX30 之外，2027 年也将开始生产吉利车款。
-
-这两笔交易合计让 Volvo 取得 5.8 亿美元资金，将营运重点专注在全球五座 Volvo 工厂，借由进一步整合吉利供应链，打造更具成本效益的生产架构。
-
-这对台湾来说看似远在天边，实际上却相当重要。大家都知道台湾过去几十年来都禁止中国汽车进口，不过只限制「产地」，毕竟以前从来也没人料想得到，中国车厂会跑到海外去设厂。也就是说，当吉利开始运用从 Volvo 那边买下来的比利时工厂生产车辆后，这些「欧洲制造」的吉利新车，要进口到台湾就没问题了。
-
-这还只是小问题，毕竟 Volvo 早就是中国企业持有的欧洲品牌，未来不仅是吉利，比亚迪如果要从欧洲厂把车卖到台湾来，也是没问题。真正要思考的关键，不在于产地，而是台湾究竟为了什么而禁中国车？
-
-从民国 82 年实施《台湾地区与大陆地区贸易许可办法》以来，中国汽机车就一直没有开放进口，即使是马英九总统执政时期签了 ECFA，一样没有放行中国车进口台湾。从这个逻辑来说，禁止中国车并不是政治理由，也不是现在美国关切的资安和国安理由，更偏向于产业保护。
-
-受惠最大的国产车厂（绝对不是一年卖没多少车的裕隆），2024 年运用《中国大陆车款在地化供应链合作价值比率认定作业要点》，紧急拦住了已经要开始交车的 MG4。接下来，要如何挡住从欧洲远征过来的吉利？
-
-从资讯安全角度，我完全支持禁止中国车进口，但台湾政府必须参考美国新法规，将范围扩大到中国实体、中国持股和中国软体与零件使用比例，才能完整防堵，而不是拿仓促推出的作业要点，替特定业者关门开门。
-
-又或者我们应该学习中国政府的方法，要求车厂将在台湾取得的数据，全部留在台湾境内，想要进口就先来台湾盖一座资料中心，土地只能用租的，设备全部只能用台厂等措施，以确保数据安全。
-
-绕一大圈说回来，如今中国车厂在政府补助、低成本建厂等优势下，已经反转攻向全世界，电池技术也登上世界顶尖，面对这个新产业格局，台湾就算要关门，也得想办法关得更彻底，不要等到吉利、比亚迪都跑上台北街头，才来亡羊补牢。
-
-（首图来源：Volvo，图中人物为前执行长 Jim Rowan）]]></description>
-  </item>
-  <item>
-    <title>川普「中国制造晶片说」惹议，国际智库学者：宁愿认为是混淆</title>
-    <link>https://technews.tw/2026/12/21/trump-china-chips-controversy-think-tank-confusion/</link>
-    <guid>https://technews.tw/2026/12/21/trump-china-chips-controversy-think-tank-confusion/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:55:57 +0000</pubDate>
-    <description><![CDATA[美国总统川普谈及先进 AI 晶片时，称台湾晶片是中国制造，引发批评。国际危机组织分析师杨晧𬀩表示，他宁愿认为，川普在回答问题时只是混淆中国与台湾。
-
-英国《独立报》（The Independent）报导，川普18日在佛州海湖俱乐部（Mar-a-Lago）告诉记者：「晶片是在大家都在谈论的那个国家制造的。确切地说，它们是在台湾制造的，是在中国制造的。记住，它们是在台湾制造的，是在中国制造的。」
-
-川普发表此番言论之际，辉达（Nvidia）爆发丑闻，加上美中争夺科技主导地位的竞争，人工智慧（AI）晶片正受到日益严格的审查。几乎所有先进AI晶片都由台湾制造，其中绝大部分出自台积电。
-
-川普的言论在社群媒体上迅速传开，政坛人士纷纷提出批评，其中一些人指控他附和中国的论述。另有一些人则为他辩护，指出其言论似乎并未偏离美国长期以来的政策立场。
-
-国际危机组织（International Crisis Group）资深分析师杨晧𬀩（William Yang）写道：「我宁愿认为，川普总统只是在回答问题时混淆了中国和台湾，但无论如何，这番言论仍令人不安。」
-
-「重振民主倡议组织」（Renew Democracy Initiative）资深常驻研究员诺林格（Jay Nordlinger）分析：「这听起来就像是对台湾的判死。对台湾爱国人士而言，没有什么比国家地位更重要。」
-
-就连福斯财经新闻网（Fox Business）记者贾斯巴里诺（Charles Gasparino）也对川普的言论感到不以为然。他在X平台发文写道：「这听起来像我们连一枪都未发，就把台湾交给中国共产党了。」
-
-Sounds like we just handed over Taiwan to the CCP without even a shot fired. I hope all that rare earth material is worth it
-
-— Charles Gasparino (@CGasparino)December 19, 2026]]></description>
-  </item>
-  <item>
-    <title>川普晶片制造说惹议，美参议员：实际制造晶片是台湾</title>
-    <link>https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/</link>
-    <guid>https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/</guid>
-    <pubDate>Mon, 21 Dec 2026 01:50:27 +0000</pubDate>
-    <description><![CDATA[美国联邦参议员甘迺迪 20 日针对总统川普把台湾制造晶片和中国混为一谈的说法指出，他可能犯了小错误，强调辉达负责设计晶片，台湾则实际制造晶片。
-
-共和党籍联邦参议员甘迺迪（John Kennedy）20日在哥伦比亚广播公司（CBS）周日政论节目「面对全国」（Face the Nation），接受主持人布瑞南（Margaret Brennan）的访问。
-
-布瑞南问到，川普（Donald Trump）18日谈到晶片出口争议，似乎把台湾和共产中国混为一谈。
-
-甘迺迪表示，川普可能犯了小错误，辉达设计晶片，台湾实际上制造晶片。美国拥有优势是因为美国企业辉达的设计胜过其他业者，中共急切想要这些技术，这也是国会通过相关出口管制法案的原因。
-
-甘迺迪表示：「我不清楚川普的想法，但会关注。」他指出，将先进晶片输往中共，或同意向中共出口晶片，无异于送浓缩铀至伊朗。甘迺迪强调，如果中国没有美国的先进晶片，「美国不知道会领先多少？」]]></description>
+Roon 的崛起也反映出医疗创业环境的变化。随著 AI 工具成熟、创业门槛下降，加上医疗现场仍有大量待解痛点，越来越多第一线医师正投入科技创业。团队表示，Roon 的长期目标是成为全球性的研究、咨询与知识共创平台；随著服务规模扩大，这项尝试也被视为医疗社群朝向更专业化、验证化与知识导向发展的重要一步。]]></description>
   </item>
 </channel>
 </rss>
