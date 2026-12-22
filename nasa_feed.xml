@@ -4,7 +4,16 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Tue, 22 Dec 2026 05:26:05 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 13:16:20 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 22 – Stars Dance and Sing with Gaia</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/</guid>
+    <pubDate>Tue, 22 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:How do stars move across the sky?ESA’s Gaia missiontracked the sky positions of billions of celestial objects over its 11-year mission.Today’s videoshows the motion of 8000 randomly selected stars from 2014 to 2020. Two things determine their dance across the sky: 1)Proper motionis a star’s movement across the sky due to its true path through theMilky Way, and 2)Parallaxis the apparent “twirl” caused by Gaia andEarthcircling theSun. Imagine riding a carousel and looking at a donut sign. That sign would appear to move left and right against the distant trees as you spin. That’sparallax! The actual motion of these stars is tiny — like watching a smartphone from 1,000 km (621 miles) away — and has been amplified over 100,000 times for this video. For the 100 brightest stars, parallax is captured by slow audio pulses, and proper motion by chord loudness.Tomorrow's picture:a big bubble]]></description>
+  </item>
   <item>
     <title>Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’</title>
     <link>https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/</link>
@@ -219,15 +228,6 @@ One scenario that could reconcile all of the measurements is Haumea having a two
 Haumea’s differentiated structure, with an icy outer layer and a rocky interior, raises the question of whether this dwarf planet was an ocean world at some point. Haumea has similar conditions toJupiter’s moon EuropaandSaturn’s moon Enceladus, both thought to host subsurface oceans. After the formation of Haumea's rocky core, the core could have been hot enough to convert some of its ice layer into liquid water. Perhaps Haumea sustained a subsurface ocean for potentially hundreds of millions of years.
 
 “Our study can’t begin to tackle that question, but it seems clear that there was likely a long period of liquid water considering Haumea’s differentiation,” said Proudfoot. “Haumea as a potential ocean world means that there were probably ]]></description>
-  </item>
-  <item>
-    <title>APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/</guid>
-    <pubDate>Mon, 21 Dec 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-
-Explanation:Have you heard ofisland universes? They are called galaxies now. Thefeatured imageshows foreground stars in the Milky Way, and galaxyNGC 1365, called the Great Barred Spiral Galaxy, like anislandsurrounded by emptier space wherethe stars are scattered thinly. However, it is not completely isolated, as it is part of theFornax Cluster of Galaxies. Thecentral baris easily visible (compare it with theWhirlpool Galaxy), but this could be adouble-barred galaxy. The bar drives gas into an accretion disk that feeds andspins upits central supermassive black hole.X-ray observationstell us that this black hole isspinningclose to the speed of light. More recently,infrared observationspierced through the dust to show details ofintense star formationat a rate10 timeshigher than in ourMilky Way.  This galaxy is roughly 60 millionlight-yearsaway from us, a farawayislandin the cosmic ocean.Tomorrow's image:what's next?]]></description>
   </item>
 </channel>
 </rss>
