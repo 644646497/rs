@@ -4,7 +4,16 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Wed, 23 Dec 2026 04:16:32 GMT</lastBuildDate>
+  <lastBuildDate>Wed, 23 Dec 2026 12:56:25 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/</guid>
+    <pubDate>Wed, 23 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:What is at the center of this supernova remnant? Typically, a nearbysupernova remnant(SNR) is discovered withradio. When a star explodes, its expanding shock wave accelerates interstellar electrons to near light-speed! As these electrons spiral around magnetic fields, they radiate radio waves. Today’svisible-lightimage of SNR G156.2+5.7 required almost 400 hours of exposure.Glowing hydrogencreates the red asymmetric bubble, while wisps ofionizedoxygen are seen in blue. This SNR’sunusually faint radio signaturesuggests it expanded into a “cavity” largely empty of interstellar gas and dust. Instead, it wasdiscoveredbyROSATinX-rays. Massive stars have powerfulwindsthat carve outbubblesin interstellar material, like the proposed cavity. Such a star would have exploded in acore-collapse supernova, leaving behind aneutron starorblack hole. Neither has been found. Was the central objectexpelled? Does this mean SNR G156.2+5.7 comes from adifferent type of supernova? Or is there a missing, faint corpse lurking in its center?Tomorrow's picture:lit up like a tree]]></description>
+  </item>
   <item>
     <title>NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage</title>
     <link>https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/</link>
@@ -187,43 +196,6 @@ For more than six decades, NASA’s mission control has been at the heart of som
 Establishing an enduring human presence on the Moon will require new levels of coordination and integration across crewed and robotic missions, scientific investigations, and hundreds of lunar assets. Building on the ingenuity, expertise, and teamwork that made the once impossible possible, NASA is advancing its mission control capabilities to coordinate increasingly complex lunar operations for the benefit of all.
 
 For more information about NASA’s Moon Base, visit:]]></description>
-  </item>
-  <item>
-    <title>NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel</title>
-    <link>https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/</link>
-    <guid>https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/</guid>
-    <pubDate>Mon, 21 Dec 2026 20:28:21 +0000</pubDate>
-    <description><![CDATA[Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040.
-
-Thanks to innovative engineering that turned a challenge into an opportunity, LRO has virtually eliminated the need to fire its thrusters to perform a critical maneuver known as a “momentum unload.” The maneuver previously accounted for most of the spacecraft’s fuel use.
-
-Dec. 17 marked one year since LRO last used fuel for this task. The orbiter still used fuel twice in the last year — a mere tablespoon’s worth each time — to move the spacecraft to a less shaded part of its orbit to preserve power during lunar eclipses.
-
-“The team has fundamentally changed the way we fly the spacecraft over the last few years, using LRO in innovative ways to keep this long-running mission making discoveries and doing important reconnaissance work for NASA and its partners as they prepare to return astronauts to the Moon,” saidBrent Garry, LRO project scientist at NASA’s Goddard Space Flight Center in Greenbelt, Maryland.
-
-To understand how the team accomplished this, it helps to understand LRO’s four reaction wheels, which help control the spacecraft’s pointing. A momentum unload helps manage the spin speed of those wheels.
-
-Each weighing 30 pounds and measuring 18 inches across, the wheels are tucked inside the spacecraft, where electric motors powered by LRO’s solar panels keep them spinning. As uneven gravity and the pressure from sunlight constantly try to twist the spacecraft away from its desired pointing direction, the wheels spin in the opposite direction to counteract these forces. Imagine trying to unscrew a jar lid with one hand while your other hand pushes the jar the opposite way.
-
-In the past, as the wheels spun faster and faster in a constant tug-of-war with nature, engineers had to fire LRO's thrusters to give the spacecraft a little push before the wheels got too close to their top speed. This happened about every 18 days and consumed about 4 pounds of fuel per year, but it allowed the wheels to safely slow down. At their upper limit, the wheels can’t speed up any more to counter additional torque, putting the spacecraft at risk of drifting out of alignment.
-
-But starting in May 2023, LRO engineers implemented a new strategy that accomplishes the same task without burning fuel. They stopped fighting nature and started “making it work for us instead of against us,” said Toni F. Deboeck, a senior systems engineer at NASA Goddard.
-
-Now, instead of using thrusters occasionally, the spacecraft regularly uses its reaction wheels to slightly reorient itself. The new orientation employs the same forces that nudge LRO out of alignment — gravity and sunlight — to turn the spacecraft away from the task at hand and into a useful direction for unwinding the wheels. After 10 to 40 minutes, the wheels turn the spacecraft back toward its scheduled orientation for science observations, communications, or power generation.
-
-The secret is doing this often, so the wheels never spin too fast in the first place, said Deboeck, who helped the team put this new technique into practice. The spacecraft now makes hundreds of tiny adjustments per year — about two times per day on average — to keep the reaction wheels spinning at safe speeds without using a drop of fuel.
-
-“One of the innovations of this is that we’re being much more proactive in managing the reaction wheels,” Deboeck said.
-
-The idea behind this new approach has been around for years. But it wasn’t until 2018 that engineers developed a simulation accurate enough to predict how reorienting the spacecraft would affect reaction wheel momentum. It took another five years for engineers to turn the improved simulation (which was originally developed to predict LRO’s orientation after its gyroscope stopped working in 2018) into a practical way to manage LRO’s momentum during day-to-day operations.
-
-Today, the LRO operations team runs simulations nightly to explore thousands of ways LRO could be pointed, helping engineers find maneuvers that manage the reaction wheels while fitting into the spacecraft’s busy schedule of science- and exploration-related observations, communications with Earth, and other operations.
-
-By sharply reducing the need for fuel-consuming momentum unloads, the team has removed one of the biggest limits on how long LRO can operate. Fuel alone, of which there is 20 pounds left, is now projected to last until about 2040, though there may be other factors, such as aging hardware, that could reduce the spacecraft’s lifetime. For now, careful planning is helping NASA’s longest-lived lunar orbiter continue mapping the Moon and supporting future exploration.
-
-Explore hands-on activities, interactive, lesson plans, educator guides, and other downloadable content about this topic.
-
-Explore hands-on activities, interactive, lesson plans, educator guides, and other downloadabl]]></description>
   </item>
 </channel>
 </rss>
