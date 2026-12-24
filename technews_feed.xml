@@ -4,7 +4,22 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Thu, 24 Dec 2026 11:00:24 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 17:58:40 GMT</lastBuildDate>
+  <item>
+    <title>哈伯太空望远镜 20 年观测揭开妊神星内部结构，岩石核心外裹约 160 公里厚冰层</title>
+    <link>https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/</link>
+    <guid>https://technews.tw/2026/12/25/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/</guid>
+    <pubDate>Thu, 24 Dec 2026 16:00:16 +0000</pubDate>
+    <description><![CDATA[天文学家利用 NASA 哈伯太空望远镜长达 20 年的观测资料，透过分析妊神星（Haumea）及其卫星的轨道变化，推测这颗位于古柏带（Kuiper Belt）的矮行星内部并非均质，而是已明显分层。研究显示，这颗外形扁长、快速自转的冰质天体，很可能拥有一个富含岩石的核心，外围则包覆著厚厚的冰层。
+
+这项研究由中佛罗里达大学的班恩‧普劳德富特（Ben Proudfoot）领导，并发表于《天文物理期刊快报》。团队结合哈伯多年拍摄妊神星及其两颗卫星的影像，分析它们绕行时的轨道变化，再搭配妊神星掩星观测所建立的三维形状模型，推算出其重力场与内部质量分布。结果显示，单一层结构无法解释观测资料，两层模型则明显更符合。
+
+研究团队指出，妊神星的内部应为岩石核心加上冰质外层，核心密度约落在每立方公尺 2,500 至 3,500 公斤之间，与水合岩石大致相符；外层冰壳厚度约 160 公里。虽然目前资料仍不足以精确判定是否还有更复杂的三层结构，但这已是海王星外大型天体首次获得如此明确的动力学分层证据。
+
+▲ 妊神星内部结构艺术想像图，外层为富含冰的厚地函，内部为富含岩石的核心。
+
+妊神星位于古柏带，表面覆盖近乎纯净的水冰，还有环与两颗卫星环绕。它自转极快，约 3.9 小时就转一圈，外形因此被拉扁。科学家认为，若其核心形成后的热量曾使部分冰融化，内部可能曾长期存在地下液态水，甚至形成类似木卫二（Europa）或土卫二（Enceladus）的隐藏海洋。研究人员也表示，若妊神星曾是海洋世界，意味著太阳系外围这类天体可能比过去想像得更常见。]]></description>
+  </item>
   <item>
     <title>009836 爆 IPO 责任额争议上市首日遭大卖，金管会要求调查</title>
     <link>https://finance.technews.tw/2026/12/24/009836-ipo-case/</link>
@@ -163,8 +178,8 @@ So here goes. This is how I use Claude Code today.
   </item>
   <item>
     <title>AI 是否泡沫有三大观察指标！国泰证期逆势看台股 2027 挑战 47,000 点</title>
-    <link>https://technews.tw/2026/12/24/observation-indicators/</link>
-    <guid>https://technews.tw/2026/12/24/observation-indicators/</guid>
+    <link>https://finance.technews.tw/2026/12/24/observation-indicators/</link>
+    <guid>https://finance.technews.tw/2026/12/24/observation-indicators/</guid>
     <pubDate>Thu, 24 Dec 2026 08:47:11 +0000</pubDate>
     <description><![CDATA[面对台股震荡、成交量萎缩及市场对 AI 资本支出的疑虑，国泰证期顾问部研究团队最新释出 2027 年台股展望，有别于市场多数机构预期明年台股「一路走高」的共识，国泰团队逆势提出「前高后低、机会与风险并存」的核心观点，预估 2027 年台股仍有高点可期，指数目标上看 47,000 点。
 
@@ -283,15 +298,15 @@ NASA 至今尚未证实复飞计划，而黑鸟使用的 JP-7 燃油早已不再
     <link>https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/</link>
     <guid>https://finance.technews.tw/2026/12/24/metareal-translation-task-ban-ai-work/</guid>
     <pubDate>Thu, 24 Dec 2026 08:10:05 +0000</pubDate>
-    <description><![CDATA[总部位于东京的翻译公司 MetaReal 22 日宣布，对母公司与子公司 Rozetta 的全体员工实施「作业禁止令」。依规定，员工只能从事三类工作：找出需要解决的问题、做决策，以及需要直接与人互动的工作。据日媒报导，制作资料、汇整数据、撰写与修改文章等其他作业，原则上全部交给 AI 处理。
+    <description><![CDATA[总部位于东京的翻译公司 MetaReal 于 2026 年 12 月 22 日宣布，对母公司与子公司 Rozetta 的全体员工实施「作业禁止令」。依规定，员工只能从事三类工作：找出需要解决的问题、做决策，以及需要直接与人互动的工作。据日媒报导，制作资料、汇整数据、撰写与修改文章等其他作业，原则上全部交给 AI 处理。
 
-员工若想亲自执行其他工作，必须在动手前提出例外申请，详细说明工作内容以及无法交给 AI 的理由，且只能执行已提出申请的项目。若未经申请就自行作业，将在绩效考核中被扣分。MetaReal 表示，这项制度 16 日起试行，22 日正式上路；公司未立即回应《Business Insider》的置评请求。
+员工若想亲自执行其他工作，必须在动手前提出例外申请，详细说明工作内容以及无法交给 AI 的理由，且只能执行已提出申请的项目。若未经申请就自行作业，将在绩效考核中被扣分。MetaReal 表示，这项制度自 12 月 16 日起试行，22 日正式上路；该公司未立即回应《Business Insider》的置评请求。
 
-2004 年创办 MetaReal 的执行长五石顺一公告坦言，这项措施「相当强硬」，但他认为若不做到这个地步，无论口头喊多久「善用 AI」都不会有进展。他以丰臣秀吉 1588 年没收平民武器的「刀狩令」做比喻，称那同样是强硬、一刀切的做法，但唯有做到这种程度，才能果断适应新时代。ASCII.jp 指出，该公司 2021 年 3 月仍以 Rozetta 为名时，也曾发布「英语禁止令」，禁止员工使用外语，翻译改由 AI 处理。
+2004 年创办 MetaReal 的执行长五石顺一在公告中坦言，这项措施「相当强硬」，但他认为若不做到这个地步，无论口头喊多久「善用 AI」都不会有进展。他以丰臣秀吉 1588 年没收平民武器的「刀狩令」做比喻，称那同样是强硬、一刀切的做法，但唯有做到这种程度，才能果断适应新时代。ASCII.jp 指出，该公司 2021 年 3 月仍以 Rozetta 为名时，也曾发布「英语禁止令」，禁止员工使用外语，翻译改由 AI 处理。
 
-根据公司 5 月申报文件，MetaReal 与 Rozetta 在 2026 年 2 月合计约有 70 名员工。集团旗下另有数家翻译相关子公司，官网列出的员工总数为 172 人，低于 2025 年初的 229 人。7 月简报显示，目前正以 40 人的核心团队为中心进行重整，其他人员则接受训练，转任 AI 导入工程师。财报方面，集团在截至 2026 年 2 月的会计年度营收为 2,770 万美元，净利约 29.8 万美元；股价近六个月则下跌近 30%。
+根据公司 5 月申报文件，MetaReal 与 Rozetta 在 2026 年 2 月合计约有 70 名员工。集团旗下另有数家翻译相关子公司，官网列出的员工总数为 172 人，低于 2025 年初的 229 人。该公司 7 月的简报显示，目前正以 40 人的核心团队为中心进行重整，其他人员则接受训练，转任 AI 导入工程师。财报方面，集团在截至 2026 年 2 月的会计年度营收为 2,770 万美元，净利约 29.8 万美元；股价近六个月则下跌近 30%。
 
-MetaReal 表示，公司目前已用 AI 处理人资工作，包括制作训练影片与测验，以及与员工进行一对一对话以了解近况。事实上，先前已有其他企业要求员工使用 AI：Accenture 执行长 3 月表示，使用 AI 是升迁的必要条件；Shopify 创办人 Tobi Lütke 则在 2025 年要求，团队申请增加人力时，必须说明为何 AI 无法满足需求。《Business Insider》认为，相较之下，MetaReal 的新规定又更进一步。]]></description>
+MetaReal 表示，公司目前已用 AI 处理人资工作，包括制作训练影片与测验，以及与员工进行一对一对话以了解近况。事实上，先前已有其他企业要求员工使用 AI：Accenture 执行长于 2026 年 3 月表示，使用 AI 是该公司升迁的必要条件；Shopify 创办人 Tobi Lütke 则在 2025 年要求，团队申请增加人力时，必须说明为何 AI 无法满足需求。《Business Insider》认为，相较之下，MetaReal 的新规定又更进一步。]]></description>
   </item>
   <item>
     <title>日银升息难救日圆颓势，学者估后续回升空间有限</title>
@@ -344,19 +359,6 @@ MetaReal 表示，公司目前已用 AI 处理人资工作，包括制作训练�
 这2名人士表示，过去一年来，两家公司多次就价格问题讨价还价，马斯克也曾对辉达的报价表达不满。他们说，马斯克曾不只一次因为这类争执，下令SpaceX员工暂停采购数周。
 
 马斯克也再次试图分散供应链。3名知情人士表示，2025年，xAI曾尝试采购约6,000颗超微（AMD）晶片。然而，由于必须额外投入人力，才能调整软体设定以支援另一家晶片供应商，这项计划最终未能推动。]]></description>
-  </item>
-  <item>
-    <title>圣诞植物欧洲槲寄生写下金氏世界纪录！基因组达 940 亿个字母，已定序物种最大</title>
-    <link>https://technews.tw/2026/12/24/mistletoe-claims-world-record-for-largest-genome-ever-assembled/</link>
-    <guid>https://technews.tw/2026/12/24/mistletoe-claims-world-record-for-largest-genome-ever-assembled/</guid>
-    <pubDate>Thu, 24 Dec 2026 07:10:12 +0000</pubDate>
-    <description><![CDATA[充满圣诞气息的半寄生灌木「欧洲槲寄生」（Viscum album），近日以高达 940 亿个字母组成的基因组，创下迄今完成定序与组装最大基因组的金氏世界纪录。这套由 A、C、G、T 构成的生命密码，不仅险胜先前纪录保持者南美肺鱼（South American lungfish）（910 亿个字母），规模更逾人类基因组（30 亿个字母）的 30 倍；若将单一细胞内的 DNA 完全拉直，长度超过 60 公尺，比奥运标准游泳池还要长。
-
-这项植物学里程碑由威康桑格研究所（Wellcome Sanger Institute）与爱丁堡大学（University of Edinburgh）在「达尔文生命之树计划」（Darwin Tree of Life programme）下完成。金氏世界纪录资深执行编辑米尔沃德（Adam Millward）赞叹，这是大自然数百万年演化与现代科学共同缔造的纪录。桑格研究所的克斯汀·豪博士（Dr Kerstin Howe）则表示，组装过程突破技术极限，这组免费开放存取的基因组，为研究巨型 DNA 如何包装、重复序列演化与寄生机制提供宝贵资源。
-
-目前研究团队正携手英国皇家植物园邱园（Royal Botanic Gardens, Kew）及多所大学，深入解析槲寄生的运作奥秘。这种植物不将根系扎入土壤，而是从寄主树枝汲取水分与矿物质，同时靠绿叶行光合作用。科学家期盼借此解开生物基因组大小悬殊的谜团，进而了解植物如何适应环境压力，并找出在栖地变迁下较为脆弱的物种。
-
-（首图来源：Flickr/GrrlScientistCC BY 2.0）]]></description>
   </item>
 </channel>
 </rss>
