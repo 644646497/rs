@@ -4,7 +4,16 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Sat, 26 Dec 2026 04:00:26 GMT</lastBuildDate>
+  <lastBuildDate>Sat, 26 Dec 2026 12:12:38 GMT</lastBuildDate>
+  <item>
+    <title>APOD: 2026 December 26 – Starry Night by Jean-François Millet</title>
+    <link>https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/</guid>
+    <pubDate>Sat, 26 Dec 2026 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:An atmospheric nocturnal landscape from around 1850, this oil painting is the work ofFrench artist Jean-François Millet.  It features a dramatic andastronomical dark night skywithshooting stars, also known as meteors, along with bright star Sirius in the constellation Canis Major on the left.  Stars of the belt and sword of Orion shine at the right above a landscape with a path through the faintly lit countryside.The path leadstoward trees and a cart in silhouette on the horizon. Millet was raised in a farming family in Normandy and is known for his paintings of rural scenes and peasant life. HisStarry Nightwas painted after the artist moved to Barbizon, about 30 kilometers southeast of any 19th centurylight pollutionfrom Paris, the originalCity of Light.  Millet wrote to his brother, "If only you knew how beautiful the night is ... the calm and grandeur of it are so awesome that I find that I actually feel overwhelmed." Later, Dutch artist Vincent van Gogh, an admirer of Millet's work,paintedtwo movingstarry nights.Tomorrow's picture:meteor rain]]></description>
+  </item>
   <item>
     <title>APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel</title>
     <link>https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/</link>
@@ -201,35 +210,6 @@ https://www.nasa.gov/mission/artemis-iii/
 Amber JacobsonHeadquarters, Washington202-358-1600amber.c.jacobson@nasa.gov
 
 Tiffany FairleyKennedy Space Center, Fla.321-747-8306tiffany.l.fairley@nasa.gov]]></description>
-  </item>
-  <item>
-    <title>NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module</title>
-    <link>https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/</link>
-    <guid>https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/</guid>
-    <pubDate>Tue, 22 Dec 2026 21:57:06 +0000</pubDate>
-    <description><![CDATA[Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.
-
-NASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loopsshutdown unexpectedlyon Dec. 21. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24, with coverage starting at 6 a.m.
-
-The crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.
-
-NASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:
-
-During the Dec. 24 spacewalk, known as U.S. spacewalk 102, NASA astronautAnil Menonand CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.
-
-Menon will serve as spacewalk crew member 1 and wear a suit with red stripes. Kutryk will serve as spacewalk crew member 2 and wear an unmarked suit. This spacewalk will be the sixth for Menon and the third for Kutryk.
-
-On Saturday, Dec. 26, NASA will schedule a follow-on spacewalk, U.S. spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station.
-
-A third potential spacewalk is possible on Tuesday, Dec. 29, which would be U.S. spacewalk 104, to complete storage of the failed pump module and any final clean-up tasks required.
-
-NASA will share additional details for U.S. spacewalks 102, 103, and 104, including coverage times, dates, and crew assignments, closer to each operation on the agency’swebsiteand space stationblog. The spacewalks will be the 287th and 288th, and, if needed, the 289th conducted in support of space station assembly, maintenance, and upgrades.
-
-To learn more about International Space Station research, operations, and its crews, visit:
-
-Joshua Finch / Jimi RussellHeadquarters, Washington202-358-1100joshua.a.finch@nasa.gov/james.j.russell@nasa.gov
-
-Sandra Jones / Anna SchneiderJohnson Space Center, Houston281-483-5111sandra.p.jones@nasa.gov/anna.c.schneider@nasa.gov]]></description>
   </item>
 </channel>
 </rss>
