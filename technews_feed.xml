@@ -4,7 +4,24 @@
   <title>科技新报全文 RSS（简体）</title>
   <link>https://technews.tw/</link>
   <description>全文抓取、繁转简、去广告</description>
-  <lastBuildDate>Thu, 31 Dec 2026 11:42:16 GMT</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 19:09:15 GMT</lastBuildDate>
+  <item>
+    <title>新理论模型指早期宇宙重力塌缩曾短暂形成「天然时光机」，最终稳定为宇宙弦</title>
+    <link>https://technews.tw/2027/01/01/early-universe-time-machine/</link>
+    <guid>https://technews.tw/2027/01/01/early-universe-time-machine/</guid>
+    <pubDate>Thu, 31 Dec 2026 16:00:58 +0000</pubDate>
+    <description><![CDATA[墨西哥瓜达拉哈拉大学理论物理学家 Jaime Mendoza Hernández 在最新论文中提出数学模型，显示早期宇宙中快速旋转的圆柱状空间区域发生重力塌缩时，可能短暂表现得像一部「天然时光机」，最后稳定下来并形成宇宙弦（Cosmic String）。该论文目前以预印本形式发布于 arXiv，尚未经过同侪审查。
+
+所谓的天然时光机，指的是「封闭类时曲线」（Closed Timelike Curve，简称 CTC）。广义相对论暗示，时空曲率可能使空间的整体几何变形，让路径与过去的自己相交。Hernández 向外媒解释，物体或观察者若沿著 CTC 移动，会在出发之前就回到起点，等于进入自己的过去。
+
+宇宙弦则是假设中的时空缺陷，极细且横跨极长距离。Hernández 表示，它们在大霹雳后不到一秒内大量出现，类似水快速结冰时产生的裂纹。支持这项概念的理论学者认为，宇宙弦的重力有助物质聚集，为宇宙的大尺度结构埋下种子。
+
+Hernández 想探讨的是，宇宙弦若诞生于剧烈旋转的转变过程，是否会暂时形成 CTC，宇宙又如何在不违反因果律的情况下消除时间回圈。依照方程式推导，CTC 会出现，也会自然消散：塌缩中的圆柱状空间辐射出旋转能量，时间回圈被向外推至无限远处，最后只留下静态的宇宙弦。整个模型属于古典物理，不需要引入量子定律。
+
+这项研究以理论为主，Hernández 也承认模型包含简化与理想化，无法完全反映天文物理的实际情况。不过他认为构想仍有机会验证：宇宙弦若经由重力塌缩形成，应会产生重力波。
+
+下一步是研究这类讯号，并进一步厘清早期宇宙中占主导地位的物理场。]]></description>
+  </item>
   <item>
     <title>古巴下令美国外交官离境，美军远征海上基地舰将为撤离后盾</title>
     <link>https://technews.tw/2026/12/31/us-navys-esb-uss-williams-will-provide-options-for-the-situation-in-cuba/</link>
@@ -394,23 +411,6 @@ Semafor分析，随著AI具备设计新晶片及最佳化资料中心的能力�
 代表通用汽车（GM）、丰田汽车（Toyota）、福斯汽车（Volkswagen）、现代汽车（Hyundai）等主要车厂的「汽车创新联盟」（Alliance for Automotive Innovation）本月在国会通过禁令后表示，国会已传达明确讯息，「美国汽车市场不会成为中国称霸全球汽车市场的黄金门票」。
 
 （首图为示意图，来源：Flickr/The White HouseCC BY 2.0）]]></description>
-  </item>
-  <item>
-    <title>光通讯零组件全面吃紧，1.6T 光模组成本飙升、新规格酝酿调价</title>
-    <link>https://technews.tw/2026/12/31/optical-components-shortage-1-6t-module-costs-surge-price-hike/</link>
-    <guid>https://technews.tw/2026/12/31/optical-components-shortage-1-6t-module-costs-surge-price-hike/</guid>
-    <pubDate>Thu, 31 Dec 2026 07:10:02 +0000</pubDate>
-    <description><![CDATA[根据 TrendForce 最新光通讯产业研究，由于上游 InP 基板与雷射、DSP 晶片，以及高速光模组用的 mSAP PCB 皆出现供给紧缺，推升 AI 光互连使用的 1.6T 光模组成本。然而，光模组代工厂考量主要客户云端服务供应商（CSP）的采购量大，且部分已签有长约（LTA），现阶段难以大幅调涨合约价，但未来可能调高 NPO（近封装光学）、XPO（超高密度可插拔光学）、USFP（超高密度小型可插拔模组）等新订单价格。
-
-2026年末传出中国市场部分光模组现货急单报价上扬，800G价格涨10%、1.6T调涨25-30%。TrendForce表示，因光模组厂优先履行主要客户订单，现货通路可立即交付的货源减少，是此次现货价酝酿调涨的主因，推测是针对需求量较少的客户。
-
-在合约市场，800G以下的中低阶光模组因中系厂商扩产加剧产业竞争，调升价格不易。至于1.6T光模组价格因面对CSP大厂的采购优势暂时也难以大幅调涨，但多项零组件的成本皆已提高。其中，用于生产光通讯雷射与光侦测器（PD）的InP基板，因需求庞大加上中国的出口审查，目前仍有约三分之二的缺口未获得满足。在此情况下，2026年第四季三吋InP基板价格已上升至1,600美元/片，约是2025年同期的3.56倍。
-
-InP雷射部分，100mW以上的中高阶InP雷射技术门槛较高，产业供应量较少，价格本已随上游InP基板上涨。2026年12月日本古河电工一处光半导体元件制造厂发生火灾，造成中高阶InP雷射供给更加吃紧。此外，近期Broadcom与Lumentum纷纷调涨雷射价格，根据下游客户回馈，中高阶InP雷射的涨幅已达8-9%，100mW雷射价格约4.4至5美元/颗，部分客户反映400mW雷射的涨幅超过10%。
-
-1.6T光模组所需的高阶DSP晶片，因半导体先进制程产能吃紧，目前只有Broadcom和Marvell能顺利交货，但交期已超过一年，部分客户甚至须等待两年。TrendForce指出，2026年DSP晶片价格已上涨约10%，虽预计2027年将有MaxLinear加入1.6T DSP供应链，但价格上涨趋势不变，涨幅将取决于TSMC先进制程的调涨情况。
-
-随光模组往800G、1.6T产品规格过渡，高速光模组用PCB开始导入mSAP技术制造。TrendForce观察，过往具备光通讯经验的低速光模组PCB厂，可能没有mSAP技术；拥有mSAP技术的业者，可能没有光模组相关经验，导致整体PCB供应能力跟不上终端客户的庞大需求。1.6T光模组现已全面采用mSAP技术，欣兴、臻鼎、华通等已达成高速光模组PCB量产交货，2026年mSAP光模组PCB累计涨幅将近50%。]]></description>
   </item>
 </channel>
 </rss>
