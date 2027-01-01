@@ -4,7 +4,55 @@
   <title>NASA 新闻 RSS（简体中文版）</title>
   <link>https://www.nasa.gov/</link>
   <description>NASA 官方新闻 + 英译简</description>
-  <lastBuildDate>Fri, 01 Jan 2027 04:51:02 GMT</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 14:16:59 GMT</lastBuildDate>
+  <item>
+    <title>APOD – 2027 January 1: An Atlas of the Southern Summer Sky</title>
+    <link>https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/</link>
+    <guid>https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/</guid>
+    <pubDate>Fri, 01 Jan 2027 05:05:00 +0000</pubDate>
+    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
+
+Explanation:If you could see deep into the southern sky, what wonders might appear? In this panoramic composite image, theMilky Wayarches across the sky, mapping many of theSouthern Hemisphere’s most iconic summer deep-sky objects, from theEridanus LoopandBarnard’s Loopto the immenseGum Nebula, theCarina Nebula, and bothMagellanic Clouds. This image was taken over the rocky coastline ofTe Arai, inNew Zealand, during a total of 11 hours over multiple nights. Many of these astronomical objects are typically photographed separately, but this grand panorama provides a proper sense of scale. Sirius, thebrightest starin the night sky, appears sharp in bluish white near the center. It is closest to Earth among the labeled objects, only 8.6light-yearsaway. The Magellanic Clouds are the farthest ones, over 100,000 light-years away. The many "countries" in this "atlas" may be too far tovisit, but luckily they are not too far to observe, gracing the night sky with beauty.Tomorrow's picture:galaxies in space]]></description>
+  </item>
+  <item>
+    <title>2027 and Still Counting</title>
+    <link>https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/</link>
+    <guid>https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/</guid>
+    <pubDate>Fri, 01 Jan 2027 05:00:00 +0000</pubDate>
+    <description><![CDATA[Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.
+
+Editor’s note: Today’s story concludes our countdown to 2027, a series that featured satellite images of natural phenomena that happen to be shaped like numbers. For more earthly NASA numbers and letters, see theABCs and 123s collectionandYour Name in Landsat.
+
+Numbers may be the language of math, but they also hide in plain sight across the planet—on land, in water, and in the air.
+
+In December 2026, twin cyclones in the Indian Ocean danced across-equator duetin the shape of a two. TheRichat Structurein northwestern Africa, long a landmark for astronauts, formed a giant zero in a satellite image from March 2026.Sediment swirlsin Lake Skadar traced out another two in February 2020. And in October 2008, lake-effect and mountain snow lay injust the right places, painting a lucky number seven across the Northeast. TheAndaman Islandsin the Bay of Bengal punctuate the collage.
+
+Satellites and astronauts captured these images, shown above, over nearly two decades. Line them up, and you get 2027. (Note that the images have been cropped and rotated, and the dual cyclone scene was flipped from its original form.) The countdown to the new year may be over, but Earth will keep writing its own numbers.
+
+The new year brings milestone numbers, too, including the anniversaries of some key satellite missions. May 4 will mark 25 years since the launch ofAqua, the second flagship of NASA’s Earth Observing System, designed to observe the planet as an interconnected whole. The aging satellite is still operational, though its drift means that it now passes overhead later in the afternoon—a shift that happened to opennew science opportunities.
+
+On July 23, it will be 55 years since theLandsat 1satellite lifted off. It operated until 1978, and the Landsat missions that followed have continued to build upon its record of observations.
+
+Other 2027 milestones belong not to the satellites, but to the science they helped advance. For instance, the Montreal Protocol, a treaty phasing out the consumption and production of ozone-depleting chemicals, turns 40 in September. After British Antarctic Survey scientistsreportedozone thinning above their ground stations, NASA satellites revealed the continental scale of what came to be known as the “ozone hole.” Scientists have sincetracked its sizeand chemistry while watching forsigns of recovery.
+
+And 30 years will have passed since the onset of the very strong El Niño of 1997-98, the first of that strength to be measured by satellite altimeters. Overlapping missions, fromTOPEX/Poseidonthrough theSentinel-6satellites, have since built a continuous record of Earth’s sea surface heights, letting scientistscompare how that event unfoldedwith those that have followed—including the strong-to-very-strong El Niño stillunderway as 2027 begins.
+
+NASA Earth Observatory image by Lauren Dauphin, using MODIS and VIIRS data from NASAEOSDIS LANCE,GIBS/Worldview, and theJoint Polar Satellite System(JPSS); Landsat data from theU.S. Geological Survey; and astronaut photographISS062-E-40353provided by the ISS Crew Earth Observations Facility and the Earth Science and Remote Sensing Unit, Johnson Space Center. Story by Kathryn Hansen.
+
+Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.
+
+The tilt in Earth's axis of rotation makes the apparent position of continents shift with the seasons in imagery from…
+
+A bright lens of anorthosite, a rock type prevalent on the lunar surface, is cradled within sheared rocks in the…
+
+After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.
+
+Subscribe to the Earth Observatory and get the Earth in your inbox.
+
+NASA's Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.
+
+Open access to NASA’s archive of Earth science data]]></description>
+  </item>
   <item>
     <title>NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act</title>
     <link>https://www.nasa.gov/news-release/nasa/</link>
@@ -162,24 +210,6 @@ For more information about NASA’s Artemis III mission, visit:]]></description>
 Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-ignition testing at 37% oxygen and 8.2 psi. Offgassing data are also provided. These findings support the woven fabric’s potential use for soft goods applications, although performance must be validated for the final design configuration.BackgroundAn elevated oxygen environment is planned for future crewed missions to the Moon and Mars to reduce the pre-breathe time before extravehicular activities. This environment increases the cabin’s flammability risk and the need for improved fire-resistant materials. The NASA Engineering and Safety Center (NESC) developed a strategy to ensure textile materials for an elevated oxygen environment are available to the aerospace community as the building blocks for soft goods flight hardware. The strategy is being implemented by Johnson Space Center and the Moon Base Program with support from the NESC. The first phase is testing COTS textiles with high potential to meet flammability requirements in 37% oxygen and 8.2 psia.Problem DescriptionWoven fabrics are commonly used in the crew cabin for multiple applications, such as crew clothing, wall coverings, window shades, sleeping bags, cargo transfer bags, etc. It has proven challenging for fabrics used in the past (e.g., a 6 ounce per square yard (osy) woven fabric made with 100% Nomex® fiber) to meet the flammability requirements in elevated oxygen for future crewed missions. The limited alternatives found were often heavier and needed more than one layer to meet requirements. Lighter weight and versatile fabricsthat pass flammability requirements are needed.Test Methods/Data CollectionNASA-STD-6001B Test 1 was carried out on the fabric candidates at White Sands Test Facility (WSTF) to determine the maximum oxygen concentration (MOC) at a pressure of 8.2 psia. The MOC refers to the maximum oxygen concentration at which a minimum of five samples tested pass the NASA-STD-6001B criteria at a fixedpressure. The fabric was tested in two test configurations. A shielded J configuration flammability test was conducted, where the cut edge and lateral edges of the material were not exposed to the flame, and the igniter impinged on the front surface of the material. An edge ignition configuration flammability test was also performed where the cut edge of the material was ignited.Analysis and ResultsTable 1 summarizes the woven fabric properties and test results. The Jaguar 220 twill grey fabric had MOCs of 43% and 37% oxygen at 8.2 psia for the shielded-J and edge ignition tests, respectively. This fabric exhibits higher flammability resistance than standard metaaramid fabric because of the Teijinconex Dope Dyed fiber from Japan, which is an enhanced meta aramid fiber developed by Teijin Aramid. In addition, an offgassing test was performed per NASA-STD-6001B Test 7. Detailed NASA test results are available at the MAPTIS linkreferenced. The Jaguar grey fabric is pictured in Figure 1. These results should be used to select materials for incorporation into a final soft good product. The final flammability result will depend on the other components of the end item and must be tested in configuration to ensure the final product meets requirements. Individual textile results do not guarantee the performance of the finished assembly. Variations of this fabric (i.e., including but not limited to yarn size, fiber blend, fiber variations, fiber supply chain, weight, weave type, finish, color,the addition of features like zippers and hook and loop fasteners, and seams and layups in soft good construction) may affect flammability characteristics and should be evaluated before use.ReferencesMAPTIS reportFabric Manufacturer website: Techs Santanderinahttps://www.techs.es/Fabric Manufacturer contact: Yvon Duheme (yvonduheme@tsanta.es,+1 (514) 717-6158)Teijin Aramid website:https://www.teijinaramid.com/enTeijin Aramid contact: Stuart Smith (Stuart.Smith@teijinaramid.com)NASA-STD-6001B, Flammability, Offgassing Requirements and Test ProceduresHEO-DM-1006, Updated Exploration Atmospheres
 
 Flammability test results are reported for a commercial off-the-shelf (COTS) woven fabric for use in elevated oxygen environments anticipated for future lunar and Martian missions. A grey twill woven fabric from Techs Santanderina in Spain composed of 93% Teijin Aramid Teijinconex® Dope Dyed fiber from Japan, 5% Teijin Aramid Twaron®, and 2% anti-static fiber passed flammability testing per NASA-STD-6001B Test 1 in shielded J and edge-igniti]]></description>
-  </item>
-  <item>
-    <title>Snowy Chicago</title>
-    <link>https://www.nasa.gov/image-article/snowy-chicago/</link>
-    <guid>https://www.nasa.gov/image-article/snowy-chicago/</guid>
-    <pubDate>Wed, 30 Dec 2026 16:33:12 +0000</pubDate>
-    <description><![CDATA[A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth. The Little Kankakee River (right) seemingly cracks through the snow-covered ground.
-
-Keep up with space station activity on the International Space Station blog.]]></description>
-  </item>
-  <item>
-    <title>APOD: 2026 December 30 – Geminids Above the Road to a New Year</title>
-    <link>https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/</link>
-    <guid>https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/</guid>
-    <pubDate>Wed, 30 Dec 2026 05:05:00 +0000</pubDate>
-    <description><![CDATA[Discover the cosmos!Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer.
-
-Explanation:How does the Earth shower? Today's composite picture captures theGeminids Meteor Showerstreaking across the southern China sky over 40 minutes on December 15th, 2026. As Earth orbits the Sun, it passes through the dust and rock left behind bycometsandasteroids. For the Geminids, the parent body is asteroid3200 Phaethon. Each grain slams into Earth’s atmosphere at tens of kilometers per second, or tens of thousands of miles per hour, heating the air and glowing briefly. Where the road meets the sky along the horizon, theCarina Nebulaand theMilky Wayadd a quieter shower of light. Earth is also bathed in less visible “showers”: energetic particlesfrom the Sun,cosmic raysfrom supernovas and black holes, and heaps ofneutrinosfrommany sources. Look for more meteor showers in the New Year! TheQuadrantidswill peakaround January 3rdwith limited interference from moonlight.Tomorrow's picture:2026 Launch Wrapped]]></description>
   </item>
 </channel>
 </rss>
